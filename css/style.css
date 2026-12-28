@@ -2645,3 +2645,91 @@ dialog:not([open]) {
     padding: 10px;
   }
 }
+
+
+/* ==========================================================
+   28. ALIGNEMENT DES TEXTES : ORDINATEUR ET MOBILE
+   ========================================================== */
+/* Aucune césure automatique des mots. */
+html {
+  -webkit-hyphens: none;
+  hyphens: none;
+}
+
+/* Sur ordinateur, uniformiser les paragraphes de présentation.
+   Les titres, boutons, schémas, légendes et libellés restent inchangés. */
+@media (min-width: 1024px) {
+  .hero-lead,
+  #expertise .expertise-intro,
+  #expertise .axis > p:not(.axis-type),
+  #expertise .check-list li,
+  #projets .project-intro,
+  #projets .project dl dd,
+  #travaux .resource-grid .resource-intro,
+  #travaux .resource-grid .resource-content li,
+  #competences .skill p,
+  #parcours .cv-intro,
+  #parcours .cv-experience > p:not(.cv-org) {
+    text-align: justify;
+    text-align-last: left;
+    text-justify: inter-word;
+    -webkit-hyphens: none;
+    hyphens: none;
+  }
+}
+
+/* Sur tablette et téléphone, une lecture fluide sans grands espaces. */
+@media (max-width: 1023px) {
+  .hero-lead,
+  #expertise .expertise-intro,
+  #expertise .axis > p:not(.axis-type),
+  #expertise .check-list li,
+  #projets .project-intro,
+  #projets .project dl dd,
+  #travaux .resource-grid .resource-intro,
+  #travaux .resource-grid .resource-content li,
+  #competences .skill p,
+  #parcours .cv-intro,
+  #parcours .cv-experience > p:not(.cv-org) {
+    text-align: left;
+    text-align-last: left;
+    -webkit-hyphens: none;
+    hyphens: none;
+  }
+}
+
+
+/* ==========================================================
+   29. SCHEMA METIER : DETAIL DES USAGES APPLICATIFS
+   ========================================================== */
+/* Uniquement la liste du bloc de droite. */
+#expertise .metier-application-list {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  display: grid;
+  gap: 9px;
+  min-width: 0;
+  text-align: left;
+}
+#expertise .metier-application-list li {
+  padding: 0 0 0 10px;
+  border-left: 2px solid #9dc9b9;
+  min-width: 0;
+}
+#expertise .metier-application-list strong {
+  display: block;
+  font-size: 0.84rem;
+  line-height: 1.35;
+  color: #174e45;
+  margin-bottom: 3px;
+  font-weight: 700;
+}
+#expertise .metier-application-list p {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.4;
+  text-align: left;
+  -webkit-hyphens: none;
+  hyphens: none;
+}

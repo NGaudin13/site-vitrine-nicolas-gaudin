@@ -951,47 +951,76 @@ button:focus-visible,
    13. PIED DE PAGE
    ========================================================== */
 .footer {
-  background: var(--navy);
+  background: linear-gradient(115deg, var(--navy), var(--navy2));
   color: white;
-  padding: 50px 0 20px;
-}
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  align-items: center;
-  gap: 32px;
+  padding: 64px 0 24px;
 }
 .footer h2 {
   color: white;
-  font-size: clamp(1.7rem, 2.5vw, 2.35rem);
+  font-size: clamp(1.95rem, 3.2vw, 2.7rem);
 }
-.footer p {
-  color: #c4d5d5;
-  margin-top: 11px;
+.footer .footer-intro {
+  color: #d0dfdf;
+  max-width: 780px;
+  margin-top: 16px;
+  line-height: 1.7;
 }
-.footer-grid > div:last-child {
+.footer .footer-opportunities {
   display: grid;
-  justify-items: start;
-  gap: 10px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 28px 0;
+}
+.footer .footer-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid #527079;
+  border-radius: 14px;
+  background: rgba(255,255,255,.035);
+  min-width: 0;
+}
+.footer .footer-option svg {
+  width: 26px;
+  height: 26px;
+  flex: 0 0 26px;
+  color: var(--gold);
+}
+.footer .footer-option h3 { font-size: 1.08rem; }
+.footer .footer-option p { color: #c4d5d5; margin-top: 7px; font-size: .94rem; }
+.footer .footer-contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 22px;
 }
 .footer-email {
-  font-size: 0.86rem;
+  font-size: .94rem;
   color: #e3eeee;
   overflow-wrap: anywhere;
+  min-width: 0;
 }
 .footer-bottom {
-  border-top: 1px solid #41626b;
-  margin-top: 30px;
-  padding-top: 15px;
+  border-top: 1px solid #527079;
+  margin-top: 38px;
+  padding-top: 22px;
   display: flex;
   justify-content: space-between;
-  gap: 12px;
+  align-items: center;
+  gap: 16px;
   color: #bccfd1;
-  font-size: 0.8rem;
+  font-size: .85rem;
 }
-.footer-bottom a:hover,
-.footer-email:hover {
-  text-decoration: underline;
+.footer .footer-identity { display: grid; gap: 4px; }
+.footer .footer-identity strong { color: white; font-size: 1.06rem; }
+.footer-bottom a:hover, .footer-email:hover { text-decoration: underline; }
+@media (max-width: 700px) {
+  .footer { padding: 44px 0 22px; }
+  .footer .footer-opportunities { grid-template-columns: 1fr; gap: 12px; }
+  .footer .footer-option { padding: 18px; }
+  .footer .footer-contact-actions { align-items: flex-start; flex-direction: column; }
+  .footer-bottom { align-items: flex-start; flex-direction: column; }
 }
 /* ==========================================================
    14. VISIONNEUSE D'IMAGE (LIGHTBOX)
@@ -2732,4 +2761,22 @@ html {
   text-align: left;
   -webkit-hyphens: none;
   hyphens: none;
+}
+
+
+/* ==========================================================
+   30. AFFICHAGE COMPACT SUR ORDINATEUR (SANS ZOOM)
+   ========================================================== */
+@media (min-width: 1200px) {
+  :root { font-size: 15px; --max: 1100px; }
+  html { scroll-padding-top: 85px; }
+  .nav-inner { min-height: 64px; }
+  .hero { padding: 46px 0 52px; }
+  .hero h1 { font-size: clamp(2.55rem, 3.6vw, 54px); }
+  .hero-grid { gap: clamp(32px, 4vw, 65px); }
+  .hero-lead { font-size: 1.08rem; line-height: 1.65; margin-top: 18px; }
+  .hero-actions { margin-top: 22px; }
+  .portrait { max-width: 290px; }
+  .section { padding: 56px 0; }
+  .section-head { margin-bottom: 26px; }
 }

@@ -2780,3 +2780,8 @@ html {
   .section { padding: 56px 0; }
   .section-head { margin-bottom: 26px; }
 }
+
+
+.metier-stage-line {
+  visibility: hidden;
+}

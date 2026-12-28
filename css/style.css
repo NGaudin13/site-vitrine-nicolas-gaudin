@@ -2495,3 +2495,153 @@ dialog:not([open]) {
     order: 8;
   }
 }
+
+/* ==========================================================
+   ARTICLE ET FORMATION : PRESENTATION DES DEUX RESSOURCES
+   ========================================================== */
+#travaux .resource-grid {
+  gap: 24px;
+  align-items: stretch;
+}
+#travaux .resource-grid .resource-card {
+  --resource-accent: #086f69;
+  --resource-tint: #eaf5f1;
+  border-radius: 0;
+  border-top: 4px solid var(--resource-accent);
+  min-width: 0;
+  box-shadow: 0 14px 36px #071c2533;
+}
+#travaux .resource-grid .resource-education {
+  --resource-accent: #925b17;
+  --resource-tint: #fbf2e5;
+  border-top-color: #e0a550;
+}
+#travaux .resource-grid .resource-preview {
+  height: clamp(200px, 22vw, 260px);
+  padding: 18px 24px;
+  background: #e8efee;
+  border-bottom: 1px solid #dce4e2;
+}
+#travaux .resource-grid .resource-education .resource-preview {
+  background: #f0ece5;
+}
+#travaux .resource-grid .resource-body {
+  padding: clamp(20px, 2.4vw, 32px);
+  align-items: stretch;
+  min-width: 0;
+  text-align: left;
+  -webkit-hyphens: none;
+  hyphens: none;
+}
+#travaux .resource-grid .resource-type {
+  color: var(--resource-accent);
+  font-size: .79rem;
+  letter-spacing: .035em;
+  margin: 0 0 12px;
+}
+#travaux .resource-grid h3 {
+  font-size: clamp(1.35rem, 2vw, 1.65rem);
+  min-height: 0;
+  line-height: 1.23;
+  color: var(--navy);
+}
+#travaux .resource-grid .resource-intro {
+  margin: 12px 0 20px;
+  font-size: .98rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+#travaux .resource-grid .resource-evidence {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  background: var(--resource-tint);
+  border-left: 3px solid var(--resource-accent);
+  padding: 12px 14px;
+  font-size: .92rem;
+  line-height: 1.4;
+  color: var(--resource-accent);
+  margin-bottom: 20px;
+}
+#travaux .resource-grid .resource-content {
+  color: var(--muted);
+  padding-bottom: 22px;
+}
+#travaux .resource-grid .resource-content h4 {
+  color: var(--navy);
+  font-size: .96rem;
+  line-height: 1.4;
+  margin: 0 0 10px;
+}
+#travaux .resource-grid .resource-content ul {
+  padding-left: 1.1em;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+  font-size: .94rem;
+  line-height: 1.55;
+}
+#travaux .resource-grid .resource-content li::marker {
+  color: var(--resource-accent);
+}
+#travaux .resource-grid .resource-footer {
+  margin-top: auto;
+  border-top: 1px solid #dce4e2;
+  padding-top: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  justify-content: flex-end;
+}
+#travaux .resource-grid .resource-note {
+  color: var(--muted);
+  font-size: .82rem;
+  line-height: 1.4;
+}
+#travaux .resource-grid .resource-footer .button {
+  border-radius: 0;
+  justify-content: space-between;
+  text-align: left;
+  width: 100%;
+  margin: 0;
+}
+#travaux .resource-grid .resource-footer .button span {
+  flex-shrink: 0;
+  font-size: 1.1rem;
+}
+/* Sous-grilles : mêmes lignes pour titres, textes, chiffres, listes et boutons. */
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 801px) {
+    #travaux .resource-grid { row-gap: 0; }
+    #travaux .resource-grid .resource-card {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: span 7;
+    }
+    #travaux .resource-grid .resource-body {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: span 6;
+      row-gap: 0;
+    }
+  }
+}
+@media (max-width: 800px) {
+  #travaux .resource-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+@media (max-width: 420px) {
+  #travaux .resource-grid .resource-preview {
+    padding: 14px;
+    height: 190px;
+  }
+  #travaux .resource-grid .resource-evidence {
+    gap: 4px 7px;
+    font-size: .86rem;
+    padding: 10px;
+  }
+}

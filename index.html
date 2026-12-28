@@ -3,104 +3,68 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- Titre et description (affichés dans Google) -->
     <title>Nicolas Gaudin — Data & IA appliquées aux métiers</title>
     <meta
       name="description"
       content="Nicolas Gaudin, Data Engineer et AI Engineer à Lyon. Applications métier intégrant l’IA, qualité des données, évaluation, recherche et formation."
     />
     <meta name="theme-color" content="#122a35" />
-    <!-- Icône, feuille de style et script du site -->
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="css/style.css" />
-    <!-- Tous les scripts du site sont dans ce seul fichier -->
     <script defer src="js/main.js"></script>
   </head>
   <body>
-
-    <!-- ============================================================
-         0. LIEN D'ACCÈS RAPIDE (ACCESSIBILITÉ)
-         ============================================================ -->
     <a class="skip" href="#contenu">Aller au contenu</a>
-
-    <!-- ============================================================
-         1. NAVIGATION EN HAUT DE PAGE
-         ============================================================ -->
     <nav class="nav" aria-label="Navigation principale">
       <div class="container nav-inner">
-        <a class="brand" href="#accueil">
-          <span class="monogram">NG</span>
-          <span>Nicolas Gaudin</span>
-        </a>
+        <a class="brand" href="#accueil"><span class="monogram">NG</span><span>Nicolas Gaudin</span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">
-          Menu
-          <span aria-hidden="true">☰</span>
+          Menu <span aria-hidden="true">☰</span>
         </button>
         <div class="nav-links" id="navigation">
-          <a href="#expertise">Savoir-faire</a>
-          <a href="#projets">Projets</a>
-          <a href="#travaux">Article &amp; formation</a>
-          <a href="#resultats">Résultats</a>
-          <a href="#parcours">Parcours</a>
+          <a href="#expertise">Savoir-faire</a><a href="#projets">Projets</a
+          ><a href="#travaux">Article &amp; formation</a><a href="#resultats">Résultats</a
+          ><a href="#parcours">Parcours</a>
           <a class="button button-small" href="mailto:nicolasgaudin13@gmail.com">Me contacter</a>
         </div>
       </div>
     </nav>
-
-    <!-- ============================================================
-         2. ACCUEIL (HERO) : TITRE, PRÉSENTATION, PHOTO
-         ============================================================ -->
     <header id="accueil" class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="eyebrow">Data Engineer · AI Engineer · Lyon</p>
-          <h1>
-            L’IA au service de vos données et de vos
-            <span>processus métier.</span>
-          </h1>
+          <h1>L’IA au service de vos données et de vos <span>processus métier.</span></h1>
           <p class="hero-lead">
-            Je conçois des solutions informatiques pour améliorer la qualité de vos données et faciliter leur exploitation au quotidien.
-            Qu’il s’agisse de structurer des informations dispersées, de détecter des erreurs et des incohérences, de transférer vos données
-            vers de nouveaux outils ou de développer des applications de gestion sur mesure, j’intègre l’intelligence artificielle pour
-            automatiser les tâches, faciliter le traitement des informations et accompagner vos équipes, tout en leur laissant la maîtrise
-            des décisions.
+            Je conçois des solutions informatiques pour améliorer la qualité de vos données et faciliter leur
+            exploitation au quotidien. Qu’il s’agisse de structurer des informations dispersées, de détecter des erreurs
+            et des incohérences, de transférer vos données vers de nouveaux outils ou de développer des applications de
+            gestion sur mesure, j’intègre l’intelligence artificielle pour automatiser les tâches, faciliter le
+            traitement des informations et accompagner vos équipes, tout en leur laissant la maîtrise des décisions.
           </p>
           <div class="hero-actions">
-            <a class="button" href="#projets">
-              Découvrir mes réalisations
-              <span aria-hidden="true">↘</span>
-            </a>
-            <a class="button button-outline" href="assets/CV_Nicolas_Gaudin.pdf" target="_blank" rel="noopener">
-              Consulter mon CV
-              <span aria-hidden="true">↗</span>
-            </a>
+            <a class="button" href="#projets">Découvrir mes réalisations <span aria-hidden="true">↘</span></a
+            ><a class="button button-outline" href="assets/CV_Nicolas_Gaudin.pdf" target="_blank" rel="noopener"
+              >Consulter mon CV <span aria-hidden="true">↗</span></a
+            >
           </div>
           <div class="hero-foot">Dix ans de recherche scientifique, puis l’ingénierie des données et de l’IA.</div>
         </div>
         <figure class="portrait">
           <img src="assets/photo.jpg" alt="Portrait de Nicolas Gaudin" width="591" height="746" />
           <figcaption>
-            <strong>Nicolas Gaudin</strong>
-            <span>Data · IA · Recherche scientifique</span>
-            <span style="display: block; margin-top: 8px; overflow-wrap: anywhere">
-              <a href="mailto:nicolasgaudin13@gmail.com" style="color: inherit; text-decoration: none">nicolasgaudin13@gmail.com</a>
-            </span>
-            <span style="display: block; margin-top: 3px">
-              <a href="tel:+33787060165" style="color: inherit; text-decoration: none">07 87 06 01 65</a>
-            </span>
+            <strong>Nicolas Gaudin</strong><span>Data · IA · Recherche scientifique</span
+            ><span style="display: block; margin-top: 8px; overflow-wrap: anywhere"
+              ><a href="mailto:nicolasgaudin13@gmail.com" style="color: inherit; text-decoration: none"
+                >nicolasgaudin13@gmail.com</a
+              ></span
+            ><span style="display: block; margin-top: 3px"
+              ><a href="tel:+33787060165" style="color: inherit; text-decoration: none">07 87 06 01 65</a></span
+            >
           </figcaption>
         </figure>
       </div>
     </header>
-
-    <!-- ============================================================
-         CONTENU PRINCIPAL
-         ============================================================ -->
     <main id="contenu">
-
-      <!-- ============================================================
-           3. SAVOIR-FAIRE : DEUX AXES ET SCHÉMA MÉTIER
-           ============================================================ -->
       <section class="section" id="expertise">
         <div class="container">
           <div class="section-head expertise-heading">
@@ -108,58 +72,61 @@
               <p class="eyebrow">Ce que je peux apporter</p>
               <h2>Deux savoir-faire complémentaires</h2>
               <p class="expertise-intro">
-                Préparer des données pour un nouvel usage ou développer les applications qui les exploitent au quotidien.
+                Préparer des données pour un nouvel usage ou développer les applications qui les exploitent au
+                quotidien.
               </p>
             </div>
           </div>
-          <!-- Les deux axes -->
           <div class="axis-grid">
             <article class="axis">
               <p class="axis-type">Data Engineering &amp; IA</p>
               <h3>Préparer des données fiables pour un nouvel usage</h3>
               <p>Comprendre, nettoyer et structurer les informations existantes selon les règles de votre métier.</p>
               <ul class="check-list">
-                <li>Migrer les données d’un ancien ERP, d’un logiciel ou de fichiers Excel vers une nouvelle base de données.</li>
                 <li>
-                  Assister les équipes chargées de la qualité des données : identifier les incohérences et harmoniser les informations
-                  (clients, produits, données scientifiques).
+                  Migrer les données d’un ancien ERP, d’un logiciel ou de fichiers Excel vers une nouvelle base de
+                  données.
+                </li>
+                <li>
+                  Assister les équipes chargées de la qualité des données : identifier les incohérences et harmoniser
+                  les informations (clients, produits, données scientifiques).
                 </li>
                 <li>Préparer des données pour les analyses, les rapports et les tableaux de bord.</li>
               </ul>
-              <a class="text-link" href="#preetl">
-                Voir le projet PreETL-DQC
-                <span aria-hidden="true">→</span>
-              </a>
+              <a class="text-link" href="#preetl">Voir le projet PreETL-DQC <span aria-hidden="true">→</span></a>
             </article>
             <article class="axis axis-second">
               <p class="axis-type">Software Engineering &amp; IA</p>
               <h3>Créer des applications métier assistées par l’IA</h3>
-              <p>Développer des outils qui simplifient la gestion, le suivi et les actions quotidiennes des utilisateurs.</p>
+              <p>
+                Développer des outils qui simplifient la gestion, le suivi et les actions quotidiennes des utilisateurs.
+              </p>
               <ul class="check-list">
                 <li>
-                  Créer et mettre à jour des dossiers à partir d’e-mails et de documents : dossiers clients, candidatures, demandes SAV ou
-                  interventions.
+                  Créer et mettre à jour des dossiers à partir d’e-mails et de documents : dossiers clients,
+                  candidatures, demandes SAV ou interventions.
                 </li>
-                <li>Développer des copilotes qui identifient les prochaines actions à effectuer à partir des informations du dossier.</li>
                 <li>
-                  Automatiser le suivi des échéances et les relances, avec des règles contrôlées par le code et une validation humaine.
+                  Développer des copilotes qui identifient les prochaines actions à effectuer à partir des informations
+                  du dossier.
+                </li>
+                <li>
+                  Automatiser le suivi des échéances et les relances, avec des règles contrôlées par le code et une
+                  validation humaine.
                 </li>
               </ul>
-              <a class="text-link" href="#suivi">
-                Voir le projet de suivi de dossiers
-                <span aria-hidden="true">→</span>
-              </a>
+              <a class="text-link" href="#suivi"
+                >Voir le projet de suivi de dossiers <span aria-hidden="true">→</span></a
+              >
             </article>
           </div>
 
-          <!-- Schéma « De vos informations à vos usages métier » -->
           <section class="metier-map" aria-labelledby="metier-map-title">
             <div class="metier-map-heading">
               <h3 id="metier-map-title">De vos informations à vos usages métier</h3>
               <p>
-                Transformer vos informations en données fiables et en outils de travail adaptés à votre activité, en associant
-                <strong>développement informatique</strong>, <strong>intelligence artificielle</strong> et
-                <strong>expertise humaine</strong>.
+                Une IA qui comprend vos données, des contrôles qui les fiabilisent et des experts qui lèvent les
+                incertitudes.
               </p>
             </div>
             <div class="metier-map-flow">
@@ -168,7 +135,7 @@
                   <h4>Vos sources</h4>
                   <ul class="metier-source-list">
                     <li>Documents et e-mails</li>
-                    <li>Fichiers Excel / CSV</li>
+                    <li>Fichiers Excel et CSV</li>
                     <li>Bases de données</li>
                     <li>Logiciels existants</li>
                   </ul>
@@ -176,70 +143,67 @@
                 <div class="metier-connector" aria-hidden="true"><span>→</span></div>
                 <div class="metier-core">
                   <div class="metier-reference">
-                    <strong>Vos connaissances et règles métier</strong>
-                    <span>Critères de validation, nomenclatures et règles propres à votre activité.</span>
+                    <strong>Règles et référentiels métier</strong><span>Connaissances et règles de gestion</span>
                   </div>
                   <div class="metier-ref-arrow" aria-hidden="true">↓</div>
                   <div class="metier-engine">
                     <div class="metier-stage">
                       <span class="metier-stage-icon" aria-hidden="true">IA</span>
                       <div>
-                        <h4>Comprendre – Intelligence artificielle</h4>
-                        <p>Extraire les informations utiles de vos documents et données, comprendre leur signification et les organiser.</p>
+                        <h4>Comprendre</h4>
+                        <p>Interpréter et structurer les informations à partir des connaissances métier.</p>
                       </div>
                     </div>
                     <div class="metier-stage-line" aria-hidden="true"></div>
                     <div class="metier-stage">
                       <span class="metier-stage-icon metier-code-icon" aria-hidden="true">✓</span>
                       <div>
-                        <h4>Contrôler – Règles informatiques</h4>
-                        <p>Détecter les erreurs, les incohérences et les informations manquantes. Vérifier leur conformité à vos règles métier.</p>
+                        <h4>Contrôler</h4>
+                        <p>Vérifier les sources, les valeurs et la conformité aux règles par le code.</p>
                       </div>
                     </div>
                   </div>
                 </div>
                 <div class="metier-connector metier-conforme">
-                  <span aria-hidden="true">→</span>
-                  <small>Conforme</small>
+                  <span aria-hidden="true">→</span><small>Conforme</small>
                 </div>
                 <div class="metier-outputs">
                   <h4>Vos usages métier</h4>
                   <div class="metier-target">
-                    <b>Des données fiables et exploitables</b>
-                    <p>
-                      Nettoyer, structurer et centraliser vos données, les transférer vers de nouveaux logiciels et créer des tableaux de
-                      bord pour faciliter vos analyses.
-                    </p>
+                    <b>Ingénierie des données</b>
+                    <p>Préparation et migration des données, mise en qualité, analyses et tableaux de bord.</p>
                   </div>
                   <div class="metier-target">
-                    <b>Des applications adaptées à votre activité</b>
+                    <b>Applications métier sur mesure</b>
                     <p>
-                      Gérer vos dossiers clients et fournisseurs, suivre vos tâches et échéances, automatiser les relances et intégrer des
-                      assistants IA pour accompagner vos équipes.
+                      Gestion des dossiers clients et fournisseurs, suivi des tâches et des échéances, relances
+                      automatiques et copilotes IA pour assister vos équipes.
                     </p>
                   </div>
                 </div>
               </div>
               <div class="metier-branch">
-                <span class="metier-branch-label">Lorsqu’une information est incertaine</span>
+                <span class="metier-branch-label">Si une information est incertaine</span>
               </div>
               <div class="metier-loop">
                 <div class="metier-loop-stage">
-                  <h4>L’IA pose une question</h4>
-                  <p>Identifie précisément ce qui doit être clarifié.</p>
+                  <h4>L’IA interroge</h4>
+                  <p>Formule des questions ciblées.</p>
                 </div>
                 <div class="metier-loop-arrow" aria-hidden="true">→</div>
                 <div class="metier-loop-stage">
-                  <h4>Votre équipe valide</h4>
-                  <p>Confirme ou corrige l’information.</p>
+                  <h4>L’expert clarifie</h4>
+                  <p>Corrige ou confirme l’information.</p>
                 </div>
                 <div class="metier-loop-arrow" aria-hidden="true">→</div>
                 <div class="metier-loop-stage">
-                  <h4>La solution capitalise</h4>
-                  <p>Réutilise les connaissances validées lors des prochains traitements.</p>
+                  <h4>Le référentiel s’enrichit</h4>
+                  <p>Conserve les connaissances réutilisables validées.</p>
                 </div>
               </div>
-              <div class="metier-return"><strong>Enrichissement progressif des connaissances métier</strong></div>
+              <div class="metier-return">
+                <strong>Retour aux règles et référentiels métier pour une nouvelle analyse</strong>
+              </div>
               <svg class="metier-wires" aria-hidden="true">
                 <defs>
                   <marker id="metier-green-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
@@ -265,16 +229,65 @@
                   stroke-linejoin="round"
                   marker-end="url(#metier-orange-arrow)"
                 />
-                <path class="metier-wire-next" fill="none" stroke="#a87531" stroke-width="2" marker-end="url(#metier-orange-arrow)" />
+                <path
+                  class="metier-wire-next"
+                  fill="none"
+                  stroke="#a87531"
+                  stroke-width="2"
+                  marker-end="url(#metier-orange-arrow)"
+                />
               </svg>
             </div>
+            <script>
+              (() => {
+                const f = document.querySelector(".metier-map-flow");
+                const q = (s) => f.querySelector(s);
+                function draw() {
+                  const b = f.getBoundingClientRect();
+                  const r = (s) => {
+                    const a = q(s).getBoundingClientRect();
+                    return {
+                      l: a.left - b.left,
+                      r: a.right - b.left,
+                      t: a.top - b.top,
+                      b: a.bottom - b.top,
+                      x: a.left - b.left + a.width / 2,
+                      y: a.top - b.top + a.height / 2,
+                    };
+                  };
+                  const ref = r(".metier-reference"),
+                    eng = r(".metier-engine"),
+                    label = r(".metier-branch-label"),
+                    first = r(".metier-loop-stage"),
+                    last = r(".metier-loop-stage:last-child"),
+                    loop = r(".metier-loop"),
+                    ret = r(".metier-return");
+                  const mobile = matchMedia("(max-width:800px)").matches;
+                  const lane = -14;
+                  const bottom = ret.b + 8;
+                  q(".metier-wire-return").setAttribute(
+                    "d",
+                    `M ${last.x} ${loop.b} V ${bottom} H ${lane} V ${ref.y} H ${ref.l - 2}`,
+                  );
+                  const mid = (eng.b + label.t) / 2;
+                  q(".metier-wire-branch").setAttribute(
+                    "d",
+                    mobile ? "" : `M ${eng.x} ${eng.b} V ${mid} H ${label.x} V ${label.t - 2}`,
+                  );
+                  const y = (label.b + loop.t) / 2;
+                  q(".metier-wire-next").setAttribute(
+                    "d",
+                    `M ${label.x} ${label.b} V ${y} H ${first.x} V ${loop.t - 2}`,
+                  );
+                }
+                new ResizeObserver(draw).observe(f);
+                window.addEventListener("load", draw);
+                draw();
+              })();
+            </script>
           </section>
         </div>
       </section>
-
-      <!-- ============================================================
-           4. RÉALISATIONS : PREETL-DQC ET SUIVI DE DOSSIERS
-           ============================================================ -->
       <section class="section section-tint" id="projets">
         <div class="container">
           <div class="section-head">
@@ -282,12 +295,12 @@
               <p class="eyebrow">Réalisations</p>
               <h2>Deux applications concrètes</h2>
               <p class="projects-subtitle">
-                De la qualité des données à la gestion de dossiers : une même exigence de qualité, de contrôle et de traçabilité.
+                De la qualité des données à la gestion de dossiers : une même exigence de qualité, de contrôle et de
+                traçabilité.
               </p>
             </div>
           </div>
           <div class="projects">
-            <!-- Projet 1 : PreETL-DQC -->
             <article class="project" id="preetl">
               <div class="project-media">
                 <button
@@ -296,55 +309,59 @@
                   data-zoom="assets/preetl_architecture.jpg"
                   data-caption="PreETL-DQC — schéma de principe"
                 >
-                  <img src="assets/preetl_architecture.jpg" alt="Architecture de principe de PreETL-DQC" loading="lazy" />
-                  <span class="enlarge">Agrandir ↗</span>
+                  <img
+                    src="assets/preetl_architecture.jpg"
+                    alt="Architecture de principe de PreETL-DQC"
+                    loading="lazy"
+                  /><span class="enlarge">Agrandir ↗</span>
                 </button>
               </div>
               <div class="project-body">
                 <p class="project-type">Qualité et migration des données</p>
                 <h3>PreETL-DQC</h3>
                 <p class="project-intro">
-                  Transformer des données hétérogènes en informations fiables et structurées pour de nouveaux usages métier.
+                  Transformer des données hétérogènes en informations fiables et structurées pour de nouveaux usages
+                  métier.
                 </p>
                 <dl>
-                  <div class="dl-besoin">
+                  <div>
                     <dt>Le besoin</dt>
                     <dd>
-                      Centraliser les données de différents fichiers dans une base destinée à alimenter des applications métier, des outils
-                      de suivi, de visualisation et d’analyse.
+                      Centraliser les données de différents fichiers dans une base destinée à alimenter des applications
+                      métier, des outils de suivi, de visualisation et d’analyse.
                     </dd>
                   </div>
-                  <div class="dl-difficulte">
+                  <div>
                     <dt>La difficulté</dt>
                     <dd>
-                      Les informations sont mélangées, parfois ambiguës, et utilisent des abréviations ou des conventions métier qui
-                      compliquent leur migration.
+                      Les informations sont mélangées, parfois ambiguës, et utilisent des abréviations ou des
+                      conventions métier qui compliquent leur migration.
                     </dd>
                   </div>
-                  <div class="dl-solution">
+                  <div>
                     <dt>La solution</dt>
                     <dd>
-                      L’IA identifie et décompose les informations, puis propose leur destination. Le code contrôle les règles métier. Les
-                      experts clarifient les incertitudes et enrichissent les connaissances réutilisables.
+                      L’IA identifie et décompose les informations, puis propose leur destination. Le code contrôle les
+                      règles métier. Les experts clarifient les incertitudes et enrichissent les connaissances
+                      réutilisables.
                     </dd>
                   </div>
-                  <div class="dl-resultat">
+                  <div>
                     <dt>Le résultat</dt>
                     <dd>
-                      Des données fiables et structurées, prêtes à intégrer une base pour consulter, gérer, suivre et analyser les
-                      informations dans de nouvelles applications métier.
+                      Des données fiables et structurées, prêtes à intégrer une base pour consulter, gérer, suivre et
+                      analyser les informations dans de nouvelles applications métier.
                     </dd>
                   </div>
                 </dl>
                 <div class="project-footer">
-                  <span>Évaluation : 70 cas · 7 modèles · 1 489 essais retenus</span>
-                  <a class="text-link" href="assets/article_PreETL-DQC_sans_annexes.pdf" target="_blank" rel="noopener">
-                    Lire le projet d’article ↗
-                  </a>
+                  <span>Évaluation : 70 cas · 7 modèles · 1 489 essais retenus</span
+                  ><a class="text-link" href="assets/article_PreETL-DQC_sans_annexes.pdf" target="_blank" rel="noopener"
+                    >Lire le projet d’article ↗</a
+                  >
                 </div>
               </div>
             </article>
-            <!-- Projet 2 : suivi de dossiers -->
             <article class="project" id="suivi">
               <div class="project-media">
                 <video
@@ -355,59 +372,58 @@
                   src="assets/demo_suivi_dossiers.mp4"
                   aria-label="Démonstration vidéo de l’application de suivi de dossiers"
                 >
-                  Votre navigateur ne lit pas la vidéo.
-                  <a href="assets/demo_suivi_dossiers.mp4">Ouvrir la vidéo.</a>
+                  Votre navigateur ne lit pas la vidéo. <a href="assets/demo_suivi_dossiers.mp4">Ouvrir la vidéo.</a>
                 </video>
               </div>
               <div class="project-body">
                 <p class="project-type">Applications et copilotes métier</p>
                 <h3>Suivi de dossiers</h3>
                 <p class="project-intro">
-                  Centraliser les informations et simplifier la gestion des dossiers grâce à une application métier intelligente.
+                  Centraliser les informations et simplifier la gestion des dossiers grâce à une application métier
+                  intelligente.
                 </p>
                 <dl>
-                  <div class="dl-besoin">
+                  <div>
                     <dt>Le besoin</dt>
                     <dd>
-                      Disposer d’un outil unique pour gérer les dossiers clients et fournisseurs, suivre leur avancement, les tâches à
-                      effectuer et les échéances.
+                      Disposer d’un outil unique pour gérer les dossiers clients et fournisseurs, suivre leur
+                      avancement, les tâches à effectuer et les échéances.
                     </dd>
                   </div>
-                  <div class="dl-difficulte">
+                  <div>
                     <dt>La difficulté</dt>
                     <dd>
-                      Les informations sont dispersées dans des tableaux, des e-mails et des documents. Leur saisie et leur suivi manuels
-                      entraînent des risques d’erreurs et d’oublis.
+                      Les informations sont dispersées dans des tableaux, des e-mails et des documents. Leur saisie et
+                      leur suivi manuels entraînent des risques d’erreurs et d’oublis.
                     </dd>
                   </div>
-                  <div class="dl-solution">
+                  <div>
                     <dt>La solution</dt>
                     <dd>
-                      L’IA crée et actualise les dossiers. Un copilote propose les actions. Le code contrôle les données, calcule les
-                      échéances et automatise les relances. L’utilisateur valide les modifications, source à l’appui.
+                      L’IA crée et actualise les dossiers. Un copilote propose les actions. Le code contrôle les
+                      données, calcule les échéances et automatise les relances. L’utilisateur valide les modifications,
+                      source à l’appui.
                     </dd>
                   </div>
-                  <div class="dl-resultat">
+                  <div>
                     <dt>Le résultat</dt>
                     <dd>
-                      Une application métier centralisée pour consulter les dossiers, suivre les activités, réduire les tâches répétitives
-                      et assister les équipes dans leurs actions quotidiennes.
+                      Une application métier centralisée pour consulter les dossiers, suivre les activités, réduire les
+                      tâches répétitives et assister les équipes dans leurs actions quotidiennes.
                     </dd>
                   </div>
                 </dl>
                 <div class="project-footer">
-                  <span>Évaluation : 11 modèles comparés · qualité, coût et rapidité</span>
-                  <a class="text-link" href="assets/demo_suivi_dossiers.mp4" target="_blank" rel="noopener">Ouvrir la vidéo ↗</a>
+                  <span>Évaluation : 11 modèles comparés · qualité, coût et rapidité</span
+                  ><a class="text-link" href="assets/demo_suivi_dossiers.mp4" target="_blank" rel="noopener"
+                    >Ouvrir la vidéo ↗</a
+                  >
                 </div>
               </div>
             </article>
           </div>
         </div>
       </section>
-
-      <!-- ============================================================
-           5. ARTICLE, FORMATION ET CV
-           ============================================================ -->
       <section class="section resources" id="travaux">
         <div class="container">
           <div class="section-head">
@@ -415,87 +431,100 @@
               <p class="eyebrow">Recherche &amp; transmission</p>
               <h2>Un travail documenté, des connaissances à transmettre</h2>
               <p class="projects-subtitle" style="color: #d0dfdf">
-                De l’expérimentation à la transmission : comprendre, concevoir et évaluer des solutions d’intelligence artificielle adaptées
-                aux besoins métier.
+                De l’expérimentation à la transmission : comprendre, concevoir et évaluer des solutions d’intelligence
+                artificielle adaptées aux besoins métier.
               </p>
             </div>
           </div>
-          <!-- Article et support de formation -->
           <div class="resource-grid">
             <article class="resource-card">
-              <a class="resource-preview paper" href="assets/article_PreETL-DQC_sans_annexes.pdf" target="_blank" rel="noopener">
-                <img src="assets/couv_article.jpg" alt="Couverture du projet d’article PreETL-DQC" loading="lazy" />
-              </a>
+              <a
+                class="resource-preview paper"
+                href="assets/article_PreETL-DQC_sans_annexes.pdf"
+                target="_blank"
+                rel="noopener"
+                ><img src="assets/couv_article.jpg" alt="Couverture du projet d’article PreETL-DQC" loading="lazy"
+              /></a>
               <div class="resource-body">
                 <p class="resource-type">Recherche · PDF · 34 pages</p>
                 <h3>PreETL-DQC : préparer les données avec les LLM</h3>
                 <p>
-                  Une démarche de recherche sur l’utilisation de l’IA pour comprendre, fiabiliser et structurer des données hétérogènes.
-                  L’article présente une architecture associant connaissances métier, modèles d’IA, contrôles par le code et expertise
-                  humaine.
+                  Une démarche de recherche sur l’utilisation de l’IA pour comprendre, fiabiliser et structurer des
+                  données hétérogènes. L’article présente une architecture associant connaissances métier, modèles d’IA,
+                  contrôles par le code et expertise humaine.
                 </p>
                 <p class="resource-detail">
-                  Méthodologie, comparaison de sept modèles, évaluation de la qualité des réponses, de la fiabilité, des coûts et des temps
-                  de traitement. Version sans annexes.
+                  Méthodologie, comparaison de sept modèles, évaluation de la qualité des réponses, de la fiabilité, des
+                  coûts et des temps de traitement. Version sans annexes.
                 </p>
-                <a class="button button-dark" href="assets/article_PreETL-DQC_sans_annexes.pdf" target="_blank" rel="noopener">
-                  Lire le projet d’article ↗
-                </a>
+                <a
+                  class="button button-dark"
+                  href="assets/article_PreETL-DQC_sans_annexes.pdf"
+                  target="_blank"
+                  rel="noopener"
+                  >Lire le projet d’article ↗</a
+                >
               </div>
             </article>
             <article class="resource-card">
-              <a class="resource-preview slides" href="assets/cours_IA_donnees_metier_v2.pdf" target="_blank" rel="noopener">
-                <img src="assets/couv_cours.jpg" alt="Couverture du support de formation IA et données métier" loading="lazy" />
-              </a>
+              <a
+                class="resource-preview slides"
+                href="assets/cours_IA_donnees_metier_v2.pdf"
+                target="_blank"
+                rel="noopener"
+                ><img
+                  src="assets/couv_cours.jpg"
+                  alt="Couverture du support de formation IA et données métier"
+                  loading="lazy"
+              /></a>
               <div class="resource-body">
                 <p class="resource-type">Formation · PDF · 57 diapositives</p>
                 <h3>L’IA peut-elle vraiment comprendre votre métier ?</h3>
                 <p>
-                  Un parcours pédagogique pour comprendre le fonctionnement et les limites de l’IA, apprendre à lui transmettre les
-                  connaissances métier, contrôler ses réponses et l’intégrer dans des applications adaptées aux besoins des entreprises.
+                  Un parcours pédagogique pour comprendre le fonctionnement et les limites de l’IA, apprendre à lui
+                  transmettre les connaissances métier, contrôler ses réponses et l’intégrer dans des applications
+                  adaptées aux besoins des entreprises.
                 </p>
                 <p class="resource-detail">
-                  Cinq modules, exemples concrets, architectures logicielles, évaluations comparatives et démonstrations appliquées à la
-                  qualité des données et à la gestion de dossiers.
+                  Cinq modules, exemples concrets, architectures logicielles, évaluations comparatives et démonstrations
+                  appliquées à la qualité des données et à la gestion de dossiers.
                 </p>
-                <a class="button button-dark" href="assets/cours_IA_donnees_metier_v2.pdf" target="_blank" rel="noopener">
-                  Découvrir le support de formation ↗
-                </a>
+                <a
+                  class="button button-dark"
+                  href="assets/cours_IA_donnees_metier_v2.pdf"
+                  target="_blank"
+                  rel="noopener"
+                  >Découvrir le support de formation ↗</a
+                >
               </div>
             </article>
           </div>
-          <!-- CV et proposition d'intervention -->
           <div class="resource-bottom">
-            <a class="cv-card" href="assets/CV_Nicolas_Gaudin.pdf" target="_blank" rel="noopener">
-              <img src="assets/couv_cv.jpg" alt="" loading="lazy" />
+            <a class="cv-card" href="assets/CV_Nicolas_Gaudin.pdf" target="_blank" rel="noopener"
+              ><img src="assets/couv_cv.jpg" alt="" loading="lazy" />
               <div>
                 <strong>Mon CV</strong>
                 <p>Expériences, formations et compétences.</p>
               </div>
-              <span class="text-link">Consulter le PDF ↗</span>
-            </a>
+              <span class="text-link">Consulter le PDF ↗</span></a
+            >
             <div class="training">
               <div>
                 <h3>Conférence, masterclass ou formation</h3>
                 <p>
-                  Pour les équipes métier, data et informatique : apprendre à contextualiser l’IA, contrôler ses réponses, évaluer ses
-                  performances et identifier les usages adaptés à leurs besoins.
+                  Pour les équipes métier, data et informatique : apprendre à contextualiser l’IA, contrôler ses
+                  réponses, évaluer ses performances et identifier les usages adaptés à leurs besoins.
                 </p>
               </div>
               <a
                 class="button button-outline-dark"
                 href="mailto:nicolasgaudin13@gmail.com?subject=Formation%20IA%20et%20donn%C3%A9es%20m%C3%A9tier"
+                >Parlons-en ↗</a
               >
-                Parlons-en ↗
-              </a>
             </div>
           </div>
         </div>
       </section>
-
-      <!-- ============================================================
-           6. COMPÉTENCES : SIX CARTES
-           ============================================================ -->
       <section class="section section-tint" id="competences">
         <div class="container">
           <div class="section-head skills-heading">
@@ -503,8 +532,8 @@
               <p class="eyebrow">Savoir-faire technique</p>
               <h2>Ce que je peux apporter à une équipe</h2>
               <p class="projects-subtitle">
-                De la compréhension de vos besoins à la conception d’applications métier, en associant qualité des données, développement
-                logiciel et intelligence artificielle.
+                De la compréhension de vos besoins à la conception d’applications métier, en associant qualité des
+                données, développement logiciel et intelligence artificielle.
               </p>
             </div>
           </div>
@@ -525,8 +554,8 @@
               </div>
               <h3>Structurer et fiabiliser les données</h3>
               <p>
-                Comprendre vos informations, identifier les incohérences et organiser vos données selon vos règles métier pour faciliter
-                leur migration et leur exploitation.
+                Comprendre vos informations, identifier les incohérences et organiser vos données selon vos règles
+                métier pour faciliter leur migration et leur exploitation.
               </p>
               <span>Data Engineering · SQL · ETL · Modélisation</span>
             </article>
@@ -546,8 +575,8 @@
               </div>
               <h3>Développer des applications métier</h3>
               <p>
-                Concevoir des outils sur mesure pour centraliser vos informations, gérer vos dossiers, suivre vos activités et automatiser
-                vos processus quotidiens.
+                Concevoir des outils sur mesure pour centraliser vos informations, gérer vos dossiers, suivre vos
+                activités et automatiser vos processus quotidiens.
               </p>
               <span>Software Engineering · Interfaces · API · Bases de données</span>
             </article>
@@ -567,8 +596,8 @@
               </div>
               <h3>Intégrer l’IA dans vos outils</h3>
               <p>
-                Exploiter vos documents et vos données, automatiser leur traitement et développer des copilotes capables d’assister vos
-                équipes dans leurs tâches.
+                Exploiter vos documents et vos données, automatiser leur traitement et développer des copilotes capables
+                d’assister vos équipes dans leurs tâches.
               </p>
               <span>LLM · LiteLLM · Prompt &amp; Context Engineering</span>
             </article>
@@ -587,8 +616,8 @@
               </div>
               <h3>Contrôler et fiabiliser les résultats</h3>
               <p>
-                Vérifier les informations produites par l’IA, appliquer vos règles métier, assurer la traçabilité des traitements et
-                organiser la validation humaine.
+                Vérifier les informations produites par l’IA, appliquer vos règles métier, assurer la traçabilité des
+                traitements et organiser la validation humaine.
               </p>
               <span>Guardrails · Contrôles déterministes · Human-in-the-loop</span>
             </article>
@@ -607,8 +636,8 @@
               </div>
               <h3>Évaluer la qualité et les performances</h3>
               <p>
-                Construire des scénarios de tests, mesurer les erreurs, comparer les modèles et leurs coûts pour sélectionner les solutions
-                adaptées à vos besoins.
+                Construire des scénarios de tests, mesurer les erreurs, comparer les modèles et leurs coûts pour
+                sélectionner les solutions adaptées à vos besoins.
               </p>
               <span>Benchmark · Tests · Précision · F1 · Coût · Latence</span>
             </article>
@@ -627,18 +656,14 @@
               </div>
               <h3>Capitaliser les connaissances métier</h3>
               <p>
-                Formaliser le savoir-faire de vos équipes, conserver les connaissances validées par vos experts et les réutiliser pour
-                améliorer les traitements futurs.
+                Formaliser le savoir-faire de vos équipes, conserver les connaissances validées par vos experts et les
+                réutiliser pour améliorer les traitements futurs.
               </p>
               <span>Référentiels · Versionnement · Capitalisation · Réanalyse</span>
             </article>
           </div>
         </div>
       </section>
-
-      <!-- ============================================================
-           7. RÉSULTATS : GALERIE DE GRAPHIQUES
-           ============================================================ -->
       <section class="section" id="resultats">
         <div class="container">
           <div class="section-head">
@@ -650,16 +675,19 @@
               </p>
             </div>
           </div>
-          <!-- Boutons précédent / suivant -->
           <div class="gallery-controls">
             <span id="gallery-count" aria-live="polite">1 / 5</span>
             <div>
-              <button type="button" id="prev" aria-label="Graphique précédent">←</button>
-              <button type="button" id="next" aria-label="Graphique suivant">→</button>
+              <button type="button" id="prev" aria-label="Graphique précédent">←</button
+              ><button type="button" id="next" aria-label="Graphique suivant">→</button>
             </div>
           </div>
-          <!-- Les 5 graphiques -->
-          <div class="gallery" id="gallery" tabindex="0" aria-label="Galerie de graphiques, utiliser les touches fléchées">
+          <div
+            class="gallery"
+            id="gallery"
+            tabindex="0"
+            aria-label="Galerie de graphiques, utiliser les touches fléchées"
+          >
             <figure class="graph">
               <button
                 class="image-button"
@@ -671,8 +699,7 @@
                   src="assets/res_connaissances.jpg"
                   alt="Diagnostic des fragments : comparaison avec et sans connaissances métier"
                   loading="lazy"
-                />
-                <span class="enlarge">Agrandir ↗</span>
+                /><span class="enlarge">Agrandir ↗</span>
               </button>
               <figcaption>
                 <h3>Les connaissances métier font la différence</h3>
@@ -681,9 +708,17 @@
               </figcaption>
             </figure>
             <figure class="graph">
-              <button class="image-button" type="button" data-zoom="assets/res_modeles.jpg" data-caption="Comparer le coût et la qualité">
-                <img src="assets/res_modeles.jpg" alt="Comparaison du coût et de la qualité des modèles sur PreETL-DQC" loading="lazy" />
-                <span class="enlarge">Agrandir ↗</span>
+              <button
+                class="image-button"
+                type="button"
+                data-zoom="assets/res_modeles.jpg"
+                data-caption="Comparer le coût et la qualité"
+              >
+                <img
+                  src="assets/res_modeles.jpg"
+                  alt="Comparaison du coût et de la qualité des modèles sur PreETL-DQC"
+                  loading="lazy"
+                /><span class="enlarge">Agrandir ↗</span>
               </button>
               <figcaption>
                 <h3>Mesurer avant de choisir un modèle</h3>
@@ -692,15 +727,25 @@
               </figcaption>
             </figure>
             <figure class="graph">
-              <button class="image-button" type="button" data-zoom="assets/res_suivi9.jpg" data-caption="Qualité, coût et rapidité">
-                <img src="assets/res_suivi9.jpg" alt="Comparaison de onze LLM sur le suivi de dossiers" loading="lazy" />
-                <span class="enlarge">Agrandir ↗</span>
+              <button
+                class="image-button"
+                type="button"
+                data-zoom="assets/res_suivi9.jpg"
+                data-caption="Qualité, coût et rapidité"
+              >
+                <img
+                  src="assets/res_suivi9.jpg"
+                  alt="Comparaison de onze LLM sur le suivi de dossiers"
+                  loading="lazy"
+                /><span class="enlarge">Agrandir ↗</span>
               </button>
               <figcaption>
                 <h3>Comparer qualité, coût et rapidité</h3>
                 <p>Choisir un modèle en tenant compte des besoins réels de l’application.</p>
-                <small>Suivi de dossiers · 11 modèles · benchmark du 10/11/2026.</small>
-                <a class="text-link" href="assets/graphique_llm.html" target="_blank" rel="noopener">Ouvrir le graphique interactif ↗</a>
+                <small>Suivi de dossiers · 11 modèles · benchmark du 10/11/2026.</small
+                ><a class="text-link" href="assets/graphique_llm.html" target="_blank" rel="noopener"
+                  >Ouvrir le graphique interactif ↗</a
+                >
               </figcaption>
             </figure>
             <figure class="graph">
@@ -710,8 +755,11 @@
                 data-zoom="assets/res_controles.jpg"
                 data-caption="Avant et après les contrôles du code"
               >
-                <img src="assets/res_controles.jpg" alt="Évaluation du copilote avant et après les contrôles du code" loading="lazy" />
-                <span class="enlarge">Agrandir ↗</span>
+                <img
+                  src="assets/res_controles.jpg"
+                  alt="Évaluation du copilote avant et après les contrôles du code"
+                  loading="lazy"
+                /><span class="enlarge">Agrandir ↗</span>
               </button>
               <figcaption>
                 <h3>Évaluer le système, pas seulement le modèle</h3>
@@ -720,13 +768,17 @@
               </figcaption>
             </figure>
             <figure class="graph">
-              <button class="image-button" type="button" data-zoom="assets/res_audit.jpg" data-caption="Auditer les justifications de l’IA">
+              <button
+                class="image-button"
+                type="button"
+                data-zoom="assets/res_audit.jpg"
+                data-caption="Auditer les justifications de l’IA"
+              >
                 <img
                   src="assets/res_audit.jpg"
                   alt="Exemple illustratif de deux réponses identiques avec des justifications différentes"
                   loading="lazy"
-                />
-                <span class="enlarge">Agrandir ↗</span>
+                /><span class="enlarge">Agrandir ↗</span>
               </button>
               <figcaption>
                 <h3>Vérifier pourquoi l’IA propose une réponse</h3>
@@ -736,32 +788,28 @@
             </figure>
           </div>
           <p class="gallery-note">
-            Les graphiques présentent les résultats des cas testés. Les protocoles et leurs limites sont détaillés dans le projet d’article
-            et le support de formation.
+            Les graphiques présentent les résultats des cas testés. Les protocoles et leurs limites sont détaillés dans
+            le projet d’article et le support de formation.
           </p>
         </div>
       </section>
-
-      <!-- ============================================================
-           8. PARCOURS : EXPÉRIENCES, FORMATION, PUBLICATIONS, COMPÉTENCES
-           ============================================================ -->
       <section class="section section-tint" id="parcours">
         <div class="container">
           <header class="cv-heading">
             <p class="eyebrow">Parcours</p>
             <h2>De la recherche scientifique à l’ingénierie des données et de l’IA</h2>
             <p class="cv-intro">
-              Un parcours associant expertise scientifique, ingénierie des données, Business Intelligence et développement logiciel. De la
-              migration de données par des traitements ETL classiques à la conception d’applications intégrant l’intelligence artificielle,
-              je mobilise les technologies adaptées à chaque problématique métier.
+              Un parcours associant expertise scientifique, ingénierie des données, Business Intelligence et
+              développement logiciel. De la migration de données par des traitements ETL classiques à la conception
+              d’applications intégrant l’intelligence artificielle, je mobilise les technologies adaptées à chaque
+              problématique métier.
             </p>
           </header>
-          <!-- Expériences professionnelles -->
           <ol class="cv-track">
             <li class="cv-entry">
-              <span class="cv-date">2026 – aujourd’hui</span>
-              <span class="cv-symbol">
-                <svg
+              <span class="cv-date">2026 – aujourd’hui</span
+              ><span class="cv-symbol"
+                ><svg
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -771,23 +819,22 @@
                   aria-hidden="true"
                 >
                   <rect x="3" y="4" width="18" height="13" />
-                  <path d="M8 21h8m-4-4v4M8 9h8m-8 4h5" />
-                </svg>
-              </span>
+                  <path d="M8 21h8m-4-4v4M8 9h8m-8 4h5" /></svg
+              ></span>
               <div class="cv-experience">
                 <h3>AI Engineer · Full-Stack Developer</h3>
                 <p class="cv-org">Projet personnel</p>
                 <p>
-                  Conception et développement d’une application de gestion et de suivi de dossiers clients et fournisseurs. Intégration de
-                  l’IA pour analyser les documents, automatiser la saisie et assister les utilisateurs. Comparaison de 11 modèles
-                  d’intelligence artificielle.
+                  Conception et développement d’une application de gestion et de suivi de dossiers clients et
+                  fournisseurs. Intégration de l’IA pour analyser les documents, automatiser la saisie et assister les
+                  utilisateurs. Comparaison de 11 modèles d’intelligence artificielle.
                 </p>
               </div>
             </li>
             <li class="cv-entry">
-              <span class="cv-date">2025 – nov. 2026</span>
-              <span class="cv-symbol">
-                <svg
+              <span class="cv-date">2025 – nov. 2026</span
+              ><span class="cv-symbol"
+                ><svg
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -797,22 +844,22 @@
                   aria-hidden="true"
                 >
                   <ellipse cx="12" cy="5" rx="8" ry="3" />
-                  <path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0" />
-                </svg>
-              </span>
+                  <path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0" /></svg
+              ></span>
               <div class="cv-experience">
                 <h3>AI Engineer · Data Engineer</h3>
                 <p class="cv-org">HORIGENE, CIRI-INSERM, Lyon</p>
                 <p>
-                  Développement d’une solution intelligente de préparation des données avant leur migration vers une nouvelle base de
-                  données. Identification des incohérences, structuration des informations et contrôle de leur conformité aux règles métier.
+                  Développement d’une solution intelligente de préparation des données avant leur migration vers une
+                  nouvelle base de données. Identification des incohérences, structuration des informations et contrôle
+                  de leur conformité aux règles métier.
                 </p>
               </div>
             </li>
             <li class="cv-entry">
-              <span class="cv-date">2023 – 2025</span>
-              <span class="cv-symbol">
-                <svg
+              <span class="cv-date">2023 – 2025</span
+              ><span class="cv-symbol"
+                ><svg
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -821,23 +868,23 @@
                   stroke-linejoin="round"
                   aria-hidden="true"
                 >
-                  <path d="M3 3v18h18M7 17v-5m5 5V7m5 10V4" />
-                </svg>
-              </span>
+                  <path d="M3 3v18h18M7 17v-5m5 5V7m5 10V4" /></svg
+              ></span>
               <div class="cv-experience">
                 <h3>Développeur Full Stack · Data Engineer</h3>
                 <p class="cv-org">HORIGENE, CIRI-INSERM, Lyon</p>
                 <p>
-                  Développement d’une application web de gestion des données de laboratoire. Conception d’un entrepôt de données, mise en
-                  place de traitements ETL et création de tableaux de bord Power BI pour centraliser, analyser et visualiser les
-                  informations scientifiques. Projet soutenu par le comité d’incubation IMT Nord Europe.
+                  Développement d’une application web de gestion des données de laboratoire. Conception d’un entrepôt de
+                  données, mise en place de traitements ETL et création de tableaux de bord Power BI pour centraliser,
+                  analyser et visualiser les informations scientifiques. Projet soutenu par le comité d’incubation IMT
+                  Nord Europe.
                 </p>
               </div>
             </li>
             <li class="cv-entry">
-              <span class="cv-date">2022 – 2024</span>
-              <span class="cv-symbol">
-                <svg
+              <span class="cv-date">2022 – 2024</span
+              ><span class="cv-symbol"
+                ><svg
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -849,22 +896,21 @@
                   <circle cx="5" cy="5" r="3" />
                   <circle cx="19" cy="7" r="3" />
                   <circle cx="10" cy="19" r="3" />
-                  <path d="m8 5 8 2m1 3-5 6M6 8l3 8" />
-                </svg>
-              </span>
+                  <path d="m8 5 8 2m1 3-5 6M6 8l3 8" /></svg
+              ></span>
               <div class="cv-experience">
                 <h3>Ingénieur en biologie computationnelle</h3>
                 <p class="cv-org">HORIGENE, CIRI-INSERM et IBCP, Lyon</p>
                 <p>
-                  Utilisation de l’intelligence artificielle et du calcul haute performance pour prédire la structure des protéines avec
-                  AlphaFold et étudier leur comportement par simulation numérique.
+                  Utilisation de l’intelligence artificielle et du calcul haute performance pour prédire la structure
+                  des protéines avec AlphaFold et étudier leur comportement par simulation numérique.
                 </p>
               </div>
             </li>
             <li class="cv-entry">
-              <span class="cv-date">2012 – 2018</span>
-              <span class="cv-symbol">
-                <svg
+              <span class="cv-date">2012 – 2018</span
+              ><span class="cv-symbol"
+                ><svg
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -873,20 +919,18 @@
                   stroke-linejoin="round"
                   aria-hidden="true"
                 >
-                  <path d="M9 3h6m-5 0v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M7 15h10" />
-                </svg>
-              </span>
+                  <path d="M9 3h6m-5 0v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M7 15h10" /></svg
+              ></span>
               <div class="cv-experience">
                 <h3>Ingénieur d’études en biochimie</h3>
                 <p class="cv-org">VECT-HORUS, Hôpital Nord de Marseille</p>
                 <p>
-                  Travaux de recherche sur le développement de solutions permettant aux médicaments d’atteindre le cerveau, avec une
-                  contribution à plusieurs publications scientifiques.
+                  Travaux de recherche sur le développement de solutions permettant aux médicaments d’atteindre le
+                  cerveau, avec une contribution à plusieurs publications scientifiques.
                 </p>
               </div>
             </li>
           </ol>
-          <!-- Formation et publications -->
           <div class="cv-details">
             <section>
               <h3>Formation</h3>
@@ -916,7 +960,6 @@
               <p class="cv-org">Références détaillées dans le CV.</p>
             </section>
           </div>
-          <!-- Compétences techniques -->
           <section class="cv-tools">
             <h3>Compétences techniques</h3>
             <div class="cv-tool-grid">
@@ -927,12 +970,17 @@
               </div>
               <div>
                 <h4>Business Intelligence &amp; Reporting</h4>
-                <p>Entrepôts de données, modélisation dimensionnelle, indicateurs de performance et tableaux de bord.</p>
+                <p>
+                  Entrepôts de données, modélisation dimensionnelle, indicateurs de performance et tableaux de bord.
+                </p>
                 <p class="cv-tech-stack">Power BI · Snowflake · Data Warehouse · Data Mart · KPI</p>
               </div>
               <div>
                 <h4>Intelligence artificielle &amp; LLM</h4>
-                <p>Intégration de modèles, contextualisation, agents IA, assistants métier et évaluation des performances.</p>
+                <p>
+                  Intégration de modèles, contextualisation, agents IA, assistants métier et évaluation des
+                  performances.
+                </p>
                 <p class="cv-tech-stack">LiteLLM · Pydantic AI · LangChain · RAG · Scikit-learn</p>
               </div>
               <div>
@@ -952,17 +1000,14 @@
               </div>
             </div>
           </section>
-          <!-- Bouton vers le CV -->
           <div class="cv-action">
-            <a class="button button-dark" href="assets/CV_Nicolas_Gaudin.pdf" target="_blank" rel="noopener">Voir le CV détaillé ↗</a>
+            <a class="button button-dark" href="assets/CV_Nicolas_Gaudin.pdf" target="_blank" rel="noopener"
+              >Voir le CV détaillé ↗</a
+            >
           </div>
         </div>
       </section>
     </main>
-
-    <!-- ============================================================
-         9. PIED DE PAGE ET CONTACT
-         ============================================================ -->
     <footer class="footer" id="contact">
       <div class="container footer-grid">
         <div>
@@ -970,23 +1015,17 @@
           <p>Poste, mission, collaboration, conférence ou formation autour des données et de l’IA.</p>
         </div>
         <div>
-          <a class="button" href="mailto:nicolasgaudin13@gmail.com">Me contacter ↗</a>
-          <a class="footer-email" href="mailto:nicolasgaudin13@gmail.com">nicolasgaudin13@gmail.com</a>
+          <a class="button" href="mailto:nicolasgaudin13@gmail.com">Me contacter ↗</a
+          ><a class="footer-email" href="mailto:nicolasgaudin13@gmail.com">nicolasgaudin13@gmail.com</a>
         </div>
       </div>
       <div class="container footer-bottom">
-        <span>Nicolas Gaudin · Lyon</span>
-        <a href="#accueil">Retour en haut ↑</a>
+        <span>Nicolas Gaudin · Lyon</span><a href="#accueil">Retour en haut ↑</a>
       </div>
     </footer>
-
-    <!-- ============================================================
-         10. FENÊTRE D'AGRANDISSEMENT DES IMAGES
-         ============================================================ -->
     <dialog id="lightbox" aria-label="Graphique agrandi">
       <div class="lightbox-inner">
-        <button type="button" id="close-lightbox" aria-label="Fermer">×</button>
-        <img id="lightbox-image" alt="" />
+        <button type="button" id="close-lightbox" aria-label="Fermer">×</button><img id="lightbox-image" alt="" />
         <p id="lightbox-caption"></p>
       </div>
     </dialog>

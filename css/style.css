@@ -3462,3 +3462,16 @@ p, dd, li { -webkit-hyphens: none; hyphens: none; word-break: normal; }
   .portfolio-disclosure > .portfolio-disclosure-summary { padding: 14px 16px; gap: 12px; }
   .portfolio-disclosure-copy small { font-size: .85rem; }
 }
+
+/* Accueil — Cartes des bénéfices métier */
+#valeur-ajoutee .value-band-grid {
+  gap: 16px;
+}
+
+#valeur-ajoutee .value-band-card {
+  background: #fff;
+  border: 1px solid #d6e3df;
+  border-radius: 14px;
+  padding: 20px 14px;
+  box-shadow: 0 4px 14px rgba(18, 50, 60, 0.045);
+}

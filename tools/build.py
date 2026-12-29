@@ -51,11 +51,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", default=".", help="Output folder, default: project root; use dist for a deployable copy.")
     args=parser.parse_args()
-    # Reconstituer la cascade V2 à partir de ses sources ordonnées.
-    # Les octets sont conservés : aucun changement de règles ou d'ordre.
-    styles = sorted((SRC / "styles").glob("*.css"))
-    if not styles: raise SystemExit("No CSS sources found.")
-    (ROOT / "css/style.css").write_bytes(b"".join(style.read_bytes() for style in styles))
+    # Le CSS n'est plus fabriqué ici : css/style.css est un vrai fichier, à modifier directement.
     output=(ROOT/args.out).resolve()
     if output != ROOT:
         if output != ROOT/"dist": raise SystemExit("Use --out dist (or omit --out for the local site).")

@@ -50,12 +50,12 @@ src/
   layouts/                     # Squelette, métadonnées et modèle de page
   components/                  # Menu, footer, visionneuse, cartes, indicateurs
   sections/                    # Le contenu métier, un fichier par section
-  styles/                      # CSS historique séparé en modules ordonnés
+  styles/                      # ARCHIVE (ancien découpage du CSS) : ne plus modifier
   pages/                       # Mentions légales source
   pages.json                   # Composition, titre, description, URL et aperçu social
 
 css/
-  style.css                    # Assemblage des sources CSS V2 (identique à la V2)
+  style.css                    # Le CSS principal : à modifier directement
   mobile.css                   # Responsive V2 (inchangé)
   desktop.css                  # Échelle 85 % V2 (inchangée)
   pages.css                    # Compléments de mise en page V3
@@ -83,10 +83,11 @@ node tests/check_analytics.js
 
 Le build ne modifie pas les textes source, ne télécharge rien, ne nécessite aucune
 dépendance externe et génère toutes les pages locales à partir des fragments.
-Le gros CSS historique est assemblé dans son ordre initial à partir des modules
-numérotés de src/styles, avec une sortie identique octet pour octet à la V2.
-Cela permet de le nettoyer progressivement plus tard sans changement de cascade
-non contrôlé. Les trois CSS historiques restent distincts des ajouts V3.
+Le build ne touche pas aux CSS : css/style.css, mobile.css, desktop.css et pages.css
+sont de vrais fichiers, à modifier directement. Le dossier src/styles est une
+archive de l'ancien découpage : il n'est plus utilisé.
+
+Pour tout lancer d'un coup sous Windows : double-clic sur construire.bat.
 
 Les liens CSS/JS contiennent une empreinte de leur contenu. Un changement de fichier
 produit une nouvelle URL, ce qui évite de réutiliser un ancien fichier en cache.
@@ -105,7 +106,7 @@ produit une nouvelle URL, ce qui évite de réutiliser un ancien fichier en cach
 - CV, diplômes, expériences, compétences : `src/sections/parcours.html`.
 - Navigation : `tools/build.py` (liste NAV), et `src/components/header.html`.
 - SEO propre à chaque page : `src/pages.json`.
-- Style V3 : `css/pages.css`, style historique : `src/styles/`.
+- Style : `css/style.css` (général), `css/pages.css` (pages V3), `css/mobile.css`, `css/desktop.css`.
 - Zoom grand écran : `css/desktop.css` (85 %, comme sur la V2).
 - Analytics : `analytics.js`.
 

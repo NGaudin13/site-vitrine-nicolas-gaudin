@@ -3247,3 +3247,193 @@ html {
   text-align-last: left;
   text-justify: inter-word;
 }
+
+
+/* ==========================================================
+   FINITION RESPONSIVE — typographie, rythme et confort tactile
+   ========================================================== */
+:root { font-size: 16px; --max: 1200px; --paragraph-align: justify; --radius: 18px; }
+html { -webkit-text-size-adjust: 100%; }
+.container { width: min(calc(100% - clamp(32px, 6vw, 88px)), var(--max)); }
+h1,h2,h3,h4 { text-wrap: balance; overflow-wrap: break-word; }
+h2 { font-size: clamp(1.7rem, 3vw, 2.65rem); }
+.section { padding-block: clamp(42px, 5.2vw, 76px); }
+.section-head { margin-bottom: clamp(22px, 3vw, 36px); }
+.section-subtitle { max-width: 76ch; }
+.hero { padding-block: clamp(36px, 5vw, 72px); }
+.hero h1 { font-size: clamp(2.15rem, 4vw, 3.65rem); line-height: 1.12; }
+.hero-lead { font-size: clamp(1rem, 1.4vw, 1.16rem); line-height: 1.72; }
+.hero-lead, .section-subtitle,
+#expertise .axis-grid .axis > p:not(.axis-type),
+#expertise .axis-grid .check-list li,
+#expertise .metier-map-heading p, #expertise .metier-stage p,
+#expertise .metier-target p, #expertise .metier-loop-stage p,
+#projets .project-intro, #projets .project dl dd,
+#autres-realisations .project-complement-description,
+#travaux .resource-grid .resource-intro, #travaux .resource-grid .resource-content li,
+#travaux .training p, #resultats .graph figcaption p,
+#resultats .evaluation-metric p, #competences .skill p,
+#parcours .cv-description, #parcours .cv-pub-note, #parcours .cv-journals,
+#parcours .cv-tool-description, .footer .footer-intro {
+  text-align: var(--paragraph-align); text-align-last: left; text-justify: auto;
+  -webkit-hyphens: none; hyphens: none; overflow-wrap: break-word; word-break: normal;
+  line-height: 1.65;
+}
+#expertise .axis-grid .check-list li strong { text-align: left; hyphens: none; }
+#expertise .metier-application-list p { text-align: left; }
+#projets .project, #travaux .resource-grid .resource-card, #competences .skill { border-radius: 18px; }
+#travaux .resource-grid .resource-footer .button { border-radius: 9px; }
+.button, .menu-toggle, .gallery-controls button, #close-lightbox { min-height: 44px; }
+.gallery-controls button, #close-lightbox { min-width: 44px; }
+.button { white-space: normal; }
+.nav-links .button { white-space: nowrap; }
+.project, .project-body, .resource-card, .axis, .hero-copy { min-width: 0; }
+#projets .project dl dd, #competences .skill p, #autres-realisations .project-complement-description { font-size: .98rem; }
+#projets .project-banner .project-intro, #travaux .resource-grid .resource-banner .resource-intro { font-size: 1rem; }
+#parcours .cv-description { font-size: .96rem; }
+@media (min-width: 1101px) {
+  .portrait { max-width: 320px; }
+  .nav-links { gap: clamp(10px, 1.4vw, 22px); }
+}
+/* Le schéma horizontal a besoin de largeur réelle, pas de texte miniature. */
+@media (min-width: 801px) and (max-width: 1100px) {
+  #expertise .metier-map-main { grid-template-columns: minmax(0,1fr) 30px minmax(0,1.5fr) 54px minmax(0,1.5fr); gap: 8px; }
+  #expertise .metier-stage { gap: 8px; }
+  #expertise .metier-stage-icon { flex-basis: 30px; width: 30px; height: 30px; }
+  #expertise .metier-stage p, #expertise .metier-target p, #expertise .metier-loop-stage p { text-align: left; }
+  #expertise .metier-connector small { white-space: normal; text-align: center; }
+}
+@media (max-width: 800px) {
+  .hero-grid { grid-template-columns: minmax(0,1fr); gap: 24px; }
+  .hero h1 { font-size: clamp(2rem, 6vw, 3rem); }
+  .portrait { justify-self: center; max-width: 540px; display: grid; grid-template-columns: minmax(0, .75fr) minmax(0,1.25fr); align-items: stretch; }
+  .portrait img { height: 100%; min-height: 0; aspect-ratio: auto; object-fit: cover; }
+  .portrait figcaption { align-content: center; padding: 18px; }
+  .portrait figcaption span { font-size: .86rem; }
+  #expertise .axis-grid, #projets .projects, #travaux .resource-grid { grid-template-columns: minmax(0,1fr); gap: 18px; grid-template-rows: none; }
+  #projets .project, #projets .project-body, #projets .project dl, #projets .project-banner { grid-row: auto; }
+  #projets .project, #projets .project-body { display: flex; flex-direction: column; }
+  #projets .project dl { grid-template-rows: none; }
+  #expertise .axis-grid .axis h3 { min-height: 0; }
+  #expertise .axis-grid .axis-type { font-size: 1.15rem; }
+  #expertise .axis-grid .check-list li { font-size: 1rem; }
+  #expertise .metier-map { padding: clamp(12px, 3vw, 24px); }
+  #expertise .metier-map-flow { margin-left: 0; }
+  #expertise .metier-stage p, #expertise .metier-target p, #expertise .metier-loop-stage p { font-size: .98rem; }
+  #travaux .resource-grid .resource-banner { min-height: 0; }
+  #competences .skills-grid { grid-auto-rows: auto; }
+  #competences .skill h3, #competences .skill span { min-height: 0; }
+  .js .nav-links.open { max-height: 72vh; max-height: 72dvh; overflow-y: auto; }
+}
+@media (max-width: 600px) {
+  .container { width: calc(100% - 32px); }
+  .nav-inner { min-height: 64px; padding-block: 9px; gap: 8px; }
+  .brand { gap: 8px; font-size: .95rem; }
+  .monogram { width: 34px; height: 34px; }
+  .nav-links > a:not(.button) { min-height: 44px; display: flex; align-items: center; }
+  .nav-links .button { width: 100%; }
+  .hero h1 { font-size: clamp(1.95rem, 8vw, 2.7rem); }
+  .hero-actions .button { min-height: 50px; }
+  .hero-foot { font-size: .88rem; }
+  .portrait { width: 100%; grid-template-columns: minmax(0,.68fr) minmax(0,1.32fr); }
+  .portrait figcaption { padding: 12px; }
+  .portrait figcaption strong { font-size: 1.04rem; }
+  .portrait figcaption span { font-size: .8rem; }
+  .value-band-grid { grid-template-columns: minmax(0,1fr); gap: 0; }
+  .value-band-card, .value-band-card:nth-child(even), .value-band-card:nth-last-child(-n + 2) { grid-column: auto; display: grid; grid-template-columns: 42px minmax(0,1fr); column-gap: 13px; row-gap: 5px; padding: 14px 0; border: 0; align-items: start; }
+  .value-band-card + .value-band-card { border-top: 1px solid #d5e2dc; }
+  .value-band-card-top { grid-row: 1 / span 2; margin: 0; }
+  .value-band-card h3, .value-band-card p { text-align: left; text-align-last: left; text-wrap: wrap; max-width: none; min-height: 0; margin: 0; }
+  .value-band-card p { font-size: .94rem; }
+  .value-band-icon { width: 42px; height: 42px; }
+  #expertise .axis-grid > .axis { --axis-pad: 17px; padding-bottom: 18px; }
+  #expertise .axis-grid .check-list li { padding-left: 42px; }
+  #expertise .axis-grid .check-list li::before { width: 30px; height: 30px; background-size: 19px; }
+  #expertise .axis-grid .axis .text-link { min-height: 44px; display: inline-flex; align-items: center; gap: 8px; }
+  #projets .project-body, #travaux .resource-grid .resource-body { padding: 16px; }
+  #projets .project-banner, #travaux .resource-grid .resource-banner { padding: 16px; }
+  #travaux .resource-grid .resource-preview { height: clamp(190px, 65vw, 290px); }
+  #competences .skill { padding: 19px; }
+  #resultats .evaluation-metric { padding: 20px; }
+  #resultats .evaluation-metric > strong { font-size: 2.25rem; }
+  .gallery { grid-auto-columns: 100%; }
+  .graph figcaption { padding: 17px; }
+  .footer .footer-links a { min-height: 44px; }
+  .footer h2 { font-size: 1.85rem; }
+  #lightbox-caption { max-width: 90vw; overflow-wrap: anywhere; }
+}
+@media (max-width: 360px) {
+  .container { width: calc(100% - 24px); }
+  .portrait { grid-template-columns: minmax(0,1fr); max-width: 250px; }
+  .portrait img { aspect-ratio: 5/4; height: auto; object-position: center 25%; }
+  #expertise .axis-grid .check-list li { padding-left: 0; padding-top: 42px; }
+  #expertise .axis-grid .check-list li::before { top: 8px; }
+}
+@media (hover: none) { .button:hover, #competences .skill:hover { transform: none; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
+
+
+/* Finition éditoriale : justification uniquement sur écran large. */
+:root { --paragraph-align: left; }
+body { -webkit-hyphens: none; hyphens: none; }
+p, dd, li { -webkit-hyphens: none; hyphens: none; word-break: normal; }
+#expertise .metier-application-list p { text-align: var(--paragraph-align); text-align-last: left; }
+@media (min-width: 1200px) {
+  :root { --paragraph-align: justify; }
+  #expertise .metier-stage p, #expertise .metier-target p,
+  #expertise .metier-loop-stage p, #expertise .metier-application-list p,
+  #projets .project dl dd, #autres-realisations .project-complement-description,
+  #competences .skill p { text-align: justify; text-align-last: left; }
+  #projets .project-banner .project-intro { text-align: left; }
+  #competences .skill h3 { min-height: 2.4em; }
+}
+@media (max-width: 1199px) {
+  #expertise .axis-grid .check-list li, #expertise .axis-grid .axis > p:not(.axis-type),
+  #expertise .metier-stage p, #expertise .metier-target p, #expertise .metier-loop-stage p,
+  #projets .project dl dd, #projets .project-banner .project-intro,
+  #autres-realisations .project-complement-description, #competences .skill p,
+  #travaux .resource-grid .resource-banner .resource-intro { text-align: left; text-align-last: auto; }
+}
+@media (min-width: 801px) and (max-width: 1100px) {
+  #expertise .metier-map-flow { --cols: minmax(0,1fr) 30px minmax(0,1.5fr) 54px minmax(0,1.5fr); }
+  #expertise .metier-map-main, #expertise .metier-branch { grid-template-columns: var(--cols); gap: 8px; }
+}
+@media (max-width: 800px) {
+  #expertise .metier-inputs, #expertise .metier-outputs { align-self: stretch; margin-bottom: 0; }
+  #expertise .metier-connector { height: auto; min-height: 32px; align-self: center; }
+  #expertise .metier-stage > div { min-width: 0; }
+  #expertise .metier-reference { padding: 14px; }
+  #competences .skill h3 { min-height: 0; }
+  #projets .project dl > div { grid-template-columns: minmax(0,1fr); gap: 6px; }
+}
+@media (max-width: 600px) {
+  #expertise .axis-grid .axis > p:not(.axis-type), #expertise .axis-grid .check-list li,
+  #projets .project dl dd, #autres-realisations .project-complement-description,
+  #competences .skill p { font-size: 1rem; line-height: 1.65; }
+  #competences .skills-grid { grid-template-columns: minmax(0,1fr); }
+  #expertise .metier-source-list { grid-template-columns: minmax(0,1fr); }
+  #expertise .metier-stage { gap: 10px; }
+  #expertise .metier-engine { padding: 14px; }
+  #expertise .metier-loop { padding: 15px; }
+  #expertise .metier-branch-label { max-width: 100%; }
+}
+
+/* Pieds des deux projets : technologies, évaluation, puis lien à droite. */
+#projets .project-footer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+  padding-top: 16px;
+}
+#projets .project-footer > .project-tech { width: 100%; margin: 0; }
+#projets .project-footer > span { display: block; text-align: left; line-height: 1.5; }
+#projets .project-footer > .text-link {
+  justify-self: end;
+  text-align: right;
+  margin-top: 2px;
+  max-width: 100%;
+}
+@media (max-width: 600px) {
+  #projets .project-footer > .text-link { min-height: 44px; display: inline-flex; align-items: center; }
+}

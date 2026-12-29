@@ -307,6 +307,20 @@ button:focus-visible,
   font-size: 0.82rem;
   color: #c8dfdf;
 }
+.portrait figcaption .portrait-contact {
+  display: block;
+  margin-top: 8px;
+}
+.portrait figcaption .portrait-email { overflow-wrap: anywhere; }
+.portrait figcaption .portrait-phone { margin-top: 3px; }
+.portrait-contact a {
+  color: inherit;
+  text-decoration: none;
+}
+.portrait-linkedin a {
+  font-weight: 600;
+  text-decoration: underline;
+}
 
 /* ==========================================================
    STRUCTURE COMMUNE DES SECTIONS
@@ -528,6 +542,7 @@ button:focus-visible,
 }
 .resources .eyebrow { color: var(--gold); }
 .resources .section-head > p { color: #d0dfdf; }
+#travaux .projects-subtitle { color: #d0dfdf; }
 .resource-card {
   overflow: hidden;
   background: #fff;
@@ -1897,6 +1912,15 @@ dialog:not([open]) { display: none; }
   font-size: 0.9rem;
 }
 .metier-connector small { font-size: 0.88rem; }
+#expertise .metier-conforme > small {
+  white-space: normal;
+  text-align: center;
+  font-size: 0.75rem;
+}
+#expertise .metier-outputs > p {
+  font-size: 0.82rem;
+  margin-bottom: 10px;
+}
 .metier-target b { font-size: 0.95rem; }
 .metier-target p {
   font-size: 0.86rem;

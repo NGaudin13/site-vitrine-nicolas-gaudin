@@ -2601,6 +2601,80 @@ html {
   #projets .project-banner { padding: 18px; }
 }
 
+/* Réalisations : technologies et projets complémentaires */
+#projets .project-tech {
+  flex: 0 0 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+#projets .project-tech li {
+  background: #e7f0ed;
+  color: #125b54;
+  border-radius: 5px;
+  padding: 3px 7px;
+  font-size: .75rem;
+  font-weight: 700;
+}
+#projets #suivi .project-tech li {
+  background: #f7eddf;
+  color: #80531f;
+}
+#projets .project-complement {
+  margin-top: 26px;
+}
+#projets .project-complement > h3 {
+  color: var(--navy);
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+}
+#projets .project-complement-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+#projets .project-complement-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--teal);
+  border-radius: 12px;
+  padding: 16px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+#projets .project-complement-meta {
+  color: var(--teal);
+  font-size: .74rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+#projets .project-complement-card h4 {
+  font-size: 1rem;
+  line-height: 1.3;
+  color: var(--navy);
+  margin: 0;
+}
+#projets .project-complement-card p:not(.project-complement-meta) {
+  font-size: .88rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+@media (min-width: 801px) {
+  #projets .project-complement-card p:not(.project-complement-meta) {
+    text-align: justify;
+  }
+}
+@media (max-width: 800px) {
+  #projets .project-complement-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Évaluation expérimentale : indicateurs et hiérarchie visuelle */
 
 #resultats .evaluation-summary { margin: 0 0 26px; }

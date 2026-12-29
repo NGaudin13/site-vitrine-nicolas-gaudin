@@ -5,7 +5,7 @@ from urllib.parse import urlsplit,unquote
 from collections import Counter
 import argparse,json,re,xml.etree.ElementTree as ET
 PROJECT=Path(__file__).resolve().parents[1]
-PAGES=json.loads((PROJECT/'src/pages.json').read_text())
+PAGES=json.loads((PROJECT/'src/pages.json').read_text(encoding="utf-8"))
 class Parser(HTMLParser):
     def __init__(self):super().__init__(convert_charrefs=True);self.ids=[];self.links=[];self.h1=0;self.titles=0
     def handle_starttag(self,tag,attrs):
@@ -37,7 +37,7 @@ def check(root):
             else:p=f
             if u.fragment and p.suffix=='.html' and unquote(u.fragment) not in parse(p).ids:
                 errors.append(f"{rel}: anchor missing {value}")
-        if re.search(r'\{\{[A-Z_]+\}\}|@/(?:assets|css|js|index)',f.read_text()):errors.append(f"{rel}: build placeholder")
+        if re.search(r'\{\{[A-Z_]+\}\}|@/(?:assets|css|js|index)',f.read_text(encoding="utf-8")):errors.append(f"{rel}: build placeholder")
     # Preserve both sections on the home page, in the intended reading order.
     home=(root/'index.html').read_text(encoding="utf-8")
     expertise=(root/'savoir-faire/index.html').read_text(encoding="utf-8")

@@ -339,9 +339,6 @@ button:focus-visible,
   max-width: none;
   margin: 0 0 24px;
   color: var(--navy);
-  font-size: clamp(1.35rem, 2vw, 1.8rem);
-  line-height: 1.25;
-  letter-spacing: -0.035em;
   text-align: center;
   text-wrap: balance;
 }

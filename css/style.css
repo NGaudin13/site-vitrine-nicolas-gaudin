@@ -38,6 +38,7 @@
   --radius: 18px;
   --max: 1200px;
   --shadow: 0 12px 40px rgba(20, 44, 51, 0.07);
+  --paragraph-align: left;
   font-family: Inter, Arial, sans-serif;
   color: var(--ink);
   background: var(--paper);
@@ -332,23 +333,18 @@ button:focus-visible,
 }
 .section-tint { background: var(--tint); }
 .section-head {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 34px;
   margin-bottom: 32px;
-}
-.section-head > div {
-  flex: 1;
   min-width: 0;
 }
-.section-head > p {
-  max-width: 360px;
+/* Même hiérarchie, mesure et rythme pour les sept sections principales. */
+.section-subtitle {
+  max-width: 850px;
+  margin-top: 12px;
+  font-size: 1rem;
+  line-height: 1.65;
   color: var(--muted);
-  font-size: 0.98rem;
-  line-height: 1.6;
 }
-.section-head > .button { flex-shrink: 0; }
+.resources .section-subtitle { color: #d0dfdf; }
 
 /* ==========================================================
    SAVOIR-FAIRE : LES DEUX AXES
@@ -541,8 +537,6 @@ button:focus-visible,
   color: white;
 }
 .resources .eyebrow { color: var(--gold); }
-.resources .section-head > p { color: #d0dfdf; }
-#travaux .projects-subtitle { color: #d0dfdf; }
 .resource-card {
   overflow: hidden;
   background: #fff;
@@ -768,101 +762,186 @@ button:focus-visible,
 }
 
 /* ==========================================================
-   PIED DE PAGE
+   PIED DE PAGE : contact et collaboration
    ========================================================== */
 
 .footer {
   background: linear-gradient(115deg, var(--navy), var(--navy2));
-  color: white;
-  padding: 64px 0 24px;
+  color: #fff;
+  padding: 48px 0 22px;
+}
+.footer .footer-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(30px, 5vw, 76px);
+}
+.footer .footer-copy,
+.footer .footer-opportunities {
+  min-width: 0;
+}
+.footer .footer-copy .eyebrow {
+  margin-bottom: 12px;
 }
 .footer h2 {
-  color: white;
+  color: #fff;
   font-size: clamp(1.95rem, 3.2vw, 2.7rem);
+  line-height: 1.16;
+  max-width: 22ch;
 }
 .footer .footer-intro {
   color: #d0dfdf;
-  max-width: 780px;
-  margin-top: 16px;
-  line-height: 1.7;
+  max-width: 55ch;
+  margin: 15px 0 20px;
+  font-size: .96rem;
+  line-height: 1.65;
 }
 .footer .footer-opportunities {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-  margin: 28px 0;
+  gap: 0;
+  border: 1px solid #ffffff24;
+  border-radius: 15px;
+  padding: 5px 19px;
+  background: #ffffff04;
 }
 .footer .footer-option {
-  display: flex;
-  align-items: flex-start;
-  gap: 16px;
-  padding: 22px;
-  border: 1px solid #527079;
-  border-radius: 14px;
-  background: rgba(255,255,255,.035);
-  min-width: 0;
+  display: grid;
+  grid-template-columns: 39px minmax(0, 1fr);
+  gap: 13px;
+  align-items: start;
+  padding: 17px 0;
+}
+.footer .footer-option + .footer-option {
+  border-top: 1px solid #ffffff22;
 }
 .footer .footer-option svg {
-  width: 26px;
-  height: 26px;
-  flex: 0 0 26px;
+  display: block;
+  width: 39px;
+  height: 39px;
+  padding: 8px;
+  background: #ffffff0a;
+  border-radius: 10px;
   color: var(--gold);
 }
-.footer .footer-option h3 { font-size: 1.08rem; }
+.footer .footer-option h3 {
+  color: #fff;
+  font-size: 1.04rem;
+  line-height: 1.35;
+  margin: 0;
+}
 .footer .footer-option p {
   color: #c4d5d5;
-  margin-top: 7px;
-  font-size: .94rem;
+  margin: 4px 0 0;
+  font-size: .88rem;
+  line-height: 1.5;
 }
-.footer .footer-contact-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 16px 22px;
-}
-.footer-email {
-  font-size: .94rem;
-  color: #e3eeee;
-  overflow-wrap: anywhere;
-  min-width: 0;
-}
-.footer-bottom {
-  border-top: 1px solid #527079;
-  margin-top: 38px;
-  padding-top: 22px;
+.footer .footer-bottom {
+  border-top: 1px solid #ffffff30;
+  margin-top: 32px;
+  padding-top: 20px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 16px;
+  flex-wrap: wrap;
+  gap: 16px 24px;
   color: #bccfd1;
   font-size: .85rem;
 }
+.footer .footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+}
+.footer .footer-monogram {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  border-radius: 9px;
+  background: var(--gold);
+  color: var(--navy);
+  font-size: .88rem;
+  font-weight: 700;
+}
 .footer .footer-identity {
   display: grid;
-  gap: 4px;
+  gap: 3px;
+  min-width: 0;
+  line-height: 1.4;
 }
 .footer .footer-identity strong {
   color: white;
-  font-size: 1.06rem;
+  font-size: 1.02rem;
 }
-.footer-bottom a:hover,
-.footer-email:hover {
+.footer .footer-identity span {
+  color: #bccfd1;
+  font-size: .83rem;
+}
+.footer .footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 11px 20px;
+  min-width: 0;
+}
+.footer .footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #e3eeee;
+  font-size: .86rem;
+  line-height: 1.4;
+  min-width: 0;
+}
+.footer .footer-links a span {
+  overflow-wrap: anywhere;
+}
+.footer .footer-links a svg {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 17px;
+  color: var(--gold);
+}
+.footer .footer-links a:hover {
+  color: var(--gold);
   text-decoration: underline;
 }
-@media (max-width: 700px) {
-  .footer { padding: 44px 0 22px; }
-  .footer .footer-opportunities {
-    grid-template-columns: 1fr;
-    gap: 12px;
+.footer .footer-links .footer-top-link {
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #ffffff35;
+  border-radius: 9px;
+  background: #ffffff05;
+}
+.footer .footer-top-link:hover {
+  background: #ffffff12;
+  text-decoration: none;
+}
+@media (max-width: 800px) {
+  .footer { padding: 38px 0 20px; }
+  .footer .footer-main {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
   }
-  .footer .footer-option { padding: 18px; }
-  .footer .footer-contact-actions {
+  .footer .footer-bottom {
+    margin-top: 26px;
     align-items: flex-start;
-    flex-direction: column;
   }
-  .footer-bottom {
-    align-items: flex-start;
+}
+@media (max-width: 480px) {
+  .footer .footer-opportunities { padding: 3px 14px; }
+  .footer .footer-option { padding: 14px 0; gap: 10px; }
+  .footer .footer-bottom {
     flex-direction: column;
+    gap: 16px;
+  }
+  .footer .footer-links {
+    gap: 10px 15px;
+    width: 100%;
   }
 }
 
@@ -936,13 +1015,7 @@ dialog::backdrop { background: rgba(9, 24, 32, 0.92); }
 }
 @media (max-width: 800px) {
   .container { width: calc(100% - 40px); }
-  .section-head {
-    display: grid;
-    gap: 12px;
-    margin-bottom: 24px;
-  }
-  .section-head > p { max-width: 680px; }
-  .section-head > .button { justify-self: start; }
+  .section-head { margin-bottom: 24px; }
   .hero-grid {
     grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.8fr);
     gap: 25px;
@@ -1349,31 +1422,14 @@ dialog:not([open]) { display: none; }
    SAVOIR-FAIRE : HIÉRARCHIE ET LISIBILITÉ DES TEXTES
    ========================================================== */
 
-#expertise .expertise-heading { display: block; }
-#expertise .expertise-intro {
-  max-width: 850px;
-  margin-top: 12px;
-  font-size: 1.04rem;
-  line-height: 1.6;
-  color: var(--muted);
-}
 #expertise .axis-type {
   font-size: 1.06rem;
   line-height: 1.35;
   letter-spacing: 0;
   margin-bottom: 12px;
 }
-@media (min-width: 801px) {
-  #expertise .axis > p:not(.axis-type),
-  #expertise .check-list li,
-  #expertise .expertise-intro {
-    text-align: justify;
-    hyphens: none;
-  }
-}
 @media (max-width: 800px) {
   #expertise .axis-type { font-size: 1rem; }
-  #expertise .expertise-intro { font-size: 1rem; }
 }
 
 /* ==========================================================
@@ -1566,13 +1622,6 @@ dialog:not([open]) { display: none; }
    RÉALISATIONS : ALIGNEMENT DES RUBRIQUES
    ========================================================== */
 
-#projets .projects-subtitle {
-  margin-top: 10px;
-  color: var(--muted);
-  font-size: 0.98rem;
-  line-height: 1.6;
-  max-width: none;
-}
 @media (min-width: 601px) {
   #projets .projects {
     grid-template-rows: auto auto auto auto auto auto auto auto auto;
@@ -1606,13 +1655,6 @@ dialog:not([open]) { display: none; }
    COMPÉTENCES : CARTES
    ========================================================== */
 
-#competences .skills-heading { display: block; }
-#competences .skills-heading .projects-subtitle {
-  max-width: 850px;
-  margin-top: 12px;
-  text-align: left;
-  hyphens: none;
-}
 #competences .skills-grid {
   gap: 20px;
   grid-auto-rows: 1fr;
@@ -1689,16 +1731,6 @@ dialog:not([open]) { display: none; }
   --cv-line: #dce5e2;
   --cv-soft: #f5f8f7;
   text-align: left;
-}
-#parcours .cv-heading {
-  margin-bottom: 30px;
-}
-#parcours .cv-intro {
-  margin-top: 12px;
-  max-width: 90ch;
-  font-size: .98rem;
-  color: var(--muted);
-  line-height: 1.6;
 }
 #parcours .cv-layout {
   display: grid;
@@ -1983,20 +2015,6 @@ dialog:not([open]) { display: none; }
   line-height: 1.35;
   overflow-wrap: anywhere;
 }
-/* Justification des paragraphes, comme dans le reste du site.
-   Les libellés courts et les technologies restent alignés à gauche. */
-@media (min-width: 1024px) {
-  #parcours .cv-intro,
-  #parcours .cv-description,
-  #parcours .cv-pub-note,
-  #parcours .cv-journals,
-  #parcours .cv-tool-description {
-    text-align: justify;
-    text-align-last: left;
-    text-justify: inter-word;
-    hyphens: none;
-  }
-}
 @media (min-width: 761px) and (max-width: 1000px) {
   #parcours .cv-layout {
     grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
@@ -2013,7 +2031,6 @@ dialog:not([open]) { display: none; }
   #parcours .cv-history,
   #parcours .cv-education,
   #parcours .cv-publications { padding: 16px; }
-  #parcours .cv-heading { margin-bottom: 23px; }
   #parcours .cv-entry { grid-template-columns: 30px minmax(0, 1fr); gap: 10px; }
   #parcours .cv-entry-icon { width: 30px; height: 30px; }
   #parcours .cv-entry:not(:last-child)::before { left: 14px; }
@@ -2339,56 +2356,13 @@ dialog:not([open]) { display: none; }
   }
 }
 
-/* ==========================================================
-   ALIGNEMENT DES TEXTES : ORDINATEUR ET MOBILE
-   ========================================================== */
-
-/* Aucune césure automatique des mots. */
+/* Aucune césure automatique des mots, sur tout le site. */
 
 html {
   -webkit-hyphens: none;
   hyphens: none;
 }
 
-/* Sur ordinateur, uniformiser les paragraphes de présentation.
-   Les titres, boutons, schémas, légendes et libellés restent inchangés. */
-
-@media (min-width: 1024px) {
-  .hero-lead,
-  #expertise .expertise-intro,
-  #expertise .axis > p:not(.axis-type),
-  #expertise .check-list li,
-  #projets .project-intro,
-  #projets .project dl dd,
-  #travaux .resource-grid .resource-intro,
-  #travaux .resource-grid .resource-content li,
-  #competences .skill p {
-    text-align: justify;
-    text-align-last: left;
-    text-justify: inter-word;
-    -webkit-hyphens: none;
-    hyphens: none;
-  }
-}
-
-/* Sur tablette et téléphone, une lecture fluide sans grands espaces. */
-
-@media (max-width: 1023px) {
-  .hero-lead,
-  #expertise .expertise-intro,
-  #expertise .axis > p:not(.axis-type),
-  #expertise .check-list li,
-  #projets .project-intro,
-  #projets .project dl dd,
-  #travaux .resource-grid .resource-intro,
-  #travaux .resource-grid .resource-content li,
-  #competences .skill p {
-    text-align: left;
-    text-align-last: left;
-    -webkit-hyphens: none;
-    hyphens: none;
-  }
-}
 
 /* ==========================================================
    SCHEMA METIER : DETAIL DES USAGES APPLICATIFS
@@ -2506,7 +2480,6 @@ html {
 }
 #expertise .axis-grid .axis > p:not(.axis-type) {
   margin: 20px 0 0;
-  text-align: justify;
   font-size: 0.95rem;
   line-height: 1.58;
 }
@@ -2519,7 +2492,6 @@ html {
 #expertise .axis-grid .check-list li {
   padding: 15px 0 15px 48px;
   border-bottom: 1px solid #e3e9e8;
-  text-align: justify;
   font-size: 0.95rem;
   line-height: 1.52;
 }
@@ -2713,11 +2685,6 @@ html {
 #expertise .metier-loop-stage:nth-child(3)::before { content: "02"; }
 #expertise .metier-loop-stage:nth-child(5)::before { content: "03"; }
 #expertise .metier-wire-return { stroke-dasharray: 6 4; }
-#expertise .metier-stage p,
-#expertise .metier-target p,
-#expertise .metier-loop-stage p {
-  text-align: justify;
-}
 @media (max-width: 800px) {
   #expertise .metier-map { padding: 22px 18px; }
   #expertise .metier-inputs,
@@ -2828,9 +2795,6 @@ html {
 #autres-realisations {
   background: var(--paper);
 }
-#autres-realisations .section-head {
-  margin-bottom: 24px;
-}
 #autres-realisations .project-complement-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2933,13 +2897,6 @@ html {
   line-height: 1.3;
   text-align: left;
 }
-@media (min-width: 801px) {
-  #autres-realisations .project-complement-description {
-    text-align: justify;
-    text-align-last: left;
-    text-justify: inter-word;
-  }
-}
 @media (max-width: 800px) {
   #autres-realisations .project-complement-grid { grid-template-columns: 1fr; gap: 14px; }
   #autres-realisations .project-complement-header { min-height: 0; padding: 14px 16px; }
@@ -3012,12 +2969,6 @@ html {
   line-height: 1.6;
 }
 #resultats .graph figcaption p strong { color: var(--teal); }
-@media (min-width: 801px) {
-  #resultats .graph figcaption p,
-  #resultats .evaluation-metric p {
-    text-align: justify;
-  }
-}
 @media (max-width: 700px) {
   #resultats .evaluation-grid {
     grid-template-columns: 1fr;
@@ -3064,9 +3015,6 @@ html {
 }
 @media (min-width: 801px) {
   #travaux .resource-grid .resource-banner { min-height: 245px; }
-}
-@media (min-width: 1024px) {
-  #travaux .training p { text-align: justify; }
 }
 @media (max-width: 600px) {
   #travaux .resource-grid .resource-banner { padding: 16px; }
@@ -3133,3 +3081,39 @@ html {
   }
 }
 
+/* ==========================================================
+   ALIGNEMENT COMMUN DES TEXTES — RESPONSIVE
+   ========================================================== */
+
+/* La justification concerne les paragraphes, pas les titres, les libellés,
+   les boutons, ni les listes de technologies. Sur tablette et mobile, les
+   textes sont alignés à gauche pour éviter les espaces excessifs. */
+@media (min-width: 1024px) {
+  :root { --paragraph-align: justify; }
+}
+.section-subtitle,
+.hero-lead,
+#expertise .axis-grid .axis > p:not(.axis-type),
+#expertise .axis-grid .check-list li,
+#expertise .metier-map-heading p,
+#expertise .metier-stage p,
+#expertise .metier-target p,
+#expertise .metier-loop-stage p,
+#projets .project-intro,
+#projets .project dl dd,
+#autres-realisations .project-complement-description,
+#travaux .resource-grid .resource-intro,
+#travaux .resource-grid .resource-content li,
+#travaux .training p,
+#resultats .graph figcaption p,
+#resultats .evaluation-metric p,
+#competences .skill p,
+#parcours .cv-description,
+#parcours .cv-pub-note,
+#parcours .cv-journals,
+#parcours .cv-tool-description,
+.footer .footer-intro {
+  text-align: var(--paragraph-align);
+  text-align-last: left;
+  text-justify: inter-word;
+}

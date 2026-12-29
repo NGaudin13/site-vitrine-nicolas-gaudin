@@ -35,7 +35,7 @@ article[id], section[id], div[id] { scroll-margin-top: 14px; }
   text-align-last: left;
 }
 #competences .skill > span { line-height: 1.5; }
-.home #resultats .evaluation-metric p { text-align: left; }
+#resultats .evaluation-metric p { text-align: var(--paragraph-align); text-align-last: left; }
 
 .home #projets { padding-block: clamp(32px, 4vw, 56px); }
 .home #resultats { padding-block: clamp(32px, 4vw, 56px); }

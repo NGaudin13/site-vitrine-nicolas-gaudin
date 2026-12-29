@@ -102,15 +102,17 @@ modal.addEventListener("close", () => {
   const q = (s) => f.querySelector(s);
   function draw() {
     const b = f.getBoundingClientRect();
+    // Échelle d'affichage (1 = normal, 0.85 = site réduit à 85 % sur grand écran).
+    const k = b.width / f.offsetWidth || 1;
     const r = (s) => {
       const a = q(s).getBoundingClientRect();
       return {
-        l: a.left - b.left,
-        r: a.right - b.left,
-        t: a.top - b.top,
-        b: a.bottom - b.top,
-        x: a.left - b.left + a.width / 2,
-        y: a.top - b.top + a.height / 2,
+        l: (a.left - b.left) / k,
+        r: (a.right - b.left) / k,
+        t: (a.top - b.top) / k,
+        b: (a.bottom - b.top) / k,
+        x: (a.left - b.left + a.width / 2) / k,
+        y: (a.top - b.top + a.height / 2) / k,
       };
     };
     const ref = r(".metier-reference"),

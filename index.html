@@ -78,7 +78,8 @@
     <!-- Icône, feuille de style et script du site -->
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/mobile.css" media="(max-width: 800px)" />
+    <link rel="stylesheet" href="css/mobile.css" />
+    <link rel="stylesheet" href="css/desktop.css" media="(min-width: 1200px)" />
     <!-- Tous les scripts du site sont dans ce seul fichier -->
     <script defer src="js/main.js"></script>
     <link rel="stylesheet" href="analytics.css" />
@@ -546,87 +547,87 @@
             </p>
           </header>
           <details class="portfolio-disclosure">
-            <summary class="portfolio-disclosure-summary"><span class="portfolio-disclosure-copy"><strong>Découvrir les 4 réalisations</strong><small>Architecture de données · Applications · BI · Calcul scientifique</small></span><span class="portfolio-disclosure-icon" aria-hidden="true"></span></summary>
+              <summary class="portfolio-disclosure-summary"><span class="portfolio-disclosure-copy"><strong>Découvrir les 4 réalisations</strong><small>Architecture de données · Applications · BI · Calcul scientifique</small></span><span class="portfolio-disclosure-icon" aria-hidden="true"></span></summary>
             <div class="portfolio-disclosure-content">
-              <div class="project-complement-grid">
-            <article class="project-complement-card">
-              <header class="project-complement-header">
-                <span class="project-complement-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4H5v4m7-4h7v4"/></svg></span>
-                <div class="project-complement-heading">
-                  <p class="project-complement-category">Architecture · IA</p>
-                  <h3>Conception de bases de données assistée par l’IA</h3>
+            <div class="project-complement-grid">
+              <article class="project-complement-card">
+                <header class="project-complement-header">
+                  <span class="project-complement-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4H5v4m7-4h7v4"/></svg></span>
+                  <div class="project-complement-heading">
+                    <p class="project-complement-category">Architecture · IA</p>
+                    <h3>Conception de bases de données assistée par l’IA</h3>
+                  </div>
+                </header>
+                <div class="project-complement-body">
+                  <p class="project-complement-meta">HORIGENE · CIRI-INSERM · 2025–2026</p>
+                  <p class="project-complement-description">Analyser des fichiers hétérogènes, retrouver les connaissances métier et techniques (RAG), identifier les relations entre les données et proposer une architecture de base de données relationnelle adaptée aux besoins métier.</p>
+                  <ul class="project-complement-tech" aria-label="Technologies utilisées">
+                    <li>LLM</li>
+                    <li>RAG</li>
+                    <li>Embeddings</li>
+                    <li>SQLModel</li>
+                  </ul>
                 </div>
-              </header>
-              <div class="project-complement-body">
-                <p class="project-complement-meta">HORIGENE · CIRI-INSERM · 2025–2026</p>
-                <p class="project-complement-description">Analyser des fichiers hétérogènes, retrouver les connaissances métier et techniques (RAG), identifier les relations entre les données et proposer une architecture de base de données relationnelle adaptée aux besoins métier.</p>
-                <ul class="project-complement-tech" aria-label="Technologies utilisées">
-                  <li>LLM</li>
-                  <li>RAG</li>
-                  <li>Embeddings</li>
-                  <li>SQLModel</li>
-                </ul>
-              </div>
-            </article>
-            <article class="project-complement-card">
-              <header class="project-complement-header">
-                <span class="project-complement-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M10 9v11M6 13h1m6 0h5m-5 4h3"/></svg></span>
-                <div class="project-complement-heading">
-                  <p class="project-complement-category">Développement · Data</p>
-                  <h3>Application de gestion des données de laboratoire</h3>
+              </article>
+              <article class="project-complement-card">
+                <header class="project-complement-header">
+                  <span class="project-complement-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M10 9v11M6 13h1m6 0h5m-5 4h3"/></svg></span>
+                  <div class="project-complement-heading">
+                    <p class="project-complement-category">Développement · Data</p>
+                    <h3>Application de gestion des données de laboratoire</h3>
+                  </div>
+                </header>
+                <div class="project-complement-body">
+                  <p class="project-complement-meta">HORIGENE · CIRI-INSERM · 2023–2025</p>
+                  <p class="project-complement-description">Centraliser les données scientifiques dans une application, automatiser leur intégration et créer des tableaux de bord pour l’analyse et le partage des résultats.</p>
+                  <ul class="project-complement-tech" aria-label="Technologies utilisées">
+                    <li>Symfony</li>
+                    <li>API REST</li>
+                    <li>ETL</li>
+                    <li>Power BI</li>
+                  </ul>
                 </div>
-              </header>
-              <div class="project-complement-body">
-                <p class="project-complement-meta">HORIGENE · CIRI-INSERM · 2023–2025</p>
-                <p class="project-complement-description">Centraliser les données scientifiques dans une application, automatiser leur intégration et créer des tableaux de bord pour l’analyse et le partage des résultats.</p>
-                <ul class="project-complement-tech" aria-label="Technologies utilisées">
-                  <li>Symfony</li>
-                  <li>API REST</li>
-                  <li>ETL</li>
-                  <li>Power BI</li>
-                </ul>
-              </div>
-            </article>
-            <article class="project-complement-card">
-              <header class="project-complement-header">
-                <span class="project-complement-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg></span>
-                <div class="project-complement-heading">
-                  <p class="project-complement-category">Data Engineering · BI</p>
-                  <h3>Migration et analyse des données immobilières</h3>
+              </article>
+              <article class="project-complement-card">
+                <header class="project-complement-header">
+                  <span class="project-complement-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg></span>
+                  <div class="project-complement-heading">
+                    <p class="project-complement-category">Data Engineering · BI</p>
+                    <h3>Migration et analyse des données immobilières</h3>
+                  </div>
+                </header>
+                <div class="project-complement-body">
+                  <p class="project-complement-meta">Projet académique · Immobilier · 2025</p>
+                  <p class="project-complement-description">Migrer un ancien système vers un entrepôt de données, automatiser les traitements ETL et analyser ventes, locations, biens et performances commerciales avec Power BI.</p>
+                  <ul class="project-complement-tech" aria-label="Technologies utilisées">
+                    <li>Oracle</li>
+                    <li>MySQL</li>
+                    <li>Apache Hop</li>
+                    <li>Power BI</li>
+                  </ul>
                 </div>
-              </header>
-              <div class="project-complement-body">
-                <p class="project-complement-meta">Projet académique · Immobilier · 2025</p>
-                <p class="project-complement-description">Migrer un ancien système vers un entrepôt de données, automatiser les traitements ETL et analyser ventes, locations, biens et performances commerciales avec Power BI.</p>
-                <ul class="project-complement-tech" aria-label="Technologies utilisées">
-                  <li>Oracle</li>
-                  <li>MySQL</li>
-                  <li>Apache Hop</li>
-                  <li>Power BI</li>
-                </ul>
-              </div>
-            </article>
-            <article class="project-complement-card">
-              <header class="project-complement-header">
-                <span class="project-complement-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="5" r="3"/><circle cx="19" cy="7" r="3"/><circle cx="10" cy="19" r="3"/><path d="m8 5 8 2m1 3-5 6M6 8l3 8"/></svg></span>
-                <div class="project-complement-heading">
-                  <p class="project-complement-category">IA · Recherche scientifique</p>
-                  <h3>Intelligence artificielle et calcul scientifique</h3>
+              </article>
+              <article class="project-complement-card">
+                <header class="project-complement-header">
+                  <span class="project-complement-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="5" r="3"/><circle cx="19" cy="7" r="3"/><circle cx="10" cy="19" r="3"/><path d="m8 5 8 2m1 3-5 6M6 8l3 8"/></svg></span>
+                  <div class="project-complement-heading">
+                    <p class="project-complement-category">IA · Recherche scientifique</p>
+                    <h3>Intelligence artificielle et calcul scientifique</h3>
+                  </div>
+                </header>
+                <div class="project-complement-body">
+                  <p class="project-complement-meta">HORIGENE · CIRI-INSERM et IBCP · 2022–2024</p>
+                  <p class="project-complement-description">Associer AlphaFold et le calcul haute performance pour prédire les structures protéiques, simuler leurs interactions et automatiser les traitements scientifiques.</p>
+                  <ul class="project-complement-tech" aria-label="Technologies utilisées">
+                    <li>AlphaFold</li>
+                    <li>HPC</li>
+                    <li>AMBER</li>
+                    <li>GROMACS</li>
+                  </ul>
                 </div>
-              </header>
-              <div class="project-complement-body">
-                <p class="project-complement-meta">HORIGENE · CIRI-INSERM et IBCP · 2022–2024</p>
-                <p class="project-complement-description">Associer AlphaFold et le calcul haute performance pour prédire les structures protéiques, simuler leurs interactions et automatiser les traitements scientifiques.</p>
-                <ul class="project-complement-tech" aria-label="Technologies utilisées">
-                  <li>AlphaFold</li>
-                  <li>HPC</li>
-                  <li>AMBER</li>
-                  <li>GROMACS</li>
-                </ul>
-              </div>
-            </article>
-          </div>
+              </article>
             </div>
+          </div>
           </details>
         </div>
       </section>
@@ -1121,41 +1122,41 @@
           <section class="cv-tools" aria-labelledby="cv-tools-title">
             <h3 id="cv-tools-title">Compétences techniques</h3>
             <details class="portfolio-disclosure">
-              <summary class="portfolio-disclosure-summary"><span class="portfolio-disclosure-copy"><strong>Voir les technologies et outils</strong><small>Data Engineering · BI · IA · Développement · Bases de données · DevOps</small></span><span class="portfolio-disclosure-icon" aria-hidden="true"></span></summary>
+                <summary class="portfolio-disclosure-summary"><span class="portfolio-disclosure-copy"><strong>Voir les technologies et outils</strong><small>Data Engineering · BI · IA · Développement · Bases de données · DevOps</small></span><span class="portfolio-disclosure-icon" aria-hidden="true"></span></summary>
               <div class="portfolio-disclosure-content">
-                <div class="cv-tool-grid">
-              <div class="cv-tool-group">
-                <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg><span>Data Engineering &amp; Migration</span></h4>
-                <p class="cv-tool-description">ETL · Mapping source-cible · Schema Matching · Profilage · Qualité des données</p>
-                <p class="cv-tech-stack"><span>Apache Hop</span> <span>Pentaho</span> <span>Airflow</span> <span>Python</span> <span>Pandas</span> <span>SQL</span></p>
-              </div>
-              <div class="cv-tool-group">
-                <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 17v-5m5 5V7m5 10V4"/></svg><span>Business Intelligence &amp; Reporting</span></h4>
-                <p class="cv-tool-description">Modélisation dimensionnelle · Reporting · KPI</p>
-                <p class="cv-tech-stack"><span>Power BI</span> <span>Snowflake</span> <span>Data Warehouse</span> <span>Data Mart</span> <span>KPI</span> <span>DAX</span></p>
-              </div>
-              <div class="cv-tool-group">
-                <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3M9 9h6v6H9z"/></svg><span>Intelligence artificielle &amp; LLM</span></h4>
-                <p class="cv-tool-description">Context Engineering · Agents · Copilotes · Évaluation</p>
-                <p class="cv-tech-stack"><span>LiteLLM</span> <span>Pydantic AI</span> <span>LangChain</span> <span>RAG</span> <span>Embeddings</span> <span>Structured Outputs</span> <span>Scikit-learn</span></p>
-              </div>
-              <div class="cv-tool-group">
-                <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg><span>Développement logiciel &amp; API</span></h4>
-                <p class="cv-tool-description">Applications web · Services · Automatisation</p>
-                <p class="cv-tech-stack"><span>FastAPI</span> <span>Streamlit</span> <span>Symfony</span> <span>Vue.js</span> <span>JavaScript</span> <span>PHP</span> <span>Pydantic</span></p>
-              </div>
-              <div class="cv-tool-group">
-                <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4H5v4m7-4h7v4"/></svg><span>Architecture &amp; Bases de données</span></h4>
-                <p class="cv-tool-description">Modélisation · Stockage · Normalisation</p>
-                <p class="cv-tech-stack"><span>Oracle</span> <span>PostgreSQL</span> <span>MySQL</span> <span>SQLite</span> <span>MongoDB</span> <span>Neo4j</span> <span>SQLAlchemy</span> <span>SQLModel</span> <span>Alembic</span></p>
-              </div>
-              <div class="cv-tool-group">
-                <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg><span>DevOps &amp; Qualité logicielle</span></h4>
-                <p class="cv-tool-description">Déploiement cloud et Windows · Tests de non-régression · CI/CD</p>
-                <p class="cv-tech-stack"><span>Docker</span> <span>Git</span> <span>GitLab CI/CD</span> <span>Azure</span> <span>Linux</span> <span>pytest</span></p>
+              <div class="cv-tool-grid">
+                <div class="cv-tool-group">
+                  <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg><span>Data Engineering &amp; Migration</span></h4>
+                  <p class="cv-tool-description">ETL · Mapping source-cible · Schema Matching · Profilage · Qualité des données</p>
+                  <p class="cv-tech-stack"><span>Apache Hop</span> <span>Pentaho</span> <span>Airflow</span> <span>Python</span> <span>Pandas</span> <span>SQL</span></p>
+                </div>
+                <div class="cv-tool-group">
+                  <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 17v-5m5 5V7m5 10V4"/></svg><span>Business Intelligence &amp; Reporting</span></h4>
+                  <p class="cv-tool-description">Modélisation dimensionnelle · Reporting · KPI</p>
+                  <p class="cv-tech-stack"><span>Power BI</span> <span>Snowflake</span> <span>Data Warehouse</span> <span>Data Mart</span> <span>KPI</span> <span>DAX</span></p>
+                </div>
+                <div class="cv-tool-group">
+                  <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3M9 9h6v6H9z"/></svg><span>Intelligence artificielle &amp; LLM</span></h4>
+                  <p class="cv-tool-description">Context Engineering · Agents · Copilotes · Évaluation</p>
+                  <p class="cv-tech-stack"><span>LiteLLM</span> <span>Pydantic AI</span> <span>LangChain</span> <span>RAG</span> <span>Embeddings</span> <span>Structured Outputs</span> <span>Scikit-learn</span></p>
+                </div>
+                <div class="cv-tool-group">
+                  <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg><span>Développement logiciel &amp; API</span></h4>
+                  <p class="cv-tool-description">Applications web · Services · Automatisation</p>
+                  <p class="cv-tech-stack"><span>FastAPI</span> <span>Streamlit</span> <span>Symfony</span> <span>Vue.js</span> <span>JavaScript</span> <span>PHP</span> <span>Pydantic</span></p>
+                </div>
+                <div class="cv-tool-group">
+                  <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4H5v4m7-4h7v4"/></svg><span>Architecture &amp; Bases de données</span></h4>
+                  <p class="cv-tool-description">Modélisation · Stockage · Normalisation</p>
+                  <p class="cv-tech-stack"><span>Oracle</span> <span>PostgreSQL</span> <span>MySQL</span> <span>SQLite</span> <span>MongoDB</span> <span>Neo4j</span> <span>SQLAlchemy</span> <span>SQLModel</span> <span>Alembic</span></p>
+                </div>
+                <div class="cv-tool-group">
+                  <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg><span>DevOps &amp; Qualité logicielle</span></h4>
+                  <p class="cv-tool-description">Déploiement cloud et Windows · Tests de non-régression · CI/CD</p>
+                  <p class="cv-tech-stack"><span>Docker</span> <span>Git</span> <span>GitLab CI/CD</span> <span>Azure</span> <span>Linux</span> <span>pytest</span></p>
+                </div>
               </div>
             </div>
-              </div>
             </details>
           </section>
         </div>

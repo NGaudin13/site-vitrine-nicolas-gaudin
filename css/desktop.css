@@ -1,0 +1,25 @@
+/* ==========================================================
+   NICOLAS GAUDIN — FEUILLE DE STYLE « GRAND ÉCRAN »
+   ----------------------------------------------------------
+   À charger APRÈS css/style.css (voir index.html).
+   Elle ne s'applique que sur ordinateur (1200 px et plus).
+
+   Effet : le site s'affiche comme si le navigateur était
+   réglé à 85 % de zoom. Plus aéré, moins « gros ».
+   Pour changer : modifier --echelle (0.9 = 90 %, 0.8 = 80 %).
+   ========================================================== */
+
+@media (min-width: 1200px) {
+  :root {
+    --echelle: 0.85;
+  }
+
+  html {
+    zoom: var(--echelle);
+  }
+
+  /* La visionneuse d'image (plein écran) garde sa taille normale. */
+  dialog {
+    zoom: calc(1 / var(--echelle));
+  }
+}

@@ -1,0 +1,30 @@
+/* Styles isolés : aucune modification des styles du portfolio. */
+.ng-privacy-panel[hidden] { display: none !important; }
+.ng-privacy-panel {
+  position: fixed; z-index: 9999; bottom: 20px; right: 20px;
+  width: min(440px, calc(100vw - 40px)); box-sizing: border-box;
+  background: #fff; color: #122a35; border: 1px solid #d5e0df;
+  border-top: 3px solid #087c72; border-radius: 14px; padding: 18px 20px;
+  box-shadow: 0 12px 40px rgba(18,42,53,.20);
+  font-family: inherit; max-height: calc(100dvh - 40px); overflow: auto;
+}
+.ng-privacy-panel h2 { font-size: 1.05rem; line-height: 1.35; margin: 0 0 8px; color: #122a35; }
+.ng-privacy-panel p { margin: 0; font-size: .88rem; line-height: 1.55; text-align: left; color: #354c55; }
+.ng-privacy-panel p a { color: #08665d; text-decoration: underline; }
+.ng-privacy-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+.ng-privacy-actions button {
+  appearance: none; font: inherit; font-size: .9rem; font-weight: 650;
+  color: #fff; background: #122a35; border: 1px solid #122a35;
+  border-radius: 8px; padding: 10px 12px; min-height: 44px; cursor: pointer;
+}
+.ng-privacy-actions button:hover { background: #214953; }
+.ng-privacy-actions button:focus-visible, .ng-privacy-settings:focus-visible { outline: 3px solid #a76b20; outline-offset: 3px; }
+.ng-privacy-settings {
+  appearance: none; border: 0; background: transparent; padding: 0;
+  color: inherit; font: inherit; font-weight: inherit; cursor: pointer; text-decoration: underline;
+  min-height: 32px;
+}
+.footer .footer-links .ng-privacy-settings { color: inherit; white-space: normal; font-size: inherit; }
+@media (max-width: 500px) {
+  .ng-privacy-panel { bottom: 10px; right: 10px; width: calc(100vw - 20px); padding: 15px; }
+}

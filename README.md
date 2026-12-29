@@ -23,7 +23,7 @@ Ouvrir http://localhost:8000. Google Analytics ne contacte pas Google en local.
 | Page | Rôle |
 |---|---|
 | Accueil | Positionnement, bandeau des cinq bénéfices de l’IA, six contributions à une équipe, deux applications, preuves et accès aux ressources |
-| Savoir-faire | Data Engineering & IA, Software Engineering & IA, copilotes, schéma et six contributions à une équipe |
+| Savoir-faire | Data Engineering & IA, Software Engineering & IA, copilotes et schéma métier |
 | Réalisations | Les deux applications principales et les quatre autres projets visibles |
 | PreETL-DQC | Besoin, difficulté, solution, architecture, résultat, technologies et article |
 | Suivi de dossiers | Besoin, difficulté, solution, vidéo, résultat, technologies et évaluation |
@@ -96,7 +96,7 @@ produit une nouvelle URL, ce qui évite de réutiliser un ancien fichier en cach
 
 - Identité, introduction et boutons de l'accueil : `src/sections/hero.html`.
 - Les cinq bénéfices de l’IA à l’accueil : `src/sections/valeur-ajoutee.html`.
-- Ce que j'apporte à une équipe, sur l'accueil et dans Savoir-faire : `src/sections/competences.html`.
+- Ce que j'apporte à une équipe, sur l'accueil : `src/sections/competences.html`.
 - Les deux axes et le schéma : `src/sections/expertise.html`.
 - Teasers projets : `src/components/project-cards.html`.
 - Détails des applications : `src/sections/preetl.html`, `src/sections/suivi.html`.

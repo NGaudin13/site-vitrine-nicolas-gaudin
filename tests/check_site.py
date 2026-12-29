@@ -46,9 +46,9 @@ def check(root):
     expected_order=('accueil','valeur-ajoutee','competences','projets','resultats','travaux','contact')
     if not all(name in home_ids for name in expected_order) or [home_ids.index(name) for name in expected_order]!=sorted(home_ids.index(name) for name in expected_order):
         errors.append('Accueil : ordre des sections incorrect')
-    if 'competences' not in expertise_ids or 'valeur-ajoutee' in expertise_ids:
+    if 'competences' in expertise_ids or 'valeur-ajoutee' in expertise_ids:
         errors.append('Savoir-faire : répartition des sections incorrecte')
-    if home.count('class="value-band-card"')!=5 or home.count('class="skill"')!=6 or expertise.count('class="skill"')!=6:
+    if home.count('class="value-band-card"')!=5 or home.count('class="skill"')!=6 or expertise.count('class="skill"')!=0:
         errors.append('Accueil / Savoir-faire : bénéfices ou compétences manquants')
     # Both projects must retain the readable purpose + two-paragraph structure.
     for name in ('index.html','realisations/index.html'):

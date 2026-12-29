@@ -19,8 +19,8 @@ Le lecteur doit comprendre immédiatement :
 
 L'accueil est une synthèse, pas un CV complet ni un article scientifique.
 Le bandeau des cinq bénéfices métier de l’IA apparaît juste après la présentation,
-sans accordéon. Les six contributions à une équipe suivent immédiatement ce bandeau
-et restent également accessibles dans Savoir-faire, depuis le même fragment source.
+sans accordéon. Les six contributions à une équipe suivent immédiatement ce bandeau,
+uniquement sur l’accueil pour éviter la répétition dans Savoir-faire.
 Les deux applications sont au premier plan. Les résultats sélectionnés sont
 accompagnés de leur périmètre et renvoient vers les détails.
 
@@ -37,7 +37,7 @@ restent accessibles depuis toutes les pages principales.
 | Contenu | Destination V3 |
 |---|---|
 | Présentation et portrait | Accueil |
-| 6 contributions à une équipe | Accueil et Savoir-faire, toutes visibles |
+| 6 contributions à une équipe | Accueil, toutes visibles |
 | 5 bénéfices métier | Accueil, immédiatement après la présentation |
 | 2 axes Data & Software Engineering et schéma | Savoir-faire |
 | PreETL-DQC, détails, architecture | Fiche projet dédiée |

@@ -16,7 +16,7 @@
 - [x] Les contenus substantiels de la V2 sont transférés dans la V3.
 - [x] L'archive est indépendante du dépôt en production.
 - [x] Révision de l’accueil : cinq bénéfices sous la présentation, six compétences
-  visibles sur l’accueil et dans Savoir-faire, deux cartes projet partagées avec le catalogue.
+  visibles uniquement sur l’accueil, deux cartes projet partagées avec le catalogue.
 - [x] Cartes projet : finalité distincte et deux paragraphes, sur les deux pages.
 - [x] Règles CSS locales : justification des descriptions sur grand écran,
   alignement à gauche sur tablette et téléphone ; CSS V2 conservé.

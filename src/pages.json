@@ -29,8 +29,7 @@
     "description": "Qualité et migration des données, applications intelligentes, copilotes IA et démarche métier contrôlée.",
     "canonical": "/savoir-faire/",
     "sections": [
-      "expertise",
-      "competences"
+      "expertise"
     ],
     "scripts": [
       "navigation",

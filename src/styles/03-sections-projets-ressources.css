@@ -1,0 +1,315 @@
+/* ==========================================================
+   STRUCTURE COMMUNE DES SECTIONS
+   ========================================================== */
+
+.section {
+  padding: 76px 0;
+  scroll-margin-top: 12px;
+}
+.section-tint { background: var(--tint); }
+.section-head {
+  margin-bottom: 32px;
+  min-width: 0;
+}
+/* Même hiérarchie, mesure et rythme pour les sept sections principales. */
+.section-subtitle {
+  max-width: 850px;
+  margin-top: 12px;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.resources .section-subtitle { color: #d0dfdf; }
+
+/* ==========================================================
+   SAVOIR-FAIRE : LES DEUX AXES
+   ========================================================== */
+
+.axis-grid,
+.projects,
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+.axis {
+  padding: 28px 30px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: white;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+.axis::before {
+  content: "";
+  height: 4px;
+  background: var(--teal);
+  position: absolute;
+  inset: 0 0 auto;
+}
+.axis-second::before { background: #b98038; }
+.axis-type,
+.project-type,
+.resource-type {
+  font-size: 0.78rem;
+  color: var(--teal);
+  font-weight: 700;
+  letter-spacing: 0.035em;
+  margin-bottom: 10px;
+}
+.axis-second .axis-type { color: #8e5c1f; }
+.axis h3 {
+  font-size: 1.56rem;
+  min-height: 2.55em;
+}
+.axis > p:not(.axis-type) {
+  color: var(--muted);
+  margin: 10px 0 0;
+}
+.check-list {
+  padding: 0;
+  list-style: none;
+  margin: 17px 0 21px;
+  display: grid;
+  gap: 11px;
+}
+.check-list li {
+  position: relative;
+  padding-left: 22px;
+  line-height: 1.48;
+}
+.check-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--teal);
+  font-weight: 700;
+}
+.text-link {
+  font-weight: 700;
+  color: var(--teal);
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+.text-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.axis .text-link {
+  margin-top: auto;
+  align-self: start;
+}
+
+/* ==========================================================
+   RÉALISATIONS (PROJETS)
+   ========================================================== */
+
+.project {
+  background: white;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  scroll-margin-top: 14px;
+}
+.project-media {
+  background: #e2e8e7;
+  aspect-ratio: 16/9;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  position: relative;
+}
+.project-media video,
+.project-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.image-button {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: #f8faf9;
+  text-align: left;
+  overflow: hidden;
+}
+.enlarge {
+  position: absolute;
+  right: 11px;
+  bottom: 11px;
+  background: rgba(18, 42, 53, 0.94);
+  color: white;
+  border-radius: 6px;
+  padding: 6px 9px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.image-button:hover .enlarge { background: var(--teal); }
+.project-body {
+  padding: 24px 27px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.project-body h3 { font-size: 1.63rem; }
+.project-intro {
+  font-size: 1.05rem;
+  margin: 10px 0 15px;
+  color: var(--muted);
+  min-height: 3em;
+}
+.project dl {
+  display: grid;
+  gap: 11px;
+  margin: 0 0 21px;
+}
+.project dl > div {
+  border-top: 1px solid #e7eceb;
+  padding-top: 12px;
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr);
+  gap: 12px;
+}
+.project dt {
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+.project dd {
+  color: var(--muted);
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+.project-footer {
+  margin-top: auto;
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.project-footer > span {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+/* ==========================================================
+   ARTICLE ET FORMATION
+   ========================================================== */
+
+.resources {
+  background: #122a35;
+  color: white;
+}
+.resources .eyebrow { color: var(--gold); }
+.resource-card {
+  overflow: hidden;
+  background: #fff;
+  color: var(--ink);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 16px 50px #061e2b33;
+}
+.resource-preview {
+  height: clamp(182px, 22vw, 260px);
+  background: #dce7e7;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  overflow: hidden;
+}
+.resource-preview img {
+  max-height: 100%;
+  max-width: 100%;
+  height: auto;
+  width: auto;
+  object-fit: contain;
+  box-shadow: 0 8px 25px #0f293c28;
+  transition: transform 0.2s ease;
+}
+.resource-preview:hover img { transform: scale(1.025); }
+.resource-preview.paper img {
+  height: 100%;
+  width: auto;
+}
+.resource-preview.slides img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  box-shadow: none;
+}
+.resource-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+  padding: 25px 28px 28px;
+}
+.resource-body h3 {
+  font-size: 1.46rem;
+  min-height: 2.36em;
+}
+.resource-body > p:not(.resource-type) {
+  color: var(--muted);
+  line-height: 1.6;
+  margin-top: 10px;
+}
+.resource-body .button { margin-top: auto; }
+.resource-bottom {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 22px;
+  margin-top: 22px;
+}
+.cv-card,
+.training {
+  border: 1px solid #527079;
+  border-radius: 14px;
+  background: #1b3d48;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px;
+  color: white;
+}
+.cv-card img {
+  height: 76px;
+  width: 55px;
+  object-fit: cover;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+.cv-card strong { font-size: 1.08rem; }
+.cv-card p,
+.training p {
+  color: #c6d9db;
+  font-size: 0.85rem;
+  margin-top: 6px;
+}
+.cv-card .text-link {
+  color: var(--gold);
+  margin-left: auto;
+  max-width: 100px;
+  font-size: 0.82rem;
+}
+.training h3 { font-size: 1.1rem; }
+.training .button {
+  flex-shrink: 0;
+  border-color: #789396;
+  background: transparent;
+  color: white;
+  font-size: 0.82rem;
+}
+.training .button:hover { background: #294f59; }
+

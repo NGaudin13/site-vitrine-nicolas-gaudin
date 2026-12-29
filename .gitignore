@@ -6,3 +6,11 @@ Desktop.ini
 *.log
 .env
 .env.*
+
+# Sortie de build Cloudflare ; le code source et les pages locales restent versionnés.
+dist/
+__pycache__/
+.pytest_cache/
+
+# Captures automatisées locales
+tests/captures/

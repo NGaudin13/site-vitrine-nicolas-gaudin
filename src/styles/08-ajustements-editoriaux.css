@@ -1,0 +1,315 @@
+/* ==========================================================
+   RÉALISATIONS : LIGNES BESOIN / DIFFICULTÉ / SOLUTION / RÉSULTAT
+   ========================================================== */
+
+/* Style sobre : une seule couleur (le vert du site), fond blanc, fines lignes. */
+
+#projets .project dl > div {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+  padding: 14px 0;
+  border-top: 1px solid #e3e9e8;
+  background: none;
+}
+#projets .project dt {
+  font-size: 0.9rem;
+  color: var(--teal);
+}
+#projets .project dd { color: var(--muted); }
+
+/* « La solution » : seule ligne légèrement mise en avant */
+
+#projets .project dl > div.dl-solution {
+  padding-inline: 14px;
+  margin-inline: -14px;
+  background: #eef6f3;
+  border-top-color: transparent;
+}
+#projets .project dl > div.dl-solution dd { color: var(--ink); }
+@media (max-width: 800px) {
+  #projets .project dl > div {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+  #projets .project dl > div.dl-solution {
+    margin-inline: -12px;
+    padding-inline: 12px;
+  }
+}
+
+/* ==========================================================
+   SCHÉMA MÉTIER : VERSION CLAIRE (polices plus petites, flèches centrées)
+   ========================================================== */
+
+/* Titres et textes plus petits et plus légers */
+
+#expertise .metier-map {
+  padding: 34px 38px 30px;
+  background: #f6faf8;
+}
+.metier-map-heading h3 { font-size: 1.55rem; }
+.metier-map-heading p {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: #33484d;
+  max-width: none;
+}
+.metier-map-heading strong { color: var(--teal); }
+.metier-inputs h4,
+.metier-outputs h4 {
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+}
+.metier-source-list { gap: 9px; }
+.metier-source-list li { font-size: 0.9rem; }
+.metier-reference { padding: 11px 14px; }
+.metier-reference strong { font-size: 0.92rem; }
+.metier-reference span {
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+.metier-stage h4 {
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+.metier-stage p {
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+.metier-stage-icon {
+  flex-basis: 38px;
+  height: 38px;
+  font-size: 0.9rem;
+}
+.metier-connector small { font-size: 0.88rem; }
+#expertise .metier-conforme > small {
+  white-space: normal;
+  text-align: center;
+  font-size: 0.75rem;
+}
+#expertise .metier-outputs > p {
+  font-size: 0.82rem;
+  margin-bottom: 10px;
+}
+.metier-target b { font-size: 0.95rem; }
+.metier-target p {
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+.metier-branch-label { font-size: 0.88rem; }
+.metier-loop-stage h4 { font-size: 0.98rem; }
+.metier-loop-stage p { font-size: 0.86rem; }
+.metier-return { font-size: 0.9rem; }
+
+/* Colonnes : le bloc « information incertaine » utilise les mêmes colonnes que le bloc du dessus */
+
+.metier-map-flow { --cols: minmax(0, 0.85fr) 32px minmax(0, 1.6fr) 72px minmax(0, 1.45fr); }
+.metier-map-main { grid-template-columns: var(--cols); }
+.metier-branch {
+  display: grid;
+  grid-template-columns: var(--cols);
+  gap: 12px;
+}
+.metier-branch-label {
+  grid-column: 3;
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 10px 14px;
+}
+.metier-loop { align-items: start; }
+.metier-loop-arrow { align-self: center; }
+
+/* Téléphone : une seule colonne, et l'ordre logique (contrôle, puis incertitude, puis usages) */
+
+@media (max-width: 800px) {
+  .metier-map-main { grid-template-columns: 1fr; }
+  .metier-branch {
+    display: flex;
+    justify-content: center;
+  }
+  .metier-branch-label { width: auto; }
+  .metier-map-flow {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .metier-map-main { display: contents; }
+  .metier-inputs { order: 1; }
+  .metier-map-main > .metier-connector:not(.metier-conforme) { order: 2; }
+  .metier-core { order: 3; }
+  .metier-branch {
+    order: 4;
+    margin: 6px 0 0;
+    padding-top: 0;
+  }
+  .metier-loop { order: 5; }
+  .metier-return {
+    order: 6;
+    padding: 14px 10px 26px;
+  }
+  .metier-conforme {
+    order: 7;
+    margin-top: 6px;
+  }
+  .metier-outputs { order: 8; }
+}
+
+/* ==========================================================
+   ARTICLE ET FORMATION : PRESENTATION DES DEUX RESSOURCES
+   ========================================================== */
+
+#travaux .resource-grid {
+  gap: 24px;
+  align-items: stretch;
+}
+#travaux .resource-grid .resource-card {
+  --resource-accent: #086f69;
+  --resource-tint: #eaf5f1;
+  border-radius: 0;
+  border-top: 4px solid var(--resource-accent);
+  min-width: 0;
+  box-shadow: 0 14px 36px #071c2533;
+}
+#travaux .resource-grid .resource-education {
+  --resource-accent: #925b17;
+  --resource-tint: #fbf2e5;
+  border-top-color: #e0a550;
+}
+#travaux .resource-grid .resource-preview {
+  height: clamp(200px, 22vw, 260px);
+  background: #e8efee;
+  border-bottom: 1px solid #dce4e2;
+}
+#travaux .resource-grid .resource-education .resource-preview { background: #f0ece5; }
+#travaux .resource-grid .resource-body {
+  padding: clamp(20px, 2.4vw, 32px);
+  align-items: stretch;
+  min-width: 0;
+  text-align: left;
+  -webkit-hyphens: none;
+  hyphens: none;
+}
+#travaux .resource-grid .resource-type {
+  color: var(--resource-accent);
+  font-size: .79rem;
+  letter-spacing: .035em;
+  margin: 0 0 12px;
+}
+#travaux .resource-grid h3 {
+  font-size: clamp(1.35rem, 2vw, 1.65rem);
+  min-height: 0;
+  line-height: 1.23;
+  color: var(--navy);
+}
+#travaux .resource-grid .resource-intro {
+  margin: 12px 0 20px;
+  font-size: .98rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+#travaux .resource-grid .resource-evidence {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  background: var(--resource-tint);
+  border-left: 3px solid var(--resource-accent);
+  padding: 12px 14px;
+  font-size: .92rem;
+  line-height: 1.4;
+  color: var(--resource-accent);
+  margin-bottom: 20px;
+}
+#travaux .resource-grid .resource-content {
+  color: var(--muted);
+  padding-bottom: 22px;
+}
+#travaux .resource-grid .resource-content h4 {
+  color: var(--navy);
+  font-size: .96rem;
+  line-height: 1.4;
+  margin: 0 0 10px;
+}
+#travaux .resource-grid .resource-content ul {
+  padding-left: 1.1em;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+  font-size: .94rem;
+  line-height: 1.55;
+}
+#travaux .resource-grid .resource-content li::marker { color: var(--resource-accent); }
+#travaux .resource-grid .resource-footer {
+  margin-top: auto;
+  border-top: 1px solid #dce4e2;
+  padding-top: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  justify-content: flex-end;
+}
+#travaux .resource-grid .resource-note {
+  color: var(--muted);
+  font-size: .82rem;
+  line-height: 1.4;
+}
+#travaux .resource-grid .resource-footer .button {
+  border-radius: 0;
+  justify-content: space-between;
+  text-align: left;
+  width: 100%;
+  margin: 0;
+}
+#travaux .resource-grid .resource-footer .button span {
+  flex-shrink: 0;
+  font-size: 1.1rem;
+}
+
+/* Sous-grilles : mêmes lignes pour titres, textes, chiffres, listes et boutons. */
+
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 801px) {
+    #travaux .resource-grid { row-gap: 0; }
+    #travaux .resource-grid .resource-card {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: span 7;
+    }
+    #travaux .resource-grid .resource-body {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: span 6;
+      row-gap: 0;
+    }
+  }
+}
+@media (max-width: 800px) {
+  #travaux .resource-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+@media (max-width: 420px) {
+  #travaux .resource-grid .resource-preview {
+    padding: 14px;
+    height: 190px;
+  }
+  #travaux .resource-grid .resource-evidence {
+    gap: 4px 7px;
+    font-size: .86rem;
+    padding: 10px;
+  }
+}
+
+/* Aucune césure automatique des mots, sur tout le site. */
+
+html {
+  -webkit-hyphens: none;
+  hyphens: none;
+}
+
+

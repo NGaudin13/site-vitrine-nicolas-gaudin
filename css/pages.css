@@ -1,0 +1,237 @@
+/* V3 — mises en page et navigation multipages.
+   Les styles V2 sont assemblés dans leur ordre d'origine ; mobile.css et
+   desktop.css sont conservés sans changement. */
+.page-title {
+  max-width: 860px;
+  font-size: clamp(1.95rem, 3.5vw, 3.15rem);
+  line-height: 1.16;
+}
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1 0 auto; min-width: 0; }
+.nav-links > a[aria-current="page"]:not(.button) { color: var(--gold); }
+.section-action { display: flex; justify-content: flex-end; gap: 18px; margin-top: 20px; }
+.section-action .text-link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; }
+.breadcrumb-link { display: inline-flex; align-items: center; min-height: 44px; margin-bottom: 12px; }
+.page-jumps {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  margin: 0 0 28px;
+}
+.page-jumps a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 8px 14px;
+  border: 1px solid var(--border); background: white; border-radius: 8px;
+  color: var(--teal); font-weight: 700; font-size: .88rem; line-height: 1.4;
+}
+.page-jumps a:hover { background: var(--tint); border-color: var(--teal); }
+.page-jumps-dark a { background: #1b3d48; border-color: #527079; color: #fff; }
+.page-jumps-dark a:hover { background: #294f59; border-color: #a5ddcb; }
+article[id], section[id], div[id] { scroll-margin-top: 14px; }
+/* Accueil — conserver le hero V2 et mettre la valeur ajoutée immédiatement après. */
+.hero .hero-lead-second { margin-top: 12px; }
+.hero .hero-lead strong { color: white; font-weight: 700; }
+#competences .section-action { margin-top: 16px; }
+#competences { padding-block: clamp(34px, 4vw, 60px); }
+#competences .skill p {
+  text-align: var(--paragraph-align);
+  text-align-last: left;
+}
+#competences .skill > span { line-height: 1.5; }
+.home #resultats .evaluation-metric p { text-align: left; }
+
+.home #projets { padding-block: clamp(32px, 4vw, 56px); }
+.home #resultats { padding-block: clamp(32px, 4vw, 56px); }
+/* Carte de projet : la même sur l'accueil et dans le catalogue. */
+#projets .project-preview-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.project-preview { display: flex; flex-direction: column; min-width: 0; background: var(--paper); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+.project-preview-media { aspect-ratio: 16 / 9; background: #e2e8e7; display: grid; place-items: center; overflow: hidden; }
+.project-preview-media img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.project-preview-media:hover img { filter: brightness(.97); }
+/* Les cartes partagées conservent les deux couleurs V2. La finalité du
+   projet et les deux paragraphes sont distincts, sans bloc de texte compact. */
+.project-preview-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  padding: clamp(14px, 1.5vw, 22px);
+  gap: 12px;
+}
+#projets .project-preview .project-banner {
+  flex: 1;
+  margin-bottom: 0;
+  padding: clamp(18px, 2vw, 28px);
+}
+#projets .project-preview .project-banner h3 {
+  text-align: left;
+  margin: 0 0 10px;
+}
+#projets .project-preview .project-purpose {
+  color: var(--project-accent);
+  font-size: 1.04rem;
+  font-weight: 700;
+  line-height: 1.45;
+  margin: 0 0 16px;
+  text-align: left;
+  text-wrap: pretty;
+}
+#projets .project-preview .project-summary {
+  display: grid;
+  gap: 14px;
+  padding-bottom: 20px;
+}
+#projets .project-preview .project-summary .project-intro {
+  margin: 0;
+  min-height: 0;
+  font-size: 1rem;
+  line-height: 1.7;
+  text-align: var(--paragraph-align);
+  text-align-last: left;
+  text-justify: inter-word;
+  -webkit-hyphens: none;
+  hyphens: none;
+  word-break: normal;
+  overflow-wrap: break-word;
+  text-wrap: wrap;
+}
+#projets .project-preview .project-summary strong {
+  color: #fff;
+  font-weight: 700;
+}
+#projets .project-preview .project-keywords { gap: 7px; padding-top: 14px; }
+.project-preview-evidence {
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.5;
+  padding: 2px 3px;
+  text-align: left;
+}
+.project-preview-body > .text-link {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-end;
+  gap: 6px;
+  min-height: 44px;
+  text-align: right;
+}
+#autres-realisations { padding-top: 32px; }
+/* Étude de cas — introduction + média, puis contenu en pleine largeur.
+   Pas de longue colonne de texte avec un grand vide à côté. */
+.case-heading { margin-top: 8px; }
+.case-study { min-width: 0; display: grid; gap: 26px; }
+.case-hero {
+  display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: 22px; align-items: stretch;
+}
+.case-introduction {
+  color: white; background: linear-gradient(135deg,#103f40,#175451);
+  border-radius: var(--radius); padding: clamp(20px, 3vw, 34px);
+  display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
+  min-width: 0; box-shadow: var(--shadow);
+}
+#suivi .case-introduction { background: linear-gradient(135deg,var(--navy),var(--navy2)); }
+.case-introduction h2 { color: white; font-size: clamp(1.4rem, 2.2vw, 2.1rem); line-height: 1.22; text-wrap: balance; }
+#projets .case-introduction .project-intro {
+  color: #e0eaea; font-size: 1.08rem; line-height: 1.65;
+  text-align: var(--paragraph-align); text-align-last: left;
+  min-height: 0; margin: 16px 0 20px;
+}
+#projets .case-introduction .project-keywords { --project-accent:#a5ddcb; margin-top: 0; width:100%; }
+#projets #suivi .case-introduction .project-keywords { --project-accent:var(--gold); }
+.case-quick-links { display: flex; flex-wrap: wrap; gap: 10px 22px; width: 100%; margin-top: 18px; }
+.case-quick-links a { color: white; font-weight: 700; font-size: .9rem; min-height: 44px; display: inline-flex; align-items: center; text-underline-offset: 4px; }
+.case-quick-links a:hover { text-decoration: underline; }
+.case-visual {
+  min-width: 0; align-self: stretch; background: white; border-radius: var(--radius);
+  border: 1px solid var(--border); box-shadow: var(--shadow);
+  display: flex; flex-direction: column; justify-content: center; overflow: hidden;
+}
+.case-visual .project-media { width: 100%; aspect-ratio: 16 / 9; }
+.case-visual figcaption { padding: 14px 18px; color: var(--muted); font-size: .86rem; line-height: 1.5; text-align: left; }
+.case-content { min-width: 0; }
+.case-content > h2 { margin: 6px 0 20px; }
+.case-content dl { display: grid; grid-template-columns: repeat(2,minmax(0, 1fr)); gap: 14px; margin: 0; }
+.case-content dl > div {
+  padding: clamp(17px, 2.3vw, 26px); background: white; border: 1px solid var(--border);
+  border-radius: 14px; min-width: 0;
+}
+.case-content dl > div.dl-solution, .case-content dl > div.dl-resultat { grid-column: 1 / -1; }
+.case-content dl > div.dl-solution { border-inline-start: 4px solid var(--teal); }
+.case-content dl > div.dl-resultat { background: #e7f2ef; border-color: #c6e0d9; }
+.case-content dt { font-weight: 700; font-size: 1.2rem; color: var(--navy); margin: 0 0 10px; }
+.case-content dd { color: var(--muted); font-size: 1.02rem; line-height: 1.7; margin: 0; text-align: var(--paragraph-align); text-align-last: left; }
+.case-content .dl-solution dd, .case-content .dl-resultat dd { color: var(--ink); }
+#projets .case-content .project-footer { background: white; margin-top: 18px; padding: 20px; border: 1px solid var(--border); border-radius: 14px; display: flex; flex-direction: column; gap: 12px; }
+#projets .case-content .project-footer .text-link { align-self: flex-end; }
+.detail-actions { justify-content: space-between; flex-wrap: wrap; }
+/* Les preuves comportent le projet et les conditions, pas uniquement un chiffre. */
+#resultats .metric-context { color: #d7eee8; font-size: .84rem; font-weight: 700; min-height: 32px; margin-top: auto; display: inline-flex; align-items: center; align-self: flex-start; }
+#resultats .metric-context:hover { text-decoration: underline; text-underline-offset: 3px; }
+/* Recherche, formation, CV : accès courts dans l'accueil, contenu complet ailleurs. */
+.explore-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.explore-card { border: 1px solid var(--border); background: white; border-radius: var(--radius); padding: 18px; display: flex; align-items: flex-start; gap: 14px; min-width: 0; }
+.explore-card > img { width: 78px; aspect-ratio: 3 / 4; object-fit: contain; object-position: top; border-radius: 5px; background: var(--tint); flex-shrink: 0; }
+.explore-card > div { min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.explore-card h3 { font-size: 1.12rem; }
+.explore-card p:not(.eyebrow) { color: var(--muted); font-size: .92rem; line-height: 1.6; }
+.explore-card .text-link { min-height: 44px; display: inline-flex; align-items: center; margin-top: auto; }
+#travaux .training-only { grid-template-columns: minmax(0, 1fr); }
+.career-cv-card { margin-bottom: 22px; max-width: 640px; }
+.career-cv-card .cv-card { text-decoration: none; }
+.career-cv-card .cv-card:hover { background: var(--navy); }
+.career-cv-card .cv-card .text-link { max-width: none; }
+/* Les contenus de cartes ne sont jamais justifiés sur les petits écrans. */
+@media (max-width: 1199px) {
+  .case-content dd, .project-preview-evidence, .explore-card p { text-align: left; text-align-last: auto; }
+}
+@media (max-width: 1000px) {
+  /* Sur tablette, une carte à la fois : pas de colonne étroite de texte. */
+  #projets .project-preview-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 760px;
+    margin-inline: auto;
+  }
+  .explore-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .case-hero { grid-template-columns: minmax(0,1fr); }
+  .case-visual { max-width: 800px; width: 100%; justify-self: center; }
+}
+@media (max-width: 800px) {
+  #projets .project-preview-grid, .explore-grid { grid-template-columns: minmax(0, 1fr); }
+  .case-content dl { grid-template-columns: minmax(0, 1fr); }
+  .case-content dl > div { grid-column: auto; }
+  .page-title { font-size: clamp(1.75rem, 5vw, 2.45rem); }
+  .section-action { justify-content: flex-start; }
+  .section-action .text-link { text-align: left; }
+  .explore-card > img { width: 70px; }
+  .career-cv-card .cv-card { flex-wrap: wrap; }
+  .page-jumps { gap: 6px; margin-bottom: 22px; }
+  .page-jumps a { font-size: .86rem; padding: 8px 12px; }
+  #resultats .metric-context { min-height: 44px; }
+}
+@media (max-width: 600px) {
+  .home .hero-grid { gap: 20px; }
+  .home .hero .portrait {
+    max-width: 100%; width: 100%; display: grid;
+    grid-template-columns: minmax(80px, .34fr) minmax(0, 1fr); gap: 0; align-items: stretch;
+  }
+  .home .hero .portrait img { height: 100%; width: 100%; min-height: 122px; max-height: 172px; aspect-ratio: auto; object-fit: cover; object-position: center 27%; }
+  .home .hero .portrait figcaption { padding: 12px; min-width: 0; gap: 4px; }
+  .home .hero .portrait figcaption span { font-size: .83rem; overflow-wrap: anywhere; }
+  .home .hero .portrait figcaption strong { font-size: 1rem; }
+  .home .hero .portrait .portrait-contact a { overflow-wrap: anywhere; }
+  .home .hero .hero-foot { margin-top: 15px; }
+  .home .hero .hero-lead { line-height: 1.63; }
+  .case-hero { gap: 13px; }
+  .case-study { gap: 20px; }
+  .case-content > h2 { font-size: 1.55rem; }
+  .case-content dt { font-size: 1.08rem; }
+  .case-content dd { font-size: 1rem; line-height: 1.64; }
+  .case-quick-links { gap: 0 18px; }
+  #projets .case-content .project-footer { padding: 16px; }
+}
+@media (max-width: 420px) {
+  .project-preview-body { padding: 12px; gap: 10px; }
+  #projets .project-preview .project-banner { padding: 17px; }
+  #projets .project-preview .project-summary { gap: 12px; padding-bottom: 16px; }
+  #projets .project-preview .project-purpose { margin-bottom: 14px; }
+  .explore-card { padding: 14px; }
+  .career-cv-card .cv-card .text-link { margin-left: 0; }
+}

@@ -1,0 +1,158 @@
+[
+  {
+    "path": "index.html",
+    "active": "home",
+    "title": "Nicolas Gaudin | Data Engineer & AI Engineer à Lyon",
+    "description": "Qualité et migration des données, applications métier, RAG, automatisation et évaluation des LLM. Découvrez mes réalisations, recherches et formations en IA.",
+    "canonical": "/",
+    "sections": [
+      "valeur-ajoutee",
+      "competences",
+      "projets-apercu",
+      "resultats-apercu",
+      "explorer"
+    ],
+    "scripts": [
+      "navigation",
+      "legacy-links"
+    ],
+    "hero": "hero",
+    "lightbox": false,
+    "social_image": "assets/photo.jpg",
+    "social_alt": "Portrait de Nicolas Gaudin",
+    "social_card": "summary"
+  },
+  {
+    "path": "savoir-faire/index.html",
+    "active": "expertise",
+    "title": "Savoir-faire Data Engineering & IA | Nicolas Gaudin",
+    "description": "Qualité et migration des données, applications intelligentes, copilotes IA et démarche métier contrôlée.",
+    "canonical": "/savoir-faire/",
+    "sections": [
+      "expertise",
+      "competences"
+    ],
+    "scripts": [
+      "navigation",
+      "metier-map"
+    ],
+    "hero": null,
+    "lightbox": false,
+    "social_image": "assets/photo.jpg",
+    "social_alt": "Portrait de Nicolas Gaudin",
+    "social_card": "summary"
+  },
+  {
+    "path": "realisations/index.html",
+    "active": "projects",
+    "title": "Réalisations Data & IA | Nicolas Gaudin",
+    "description": "Découvrez PreETL-DQC, le suivi de dossiers avec copilote IA et mes réalisations en data, logiciel, BI et calcul scientifique.",
+    "canonical": "/realisations/",
+    "sections": [
+      "catalogue",
+      "autres-realisations"
+    ],
+    "scripts": [
+      "navigation"
+    ],
+    "hero": null,
+    "lightbox": false,
+    "social_image": "assets/photo.jpg",
+    "social_alt": "Portrait de Nicolas Gaudin",
+    "social_card": "summary"
+  },
+  {
+    "path": "realisations/preetl-dqc.html",
+    "active": "projects",
+    "title": "PreETL-DQC | Qualité et migration des données | Nicolas Gaudin",
+    "description": "Une application de diagnostic, de structuration et de fiabilisation des données associant intelligence artificielle, contrôles et expertise humaine.",
+    "canonical": "/realisations/preetl-dqc",
+    "sections": [
+      "preetl"
+    ],
+    "scripts": [
+      "navigation",
+      "lightbox"
+    ],
+    "hero": null,
+    "lightbox": true,
+    "social_image": "assets/preetl_architecture.jpg",
+    "social_alt": "Architecture de PreETL-DQC",
+    "social_card": "summary_large_image"
+  },
+  {
+    "path": "realisations/suivi-dossiers.html",
+    "active": "projects",
+    "title": "Suivi de dossiers & copilote IA | Nicolas Gaudin",
+    "description": "Une application métier qui centralise le suivi des dossiers, automatise la saisie et assiste les utilisateurs grâce à un copilote IA intégré.",
+    "canonical": "/realisations/suivi-dossiers",
+    "sections": [
+      "suivi"
+    ],
+    "scripts": [
+      "navigation"
+    ],
+    "hero": null,
+    "lightbox": false,
+    "social_image": "assets/poster_suivi.jpg",
+    "social_alt": "Aperçu de l’application de suivi de dossiers",
+    "social_card": "summary_large_image"
+  },
+  {
+    "path": "recherche-formation/index.html",
+    "active": "research",
+    "title": "Recherche, résultats et formation IA | Nicolas Gaudin",
+    "description": "Projet d’article PreETL-DQC, évaluation expérimentale des LLM, formation, conférences et maîtrise de l’IA dans les processus métier.",
+    "canonical": "/recherche-formation/",
+    "sections": [
+      "recherche",
+      "resultats"
+    ],
+    "scripts": [
+      "navigation",
+      "gallery",
+      "lightbox"
+    ],
+    "hero": null,
+    "lightbox": true,
+    "social_image": "assets/couv_article.jpg",
+    "social_alt": "Projet d’article PreETL-DQC",
+    "social_card": "summary"
+  },
+  {
+    "path": "parcours/index.html",
+    "active": "career",
+    "title": "Parcours, compétences et CV | Nicolas Gaudin",
+    "description": "Expériences professionnelles, diplômes, publications scientifiques et compétences en ingénierie des données, IA et développement logiciel.",
+    "canonical": "/parcours/",
+    "sections": [
+      "parcours"
+    ],
+    "scripts": [
+      "navigation"
+    ],
+    "hero": null,
+    "lightbox": false,
+    "social_image": "assets/photo.jpg",
+    "social_alt": "Portrait de Nicolas Gaudin",
+    "social_card": "summary"
+  },
+  {
+    "path": "404.html",
+    "active": "none",
+    "title": "Page introuvable | Nicolas Gaudin",
+    "description": "Cette page est introuvable.",
+    "canonical": "/404.html",
+    "sections": [
+      "404"
+    ],
+    "scripts": [
+      "navigation"
+    ],
+    "hero": null,
+    "lightbox": false,
+    "social_image": "assets/photo.jpg",
+    "social_alt": "Portrait de Nicolas Gaudin",
+    "social_card": "summary"
+  }
+]

@@ -2,6 +2,7 @@
 (() => {
   'use strict';
   const ID = 'G-VEF0VDC5LQ';
+  const legalURL = new URL('mentions-legales.html#statistiques', document.currentScript.src).href;
   const KEY = 'ngdataia_analytics_consent_v1';
   const AGE = 180 * 24 * 60 * 60;
   const permittedHost = ['ngdataia.com', 'www.ngdataia.com'].includes(location.hostname);
@@ -36,8 +37,19 @@
       }
     }
   }
+  // V3 : seules les routes connues sont transmises, jamais les paramètres ni fragments.
+  function normalizePath(path) {
+    path = path.replace(/\/index\.html$/, '/').replace(/\.html$/, '');
+    if (['/savoir-faire', '/realisations', '/recherche-formation', '/parcours'].includes(path)) path += '/';
+    return path || '/';
+  }
+  const trackedPages = new Set([
+    '/', '/savoir-faire/', '/realisations/', '/realisations/preetl-dqc',
+    '/realisations/suivi-dossiers', '/recherche-formation/', '/parcours/', '/mentions-legales', '/404'
+  ]);
   function pageURL() {
-    return location.origin + (['/mentions-legales', '/mentions-legales.html'].includes(location.pathname) ? '/mentions-legales' : '/');
+    const path = normalizePath(location.pathname);
+    return location.origin + (trackedPages.has(path) ? path : '/404');
   }
   function referrer() {
     try { return document.referrer ? new URL(document.referrer).origin + '/' : ''; }
@@ -79,7 +91,7 @@
   panel.innerHTML = `
     <div class="ng-privacy-copy">
       <h2 id="ng-privacy-title">Votre confidentialité</h2>
-      <p>Avec votre accord, Google Analytics mesure les visites et les interactions pour améliorer ce site. Vous pouvez refuser sans restriction et modifier votre choix à tout moment. <a href="mentions-legales.html#statistiques">En savoir plus</a>.</p>
+      <p>Avec votre accord, Google Analytics mesure les visites et les interactions pour améliorer ce site. Vous pouvez refuser sans restriction et modifier votre choix à tout moment. <a href="${legalURL}">En savoir plus</a>.</p>
     </div>
     <div class="ng-privacy-actions">
       <button type="button" data-ng-choice="no">Refuser</button>
@@ -157,7 +169,18 @@
       '/assets/demo_suivi_dossiers.mp4': 'demo_video_click',
       '/assets/graphique_llm.html': 'benchmark_click'
     };
-    if (files[url.pathname]) event(files[url.pathname]);
+    if (files[url.pathname]) { event(files[url.pathname]); return; }
+    const pages = {
+      '/savoir-faire/': 'expertise_click',
+      '/realisations/': 'projects_click',
+      '/recherche-formation/': 'research_training_click',
+      '/parcours/': 'career_click',
+      '/realisations/preetl-dqc': 'preetl_project_click',
+      '/realisations/suivi-dossiers': 'case_management_click'
+    };
+    const path = normalizePath(url.pathname);
+    if (path === '/recherche-formation/' && url.hash === '#resultats') event('results_click');
+    else if (pages[path]) event(pages[path]);
   }, true);
   for (const video of document.querySelectorAll('video')) {
     let recorded = false;

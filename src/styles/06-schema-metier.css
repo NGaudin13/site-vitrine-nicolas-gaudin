@@ -1,0 +1,471 @@
+/* ==========================================================
+   SCHÉMA MÉTIER : COMPOSITION ET BOUCLE DE CLARIFICATION
+   ========================================================== */
+
+#expertise .metier-map {
+  --map-ink: #18373e;
+  --map-teal: #086f69;
+  margin-top: 28px;
+  background: linear-gradient(145deg, #f3f8f6 0%, #edf4f1 100%);
+}
+.metier-map-heading { margin-bottom: 28px; }
+.metier-map-heading h3 {
+  line-height: 1.16;
+  letter-spacing: -0.035em;
+  color: var(--map-ink);
+}
+.metier-map-heading p { margin-top: 10px; }
+.metier-map-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.04fr) 36px minmax(0, 1.65fr) 36px minmax(0, 1.15fr);
+}
+.metier-inputs,
+.metier-outputs {
+  min-width: 0;
+  padding: 24px 18px;
+}
+.metier-inputs {
+  border-left: 3px solid #a6c4bd;
+  padding-left: 17px;
+}
+.metier-inputs h4,
+.metier-outputs h4 {
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+  margin: 0 0 17px;
+  color: var(--map-ink);
+}
+.metier-source-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+}
+.metier-source-list li {
+  position: relative;
+  padding-left: 18px;
+  line-height: 1.35;
+  color: var(--map-muted);
+}
+.metier-source-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.47em;
+  width: 7px;
+  height: 7px;
+  background: #81a9a0;
+  border-radius: 50%;
+}
+.metier-engine {
+  min-width: 0;
+  position: relative;
+  background: #12333d;
+  color: #fff;
+}
+.metier-reference {
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-bottom: 20px;
+}
+.metier-reference span { flex-shrink: 0; }
+.metier-stage {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+}
+.metier-stage-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 43px;
+  border-radius: 50%;
+  background: #a5ddcb;
+  color: #12333d;
+  font-weight: 700;
+}
+.metier-code-icon {
+  background: #f3bd75;
+  font-size: 1.3rem;
+}
+.metier-stage h4 {
+  line-height: 1.2;
+  margin: 1px 0 5px;
+  letter-spacing: -0.025em;
+}
+.metier-stage p { color: #d9e8e8; }
+.metier-stage-line {
+  height: 21px;
+  width: 1px;
+  background: #759899;
+  margin: 6px 0 6px 21px;
+  position: relative;
+}
+.metier-stage-line::after {
+  content: "";
+  position: absolute;
+  left: -3px;
+  bottom: 0;
+  width: 7px;
+  height: 7px;
+  border-right: 1px solid #aac5c5;
+  border-bottom: 1px solid #aac5c5;
+  transform: rotate(45deg);
+}
+.metier-connector {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: var(--map-teal);
+  min-width: 0;
+  flex-direction: column;
+  gap: 5px;
+}
+.metier-connector span {
+  font-weight: 700;
+  font-size: 1.8rem;
+  line-height: 1;
+}
+.metier-connector small {
+  font-weight: 700;
+  line-height: 1.1;
+  white-space: nowrap;
+  top: calc(50% + 24px);
+  left: 50%;
+}
+.metier-outputs { background: #dcefe7; }
+.metier-outputs h4 {
+  color: #155d50;
+  margin-bottom: 16px;
+}
+.metier-target + .metier-target {
+  border-top: 1px solid #b8d7c9;
+  margin-top: 15px;
+  padding-top: 15px;
+}
+.metier-target b {
+  display: block;
+  color: #174e45;
+  line-height: 1.35;
+  margin-bottom: 5px;
+}
+.metier-branch {
+  align-items: center;
+  position: relative;
+}
+.metier-branch::before {
+  content: "";
+  position: absolute;
+}
+.metier-branch-label {
+  position: relative;
+  color: #80531f;
+  font-weight: 700;
+  background: #f9edda;
+  border: 1px solid #ead3ae;
+}
+.metier-loop {
+  display: grid;
+  grid-template-columns: 1fr 30px 1fr 30px 1.2fr;
+  gap: 14px;
+  padding: 20px 24px;
+  border: 1px solid #e6d3b6;
+}
+.metier-loop-stage { min-width: 0; }
+.metier-loop-stage h4 {
+  margin: 0 0 6px;
+  color: #794e20;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+.metier-loop-stage p {
+  color: var(--map-muted);
+  line-height: 1.5;
+}
+.metier-loop-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ab793a;
+  font-weight: 700;
+  font-size: 1.45rem;
+}
+.metier-return {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  color: #086f69;
+  text-align: center;
+  line-height: 1.4;
+  margin-top: 3px;
+}
+.metier-return span {
+  flex-shrink: 0;
+  font-size: 1.62rem;
+  line-height: 1;
+  font-weight: 700;
+}
+@media (max-width: 1020px) {
+  #expertise .metier-map { padding: 27px; }
+  .metier-map-main {
+    grid-template-columns: minmax(0, 0.95fr) 25px minmax(0, 1.55fr) 25px minmax(0, 1.05fr);
+    gap: 7px;
+  }
+  .metier-inputs,
+  .metier-outputs {
+    padding-inline: 13px;
+  }
+  .metier-engine { padding: 17px; }
+  .metier-connector span { font-size: 1.55rem; }
+  .metier-connector small { font-size: 0.6rem; }
+}
+@media (max-width: 800px) {
+  .metier-map-main { gap: 12px; }
+  .metier-inputs,
+  .metier-outputs {
+    padding: 18px;
+  }
+  .metier-source-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 12px;
+  }
+  .metier-connector span { transform: rotate(90deg); }
+  .metier-connector small {
+    position: static;
+    transform: none;
+    font-size: 0.74rem;
+    white-space: normal;
+  }
+  .metier-engine { padding: 22px; }
+  .metier-loop {
+    grid-template-columns: 1fr;
+    padding: 19px;
+    gap: 9px;
+  }
+  .metier-loop-arrow {
+    transform: rotate(90deg);
+    height: 16px;
+    justify-self: start;
+    margin-left: 10px;
+  }
+  .metier-loop-stage { padding: 2px 0; }
+  .metier-return { font-size: 0.88rem; }
+}
+@media (max-width: 420px) {
+  #expertise .metier-map { padding: 20px 15px; }
+  .metier-source-list { grid-template-columns: 1fr; }
+  .metier-inputs,
+  .metier-outputs {
+    padding: 16px;
+  }
+  .metier-branch-label { font-size: 0.78rem; }
+  .metier-stage-icon {
+    flex-basis: 38px;
+    height: 38px;
+  }
+  .metier-stage-line { margin-left: 18px; }
+}
+
+/* ==========================================================
+   SAVOIR-FAIRE : HIÉRARCHIE ET LISIBILITÉ DES TEXTES
+   ========================================================== */
+
+#expertise .axis-type {
+  font-size: 1.06rem;
+  line-height: 1.35;
+  letter-spacing: 0;
+  margin-bottom: 12px;
+}
+@media (max-width: 800px) {
+  #expertise .axis-type { font-size: 1rem; }
+}
+
+/* ==========================================================
+   ACCUEIL : TEXTE SANS CÉSURE
+   ========================================================== */
+
+.hero-lead {
+  text-align: left;
+  -webkit-hyphens: none;
+  hyphens: none;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+/* ==========================================================
+   SCHÉMA MÉTIER : ENTRÉES, DÉCISIONS ET RETOUR DES CONNAISSANCES
+   ========================================================== */
+
+#expertise .metier-map {
+  position: relative;
+  --map-muted: #344d51;
+}
+.metier-map-main {
+  grid-template-columns: minmax(0, 1fr) 32px minmax(0, 1.35fr) 72px minmax(0, 1.5fr);
+  align-items: end;
+  gap: 12px;
+}
+.metier-core {
+  min-width: 0;
+  position: relative;
+}
+.metier-reference {
+  display: block;
+  background: #dcebe6;
+  color: #18373e;
+  border: 1px solid #a6c4bd;
+  border-radius: 5px;
+  text-align: center;
+  margin: 0;
+  font-size: 0.95rem;
+}
+.metier-reference span {
+  display: block;
+  color: #344d51;
+  font-weight: 400;
+  margin-top: 3px;
+}
+.metier-ref-arrow {
+  text-align: center;
+  color: #086f69;
+  font-size: 1.6rem;
+  line-height: 1.25;
+  font-weight: 700;
+}
+.metier-engine {
+  border-radius: 6px;
+  box-shadow: none;
+  padding: 18px;
+}
+.metier-inputs,
+.metier-outputs {
+  align-self: end;
+  margin-bottom: 12px;
+}
+.metier-outputs {
+  border-radius: 6px;
+  padding: 20px 16px;
+}
+.metier-target p,
+.metier-stage p,
+.metier-loop-stage p {
+  font-size: 0.96rem;
+  line-height: 1.5;
+}
+.metier-target p { color: #294c43; }
+.metier-connector {
+  align-self: end;
+  height: 200px;
+}
+.metier-connector small {
+  position: static;
+  transform: none;
+  color: #086f69;
+}
+.metier-branch {
+  margin: 0 0 14px;
+  justify-content: center;
+}
+.metier-branch::before {
+  top: 0;
+  height: 30px;
+  width: 3px;
+  background: #a87531;
+  left: 44%;
+}
+.metier-branch-label {
+  border-radius: 5px;
+  border-color: #c49a60;
+}
+.metier-branch-label::before {
+  content: "↓ ";
+  font-weight: 700;
+}
+.metier-loop {
+  border-radius: 6px;
+  border-color: #c49a60;
+  box-shadow: none;
+  background: #fffaf2;
+}
+.metier-return {
+  position: relative;
+  border-bottom: 2px dashed #37877b;
+  border-left: 2px dashed #37877b;
+}
+.metier-map p,
+.metier-map li {
+  text-align: left;
+  hyphens: none;
+  overflow-wrap: normal;
+}
+@media (min-width: 801px) {
+  .metier-map-main { position: relative; }
+  .metier-core::before {
+    content: "";
+    position: absolute;
+    left: -9px;
+    top: 24px;
+    width: 9px;
+    border-top: 2px dashed #37877b;
+  }
+  .metier-branch::before { left: 44%; }
+}
+@media (max-width: 800px) {
+  .metier-map-main { align-items: stretch; }
+  .metier-inputs,
+  .metier-outputs {
+    align-self: stretch;
+    margin: 0;
+  }
+  .metier-connector {
+    height: 30px;
+    align-self: stretch;
+  }
+  .metier-conforme { height: 52px; }
+  .metier-branch { margin-top: 20px; }
+  .metier-branch::before { display: none; }
+  .metier-return { margin-left: 0; }
+}
+
+/* ==========================================================
+   SCHÉMA MÉTIER : CONNECTEURS ANCRÉS AUX BLOCS
+   ========================================================== */
+
+.metier-map-flow {
+  position: relative;
+  padding-bottom: 18px;
+}
+.metier-wires {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.metier-core::before,
+.metier-branch::before,
+.metier-branch-label::before {
+  display: none !important;
+  content: none !important;
+}
+.metier-branch {
+  padding-top: 36px;
+  margin-bottom: 32px;
+}
+.metier-return {
+  border: 0;
+  margin: 0;
+  padding: 16px 10px 8px;
+}
+.metier-loop { position: relative; }
+@media (max-width: 800px) {
+  .metier-map-flow { margin-left: 10px; }
+  .metier-branch { margin-bottom: 32px; }
+  .metier-return { padding-bottom: 8px; }
+  .metier-wire-branch { display: none; }
+}
+

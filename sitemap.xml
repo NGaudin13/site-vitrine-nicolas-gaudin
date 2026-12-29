@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://ngdataia.com/</loc>
-  </url>
+  <url><loc>https://ngdataia.com/</loc></url>
+  <url><loc>https://ngdataia.com/savoir-faire/</loc></url>
+  <url><loc>https://ngdataia.com/realisations/</loc></url>
+  <url><loc>https://ngdataia.com/realisations/preetl-dqc</loc></url>
+  <url><loc>https://ngdataia.com/realisations/suivi-dossiers</loc></url>
+  <url><loc>https://ngdataia.com/recherche-formation/</loc></url>
+  <url><loc>https://ngdataia.com/parcours/</loc></url>
 </urlset>

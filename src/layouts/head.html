@@ -1,0 +1,85 @@
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Référencement naturel : identité, description et adresse officielle. -->
+    <title>{{TITLE}}</title>
+    <meta name="description" content="{{DESCRIPTION}}" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="{{CANONICAL}}" />
+    <meta name="theme-color" content="#122a35" />
+
+    <!-- Aperçu du site lors d’un partage sur LinkedIn et les réseaux sociaux. -->
+    <meta property="og:site_name" content="NG DataIA" />
+    <meta property="og:title" content="{{TITLE}}" />
+    <meta property="og:description" content="{{DESCRIPTION}}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:url" content="{{CANONICAL}}" />
+    <meta property="og:image" content="{{SOCIAL_IMAGE}}" />
+    <meta property="og:image:alt" content="{{SOCIAL_ALT}}" />
+    <meta name="twitter:card" content="{{SOCIAL_CARD}}" />
+    <meta name="twitter:title" content="{{TITLE}}" />
+    <meta name="twitter:description" content="{{DESCRIPTION}}" />
+    <meta name="twitter:image" content="{{SOCIAL_IMAGE}}" />
+    <meta name="twitter:image:alt" content="{{SOCIAL_ALT}}" />
+
+    <!-- Données structurées : site professionnel et profil de son auteur. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://ngdataia.com/#website",
+            "url": "https://ngdataia.com/",
+            "name": "NG DataIA",
+            "alternateName": "Nicolas Gaudin — Data & IA",
+            "inLanguage": "fr",
+            "publisher": {
+              "@id": "https://ngdataia.com/#person"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://ngdataia.com/#person",
+            "name": "Nicolas Gaudin",
+            "url": "https://ngdataia.com/",
+            "image": "https://ngdataia.com/assets/photo.jpg",
+            "jobTitle": [
+              "Data Engineer",
+              "AI Engineer",
+              "Full-Stack Developer"
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/in/nicolas-gaudin-854538240"
+            ],
+            "knowsAbout": [
+              "Data Engineering",
+              "Qualité des données",
+              "Migration de données",
+              "Modélisation de bases de données",
+              "ETL",
+              "Business Intelligence",
+              "Intelligence artificielle",
+              "Large Language Models (LLM)",
+              "Retrieval-Augmented Generation (RAG)",
+              "Embeddings",
+              "Applications métier",
+              "Automatisation",
+              "Évaluation des LLM",
+              "Validation humaine"
+            ]
+          }
+        ]
+      }
+    </script>
+    <!-- Icône, feuille de style et script du site -->
+    <link rel="icon" href="@/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="@/css/style.css" />
+    <link rel="stylesheet" href="@/css/mobile.css" />
+    <link rel="stylesheet" href="@/css/desktop.css" media="(min-width: 1200px)" />
+    <link rel="stylesheet" href="@/css/pages.css" />
+    {{SCRIPTS}}
+    <link rel="stylesheet" href="@/analytics.css" />
+    <script defer src="@/analytics.js"></script>
+  </head>

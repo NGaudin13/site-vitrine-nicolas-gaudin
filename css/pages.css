@@ -235,3 +235,8 @@ article[id], section[id], div[id] { scroll-margin-top: 14px; }
   .explore-card { padding: 14px; }
   .career-cv-card .cv-card .text-link { margin-left: 0; }
 }
+
+#resultats-title {
+  max-width: none;
+  text-wrap: wrap;
+}

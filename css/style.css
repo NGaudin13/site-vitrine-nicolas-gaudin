@@ -330,7 +330,7 @@ button:focus-visible,
 
 .value-band {
   padding: 32px 0 35px;
-  background: linear-gradient(110deg, #edf5f2 0%, #f3f7f5 65%, #f6f3eb 100%);
+  background: #f5eee2;
   border-top: 3px solid var(--gold);
   border-bottom: 1px solid #dae5e0;
   color: var(--ink);
@@ -339,7 +339,7 @@ button:focus-visible,
   max-width: none;
   margin: 0 0 24px;
   color: var(--navy);
-  text-align: center;
+  text-align: left;
   text-wrap: balance;
 }
 .value-band-grid {

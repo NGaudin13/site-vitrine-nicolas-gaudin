@@ -6,6 +6,8 @@
 document.documentElement.classList.add("js");
 const menu = document.querySelector(".menu-toggle");
 const links = document.getElementById("navigation");
+menu.setAttribute("aria-expanded", "true");
+links.classList.add("open");
 function closeMenu() {
   menu.setAttribute("aria-expanded", "false");
   links.classList.remove("open");

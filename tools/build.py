@@ -33,6 +33,8 @@ def render(page, public=False):
     nav = "\n          ".join(f'<a href="@/{path}"' + (' aria-current="page"' if key == page["active"] else '') + f'>{html.escape(label)}</a>' for key, label, path in NAV)
     scripts = "\n    ".join(f'<script defer src="@/js/{name}.js"></script>' for name in page["scripts"])
     head = substitute(read("layouts/head.html"), TITLE=html.escape(page["title"]), DESCRIPTION=html.escape(page["description"],quote=True), CANONICAL=BASE + page["canonical"], SCRIPTS=scripts, SOCIAL_IMAGE=BASE+"/"+page["social_image"], SOCIAL_ALT=html.escape(page["social_alt"],quote=True), SOCIAL_CARD=page["social_card"])
+    if page["path"] == "realisations/index.html":
+        head = head.replace("</head>", '<link rel="stylesheet" href="@/css/expertise-flow.css" />\n</head>')
     if page["active"] == "none":
         head = head.replace('index, follow, max-image-preview:large','noindex, follow')
     header = substitute(read("components/header.html"), NAV=nav)
@@ -46,6 +48,7 @@ def render(page, public=False):
         LIGHTBOX=read("components/lightbox.html") if page["lightbox"] else "")
     content = substitute(
         content,
+        EXPERTISE_FLOW=read("components/expertise-flow.html"),
         PROJECT_CARDS=read("components/project-cards.html"),
         EVALUATION=read("components/evaluation.html"),
         DEMONSTRATION_METIER=read("components/demonstration-metier.html"),

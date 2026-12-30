@@ -1,13 +1,24 @@
           <!-- Boutons précédent / suivant -->
           <div class="gallery-controls">
-            <span id="gallery-count" aria-live="polite">1 / 5</span>
+            <span id="gallery-count" aria-live="polite">1 / 7</span>
             <div>
               <button type="button" id="prev" aria-label="Graphique précédent">←</button>
               <button type="button" id="next" aria-label="Graphique suivant">→</button>
             </div>
           </div>
-          <!-- Les 5 graphiques -->
+          <!-- Les 7 visuels -->
           <div class="gallery" id="gallery" tabindex="0" aria-label="Galerie de graphiques, utiliser les touches fléchées">
+            <figure class="graph">
+              <button class="image-button" type="button" data-zoom="@/assets/res_erreurs.jpg" data-caption="Une IA peut se tromper sans vous avertir">
+                <img src="@/assets/res_erreurs.jpg" alt="Comparaison des validations erronées de données invalides, avec et sans avertissement, pour sept modèles" loading="lazy" />
+                <span class="enlarge">Agrandir ↗</span>
+              </button>
+              <figcaption>
+                <h3>Une IA peut se tromper sans vous avertir</h3>
+                <p>Dans les essais sur des données invalides, jusqu’à <strong>30 % des réponses les valident à tort, sans avertissement</strong>, selon le modèle choisi. Évaluer les modèles permet de mieux maîtriser ce risque.</p>
+                <small>PreETL-DQC · 7 modèles comparés.</small>
+              </figcaption>
+            </figure>
             <figure class="graph">
               <button
                 class="image-button"
@@ -26,6 +37,22 @@
                 <h3>Une IA qui connaît votre métier est plus performante</h3>
                 <p>Sur les 70 cas étudiés, l’ajout des connaissances métier fait passer le taux de diagnostic correct de <strong>33,2 % à 95,4 %</strong>.</p>
                 <small>PreETL-DQC · DeepSeek V4.1 Flash 1017 · même référence experte.</small>
+              </figcaption>
+            </figure>
+            <figure class="graph">
+              <button
+                class="image-button"
+                type="button"
+                data-zoom="@/assets/res_controles.jpg"
+                data-caption="Les contrôles informatiques renforcent la fiabilité de l’IA"
+              >
+                <img src="@/assets/res_controles.jpg" alt="Évaluation du copilote avant et après les vérifications automatiques" loading="lazy" />
+                <span class="enlarge">Agrandir ↗</span>
+              </button>
+              <figcaption>
+                <h3>Les contrôles informatiques renforcent la fiabilité de l’IA</h3>
+                <p>Sur le cas testé, les contrôles informatiques font progresser le score de qualité de <strong>56 % à 93 %</strong>.</p>
+                <small>Suivi de dossiers · 1 cas de copilote · 3 essais par modèle · 14/11/2026.</small>
               </figcaption>
             </figure>
             <figure class="graph">
@@ -52,19 +79,14 @@
               </figcaption>
             </figure>
             <figure class="graph">
-              <button
-                class="image-button"
-                type="button"
-                data-zoom="@/assets/res_controles.jpg"
-                data-caption="Une IA contrôlée est une IA plus fiable"
-              >
-                <img src="@/assets/res_controles.jpg" alt="Évaluation du copilote avant et après les vérifications automatiques" loading="lazy" />
+              <button class="image-button" type="button" data-zoom="@/assets/res_supervision.jpg" data-caption="Concentrer les vérifications sur les réponses à risque">
+                <img src="@/assets/res_supervision.jpg" alt="Comparaison de deux stratégies de vérification humaine : confiance déclarée et désaccord entre analyses répétées" loading="lazy" />
                 <span class="enlarge">Agrandir ↗</span>
               </button>
               <figcaption>
-                <h3>Une IA contrôlée est une IA plus fiable</h3>
-                <p>Sur le cas testé, les contrôles informatiques font progresser le score de qualité de <strong>56 % à 93 %</strong>.</p>
-                <small>Suivi de dossiers · 1 cas de copilote · 3 essais par modèle · 14/11/2026.</small>
+                <h3>Concentrer les vérifications sur les réponses à risque</h3>
+                <p>En répétant certaines analyses de l’IA, il est possible de repérer des erreurs et de <strong>réduire le nombre de réponses à vérifier manuellement</strong>.</p>
+                <small>PreETL-DQC · Évaluation des stratégies de supervision humaine.</small>
               </figcaption>
             </figure>
             <figure class="graph">

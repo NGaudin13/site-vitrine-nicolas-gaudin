@@ -1135,3 +1135,10 @@ article[id], section[id], div[id] { scroll-margin-top: 14px; }
 #autres-realisations .project-complement-tech li + li::before { content: "·"; margin-right: 6px; color: #52656b; }
 #autres-realisations .project-complement-meta { border-top: 1px solid #dce5e5; padding-top: 10px; color: #43545c; font-weight: 500; }
 @media (max-width: 800px) { #autres-realisations .project-complement-visual svg { height: 120px; } #autres-realisations .project-complement-header { padding: 16px 16px 0; } #autres-realisations .project-complement-body { padding: 10px 16px 16px; } }
+
+#projets-title.page-title,
+#autres-realisations #project-complement-title {
+  width: 100%;
+  max-width: none;
+  text-wrap: wrap;
+}

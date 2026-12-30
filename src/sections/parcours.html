@@ -1,24 +1,38 @@
 <section class="section" id="parcours" aria-labelledby="parcours-title">
-        <div class="container">
-          <header class="section-head">
-            <p class="eyebrow">Parcours</p>
-            <h1 class="page-title" id="parcours-title">De la recherche scientifique à l’ingénierie des données et de l’IA</h1>
-            <p class="section-subtitle">
-              Une double expertise scientifique et informatique, de la conception à l’évaluation.
-            </p>
-          </header>
-          <div class="career-cv-card"><a class="cv-card" href="@/assets/CV_Nicolas_Gaudin.pdf" target="_blank" rel="noopener noreferrer">
+        <div class="career-hero">
+          <div class="container career-hero-inner">
+            <header class="section-head">
+              <p class="eyebrow">Parcours professionnel</p>
+              <h1 class="page-title" id="parcours-title">De la recherche scientifique à l’ingénierie des données et de l’IA</h1>
+              <p class="section-subtitle">Une double expertise scientifique et informatique, de la conception à l’évaluation.</p>
+            </header>
+                        <div class="career-expertise">
+              <article class="career-expertise-card career-expertise-it">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="m9 8-3 3 3 3m6-6 3 3-3 3M8 21h8m-4-4v4"/></svg>
+                <div><h2>Expertise informatique</h2><p>Ingénierie des données, développement logiciel et intelligence artificielle.</p><p class="career-expertise-method">Conception · Développement · Évaluation</p></div>
+              </article>
+              <article class="career-expertise-card career-expertise-science">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 3 4 2-4 8-4-2 4-8Zm3 1 1-2m-5 11-1 2m5-7a7 7 0 0 1 4 12M4 20h16M4 16h8"/></svg>
+                <div><h2>Expertise scientifique</h2><p>Recherche expérimentale, bioinformatique et calcul scientifique.</p><p class="career-expertise-method">Analyse · Méthodologie · Rigueur scientifique</p></div>
+              </article>
+            </div>
+            <div class="career-facts">
+              <div><strong>4</strong><span>Diplômes scientifiques et informatiques</span></div>
+              <div><strong>7</strong><span>Contributions scientifiques</span></div>
+              <div><strong>2</strong><span>Expertises complémentaires : sciences et informatique</span></div>
+            </div>
+            <a class="career-download" href="@/assets/CV_Nicolas_Gaudin.pdf" target="_blank" rel="noopener noreferrer">
               <img src="@/assets/couv_cv.jpg" alt="" loading="lazy" />
-              <div>
-                <strong>Mon CV</strong>
-                <p>Expériences, formations et compétences.</p>
-              </div>
-              <span class="text-link">Consulter le PDF ↗</span>
-            </a></div>
+              <span><strong>Mon CV</strong><small>Expériences, formations et compétences.</small></span>
+              <span class="career-download-action">Consulter le PDF ↗</span>
+            </a>
+          </div>
+        </div>
+        <div class="container career-content">
           <nav class="page-jumps" aria-label="Sur cette page"><a href="#experiences">Expériences</a><a href="#diplomes">Diplômes</a><a href="#publications">Publications</a><a href="#outils">Compétences techniques</a></nav>
           <div class="cv-layout">
             <section id="experiences" class="cv-history" aria-labelledby="cv-history-title">
-              <h3 id="cv-history-title">Expériences</h3>
+              <h3 id="cv-history-title">Expériences professionnelles</h3>
               <ol class="cv-track">
                 <li class="cv-entry">
                   <span class="cv-entry-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" > <rect x="3" y="4" width="18" height="13" /> <path d="M8 21h8m-4-4v4M8 9h8m-8 4h5" /> </svg></span>
@@ -127,7 +141,7 @@
           </div>
           <section id="outils" class="cv-tools" aria-labelledby="cv-tools-title">
             <h3 id="cv-tools-title">Compétences techniques</h3>
-            <details class="portfolio-disclosure">
+            <details class="portfolio-disclosure" open>
                 <summary class="portfolio-disclosure-summary"><span class="portfolio-disclosure-copy"><strong>Voir les technologies et outils</strong><small>Data Engineering · BI · IA · Développement · Bases de données · DevOps</small></span><span class="portfolio-disclosure-icon" aria-hidden="true"></span></summary>
               <div class="portfolio-disclosure-content">
               <div class="cv-tool-grid">

@@ -281,6 +281,142 @@ article[id], section[id], div[id] { scroll-margin-top: 14px; }
   word-break: normal;
   overflow-wrap: break-word;
 }
+/* ==========================================================
+   SAVOIR-FAIRE — PARCOURS SYNTHÉTIQUE DE LA DONNÉE
+   Palette glacier & lavande.
+   ========================================================== */
+
+.method-demo-summary {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) repeat(3, minmax(0, 1fr)) minmax(0, 1.45fr);
+  align-items: stretch;
+  gap: 0;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+
+  border: 1px solid #d0d7e9;
+  border-radius: 12px;
+
+  background: linear-gradient(
+    115deg,
+    #eeeafb 0%,
+    #f7f8fc 48%,
+    #e0f0f7 100%
+  );
+
+  box-shadow: 0 5px 20px rgba(58, 68, 120, .09);
+
+  color: #293d5c;
+  font-size: .79rem;
+  font-weight: 700;
+  letter-spacing: .025em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.method-demo-summary li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 70px;
+  padding: 12px 17px;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.method-demo-summary li + li {
+  border-inline-start: 1px solid #d4ddec;
+}
+
+.method-demo-summary li > span:not(.method-demo-summary-arrow) {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.method-demo-summary-arrow {
+  position: absolute;
+  z-index: 1;
+  inset-inline-start: -11px;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 21px;
+  height: 21px;
+
+  border: 1px solid #bdc9e3;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #5268a5;
+
+  font-size: .9rem;
+  font-weight: 500;
+  line-height: 1;
+  transform: translateY(-50%);
+}
+
+.method-demo-summary li:last-child {
+  border-radius: 0 11px 11px 0;
+
+  background: linear-gradient(
+    135deg,
+    #414b88 0%,
+    #285a78 100%
+  );
+
+  color: #ffffff;
+}
+
+.method-demo-summary li:last-child .method-demo-summary-arrow {
+  background: #ffffff;
+  border-color: #bdc9e3;
+  color: #414b88;
+}
+
+.method-demo-summary small {
+  display: block;
+  margin-top: 4px;
+  color: #e4edf7;
+  font-size: .74rem;
+  font-weight: 500;
+  letter-spacing: normal;
+  line-height: 1.4;
+  text-transform: none;
+}
+
+/* Écrans étroits : parcours vertical. */
+
+@media (max-width: 760px) {
+  .method-demo-summary {
+    grid-template-columns: minmax(0, 1fr);
+    font-size: .8rem;
+  }
+
+  .method-demo-summary li {
+    justify-content: flex-start;
+    min-height: 0;
+    padding: 9px 13px 9px 42px;
+    text-align: left;
+    text-wrap: wrap;
+  }
+
+  .method-demo-summary li + li {
+    border-inline-start: 0;
+    border-top: 1px solid #d4ddec;
+  }
+
+  .method-demo-summary-arrow {
+    top: 50%;
+    inset-inline-start: 12px;
+    transform: translateY(-50%) rotate(90deg);
+  }
+
+  .method-demo-summary li:last-child {
+    border-radius: 0 0 11px 11px;
+  }
+}
 .method-demo-knowledge {
   display: flex;
   align-items: center;

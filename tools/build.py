@@ -50,6 +50,7 @@ def render(page, public=False):
         EVALUATION=read("components/evaluation.html"),
         DEMONSTRATION_METIER=read("components/demonstration-metier.html"),
         GALERIE_RESULTATS=read("components/galerie-resultats.html"),
+        REFERENCES=read("components/references.html"),
     )
     if re.search(r"\{\{[A-Z_]+\}\}",content): raise ValueError("Unresolved template placeholder")
     return urls(content,page["path"],public) + "\n"

@@ -1,0 +1,75 @@
+<section class="method-demo" id="demonstration-metier" aria-labelledby="method-demo-title">
+  <div class="container">
+    <h2 id="method-demo-title">Comprendre vos données sans inventer ce qui manque</h2>
+
+    <div class="method-demo-knowledge">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5c-3-2-6-2-10-1v15c4-1 7-1 10 1 3-2 6-2 10-1V4c-4-1-7-1-10 1v15"/></svg>
+      <p><strong>Vos connaissances, règles et référentiels métier</strong>
+        <span>Abréviations, conventions, formats et valeurs autorisées.</span>
+      </p>
+    </div>
+
+    <ol class="method-demo-flow">
+      <li class="method-demo-step">
+        <h3>
+          <span class="method-demo-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+          1. Information reçue
+        </h3>
+        <p class="method-demo-label">E-mail ou document</p>
+        <blockquote class="method-demo-message">
+          Bonjour, pour la <strong>cde C204</strong> : livraison de <strong>12 pces</strong> le <strong>15/01/27</strong>. Statut <strong>X9</strong>. Cordialement.
+        </blockquote>
+      </li>
+
+      <li class="method-demo-step">
+        <h3>
+          <span class="method-demo-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11zM9 12l2 2 4-4"/></svg></span>
+          2. Analyse IA et contrôles
+        </h3>
+        <p class="method-demo-label">Vérifications selon vos règles métier</p>
+        <ul class="method-demo-checks">
+          <li><span>C204 → <strong>C-204</strong></span><span class="method-demo-status method-demo-valid">Conforme</span></li>
+          <li><span>12 pces → <strong>12 unités</strong></span><span class="method-demo-status method-demo-valid">Conforme</span></li>
+          <li><span>15/01/27 → <strong>2027-01-15</strong></span><span class="method-demo-status method-demo-valid">Conforme</span></li>
+          <li><span>X9 → <strong>?</strong></span><span class="method-demo-status method-demo-uncertain">À clarifier</span></li>
+        </ul>
+      </li>
+
+      <li class="method-demo-step method-demo-step-clarify">
+        <h3>
+          <span class="method-demo-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11a7 7 0 0 1-7 7H9l-5 3v-6a7 7 0 0 1 3-13h7a7 7 0 0 1 7 7z"/><path d="M8 9h8M8 13h5"/></svg></span>
+          3. Clarification métier
+        </h3>
+        <div class="method-demo-dialogue">
+          <p class="method-demo-label">L’IA demande</p>
+          <p><strong>Que signifie le statut X9 ?</strong></p>
+          <p class="method-demo-label">L’expert confirme</p>
+          <p>En attente de validation.</p>
+        </div>
+        <div class="method-demo-new-knowledge">
+          <strong>✓ Nouvelle connaissance validée</strong>
+          <p>X9 → En attente de validation</p>
+        </div>
+      </li>
+
+      <li class="method-demo-step method-demo-step-result">
+        <h3>
+          <span class="method-demo-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg></span>
+          4. Données exploitables
+        </h3>
+        <dl class="method-demo-result">
+          <div><dt>Commande</dt><dd>C-204</dd></div>
+          <div><dt>Quantité</dt><dd>12 unités</dd></div>
+          <div><dt>Livraison</dt><dd>2027-01-15</dd></div>
+          <div><dt>Statut</dt><dd>En attente de validation</dd></div>
+        </dl>
+        <p class="method-demo-result-note">✓ Données normalisées, contrôlées et structurées.</p>
+      </li>
+    </ol>
+
+    <div class="method-demo-feedback">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M20 12a8 8 0 0 0-14-5M4 12a8 8 0 0 0 14 5"/></svg>
+      <p><strong>Une incertitude clarifiée aujourd’hui, une connaissance réutilisable demain.</strong></p>
+    </div>
+  </div>
+</section>

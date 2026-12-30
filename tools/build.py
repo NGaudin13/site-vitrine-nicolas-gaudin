@@ -44,7 +44,12 @@ def render(page, public=False):
         BODY_CLASS=body_class, HERO=read("sections/" + page["hero"] + ".html") if page["hero"] else "",
         CONTENT="\n\n".join(read("sections/"+section+".html") for section in page["sections"]),
         LIGHTBOX=read("components/lightbox.html") if page["lightbox"] else "")
-    content = substitute(content, PROJECT_CARDS=read("components/project-cards.html"), EVALUATION=read("components/evaluation.html"))
+    content = substitute(
+        content,
+        PROJECT_CARDS=read("components/project-cards.html"),
+        EVALUATION=read("components/evaluation.html"),
+        DEMONSTRATION_METIER=read("components/demonstration-metier.html"),
+    )
     if re.search(r"\{\{[A-Z_]+\}\}",content): raise ValueError("Unresolved template placeholder")
     return urls(content,page["path"],public) + "\n"
 def main():

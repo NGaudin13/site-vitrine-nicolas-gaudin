@@ -579,3 +579,189 @@ article[id], section[id], div[id] { scroll-margin-top: 14px; }
   }
 }
 
+/* ==========================================================
+   RECHERCHE & FORMATION — CONFÉRENCES ET MASTERCLASSES
+   Bloc autonome dans la section Recherche & transmission.
+   ========================================================== */
+
+/* Les deux cartes restent alignées par la grille existante. */
+#travaux .resource-grid .resource-banner {
+  min-height: 0;
+}
+
+/* Un bandeau contrasté, distinct du fond sombre de la page. */
+#travaux .training.training-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  grid-template-areas: "intro topics"
+                       "action topics";
+  align-items: center;
+  gap: 14px clamp(22px, 3vw, 42px);
+  padding: clamp(22px, 3.2vw, 38px);
+  background: linear-gradient(120deg, #193c47 0%, #124b48 100%);
+  border: 1px solid #54766f;
+  border-top: 3px solid var(--gold);
+  border-radius: var(--radius);
+  color: #fff;
+}
+#travaux .training-feature-intro {
+  grid-area: intro;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  gap: 12px;
+}
+#travaux .training-feature .training-feature-type {
+  margin: 0;
+  color: var(--gold);
+  font-size: .79rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  line-height: 1.5;
+  text-transform: uppercase;
+  text-align: left;
+}
+#travaux .training-feature h2 {
+  max-width: none;
+  margin: 0;
+  color: #fff;
+  font-size: clamp(1.5rem, 2.4vw, 2.25rem);
+  line-height: 1.18;
+  text-align: left;
+  text-wrap: balance;
+}
+#travaux .training-feature .training-feature-description {
+  margin: 0;
+  color: #e0eceb;
+  font-size: .99rem;
+  line-height: 1.65;
+  text-align: left;
+  text-align-last: auto;
+  -webkit-hyphens: none;
+  hyphens: none;
+}
+#travaux .training-feature .training-feature-button {
+  grid-area: action;
+  justify-self: start;
+  align-self: start;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 48px;
+  margin-top: 2px;
+  padding: 12px 18px;
+  width: auto;
+  max-width: 100%;
+  border: 1px solid var(--gold);
+  border-radius: 9px;
+  background: var(--gold);
+  color: var(--navy);
+  font-size: .94rem;
+  font-weight: 700;
+  text-align: center;
+  white-space: normal;
+}
+#travaux .training-feature .training-feature-button:hover {
+  background: #ffcf91;
+  border-color: #ffcf91;
+  color: var(--navy);
+}
+
+/* Quatre objectifs visibles, sans répéter la description du cours. */
+#travaux .training-feature-topics {
+  grid-area: topics;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+#travaux .training-feature-topics > li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 9px;
+  min-width: 0;
+  padding: 14px;
+  background: rgba(255, 255, 255, .065);
+  border: 1px solid rgba(220, 244, 235, .20);
+  border-radius: 11px;
+  text-align: left;
+  font-size: .94rem;
+  line-height: 1.45;
+}
+#travaux .training-feature-topics strong {
+  color: #fff;
+  font-weight: 700;
+  -webkit-hyphens: none;
+  hyphens: none;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+#travaux .training-feature-icon {
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 35px;
+  height: 35px;
+  border-radius: 9px;
+  background: rgba(243, 189, 117, .11);
+  color: var(--gold);
+}
+#travaux .training-feature-icon svg {
+  width: 21px;
+  height: 21px;
+}
+@media (max-width: 900px) {
+  #travaux .training.training-feature {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "intro" "topics" "action";
+    gap: 22px;
+  }
+  #travaux .training-feature-topics > li {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+  }
+}
+@media (max-width: 520px) {
+  #travaux .training.training-feature {
+    padding: 20px;
+    gap: 18px;
+  }
+  #travaux .training-feature .training-feature-type {
+    font-size: .75rem;
+  }
+  #travaux .training-feature h2 {
+    font-size: 1.5rem;
+  }
+  #travaux .training-feature .training-feature-description {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  #travaux .training-feature-topics {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+  #travaux .training-feature-topics > li {
+    padding: 10px 12px;
+    font-size: .94rem;
+  }
+  #travaux .training-feature .training-feature-button {
+    width: 100%;
+    margin: 0;
+  }
+}
+
+@media (min-width: 1200px) {
+  #travaux .page-title {
+    max-width: none;
+    text-wrap: wrap;
+  }
+}

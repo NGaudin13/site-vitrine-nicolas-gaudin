@@ -43,7 +43,7 @@ def check(root):
     expertise=(root/'savoir-faire/index.html').read_text(encoding="utf-8")
     home_ids=parsed[root/'index.html'].ids
     expertise_ids=parsed[root/'savoir-faire/index.html'].ids
-    expected_order=('accueil','valeur-ajoutee','competences','projets','resultats','travaux','contact')
+    expected_order=('accueil','valeur-ajoutee','ia-outils','resultats','projets','competences','travaux','contact')
     if not all(name in home_ids for name in expected_order) or [home_ids.index(name) for name in expected_order]!=sorted(home_ids.index(name) for name in expected_order):
         errors.append('Accueil : ordre des sections incorrect')
     if 'competences' in expertise_ids or 'valeur-ajoutee' in expertise_ids:

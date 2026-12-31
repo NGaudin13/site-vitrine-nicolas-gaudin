@@ -44,7 +44,7 @@ try:
                 if name=='index.html':
                     assert page.locator('#valeur-ajoutee .value-band-card:visible').count()==5
                     assert page.locator('#competences .skill:visible').count()==6
-                    expected=['accueil','valeur-ajoutee','competences','projets','resultats','travaux','contact']
+                    expected=['accueil','valeur-ajoutee','ia-outils','resultats','projets','competences','travaux','contact']
                     positions=page.evaluate('(ids)=>ids.map(id=>document.getElementById(id).getBoundingClientRect().top)',expected)
                     assert positions==sorted(positions),(width,positions)
                 if name in ('index.html','realisations/index.html'):

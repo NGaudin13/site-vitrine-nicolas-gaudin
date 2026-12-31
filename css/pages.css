@@ -1365,3 +1365,880 @@ article[id], section[id], div[id] { scroll-margin-top: 14px; }
 #parcours .career-download { margin-top:0; }
 @media (min-width:1200px) { #parcours .career-hero { padding-block: clamp(44px,5vw,80px); } }
 @media (max-width:760px) { #parcours .career-expertise { grid-template-columns:minmax(0,1fr); gap:12px; } #parcours .career-expertise-card { padding:16px; gap:12px; } #parcours .career-expertise-card svg { flex-basis:32px; width:32px; height:32px; } }
+
+/* ACCUEIL — alternance des fonds de sections */
+.home #resultats {
+  background: var(--tint);
+}
+
+.home #travaux {
+  background: #f5eee2;
+}
+
+/* ==========================================================
+   ACCUEIL — L’IA INTÉGRÉE AUX OUTILS MÉTIER
+   ========================================================== */
+
+/* Section et introduction */
+
+#ia-outils {
+  background: var(--paper);
+  padding-block: clamp(36px, 4vw, 60px);
+  border-bottom: 1px solid var(--border);
+}
+
+#ia-outils .ia-outils-heading { margin-bottom: 22px; }
+#ia-outils-title { max-width: none; width: 100%; text-wrap: wrap; }
+#ia-outils-title span { color: var(--teal); }
+
+#ia-outils .ia-outils-heading > p {
+  margin-top: 12px;
+  max-width: 90ch;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+/* E-mail reçu */
+
+#ia-outils .ia-outils-mail {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  margin-bottom: 16px;
+  background: #f8faf9;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  border-radius: 10px;
+}
+
+#ia-outils .ia-outils-mail > div { min-width: 0; }
+
+#ia-outils .ia-outils-mail > div > strong {
+  display: block;
+  color: var(--muted);
+  font-size: .85rem;
+  margin-bottom: 4px;
+}
+
+#ia-outils .ia-outils-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 46px;
+  height: 46px;
+  color: var(--teal);
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+#ia-outils .ia-outils-icon svg {
+  width: 23px;
+  height: 23px;
+}
+
+/* ==========================================================
+   GRILLE COMPARATIVE
+   ========================================================== */
+
+#ia-outils .ia-outils-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  align-items: stretch;
+}
+
+#ia-outils .ia-outils-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 15px;
+  padding: clamp(18px, 2.2vw, 28px);
+  border-radius: var(--radius);
+}
+
+/* Carte conversation */
+
+#ia-outils .ia-outils-chat {
+  background: linear-gradient(145deg, #f8fafb, #eef2f3);
+  border: 1px solid #dce5e7;
+}
+
+/* Carte application métier */
+
+#ia-outils .ia-outils-app {
+  background:
+    radial-gradient(ellipse at 95% 0%, #285d60 0%, transparent 55%),
+    linear-gradient(135deg, var(--navy), #154847);
+  border: 1px solid #173b44;
+  color: #fff;
+  box-shadow: var(--shadow);
+}
+
+/* En-têtes des cartes */
+
+#ia-outils .ia-outils-panel-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+#ia-outils .ia-outils-panel-head > div { min-width: 0; }
+
+#ia-outils .ia-outils-panel-head h3 {
+  font-size: clamp(1.15rem, 1.8vw, 1.5rem);
+  line-height: 1.25;
+  text-wrap: wrap;
+}
+
+#ia-outils .ia-outils-panel-head p {
+  font-size: .88rem;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+#ia-outils .ia-outils-app .ia-outils-panel-head p {
+  color: #d7e9e9;
+}
+
+#ia-outils .ia-outils-app .ia-outils-icon {
+  color: var(--gold);
+  background: #ffffff10;
+  border-color: #5a8584;
+}
+
+#ia-outils .ia-outils-app-copy {
+  color: #f1f8f8;
+  line-height: 1.6;
+}
+
+/* ==========================================================
+   CONVERSATION IA
+   ========================================================== */
+
+#ia-outils .ia-outils-conversation {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-width: 0;
+  background: #fff;
+  border: 1px solid #dce5e7;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(18, 42, 53, .04);
+}
+
+/* En-tête de la conversation */
+
+#ia-outils .ia-outils-conversation-head {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  background: #fafbfb;
+  border-bottom: 1px solid #e5ebec;
+  color: var(--muted);
+  font-size: .83rem;
+  font-weight: 600;
+}
+
+#ia-outils .ia-outils-conversation-head svg {
+  flex-shrink: 0;
+  width: 17px;
+  height: 17px;
+  color: var(--teal);
+}
+
+/* Corps de la conversation */
+
+#ia-outils .ia-outils-conversation-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  gap: 13px;
+  padding: 14px;
+  min-width: 0;
+  font-size: .88rem;
+  line-height: 1.5;
+}
+
+#ia-outils .ia-outils-message-label {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--muted);
+  font-size: .75rem;
+  font-weight: 700;
+}
+
+/* Message utilisateur */
+
+#ia-outils .ia-outils-message-user {
+  align-self: flex-end;
+  width: 92%;
+  min-width: 0;
+}
+
+#ia-outils .ia-outils-message-user .ia-outils-message-label {
+  text-align: right;
+}
+
+#ia-outils .ia-outils-message-bubble {
+  padding: 12px;
+  border: 1px solid #e2e8e9;
+  border-radius: 13px 13px 4px 13px;
+  background: #edf2f3;
+  color: var(--ink);
+}
+
+#ia-outils .ia-outils-message-bubble p {
+  margin: 0;
+  line-height: 1.5;
+  text-align: left;
+}
+
+/* Pièces jointes */
+
+#ia-outils .ia-outils-attachments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 9px;
+}
+
+#ia-outils .ia-outils-attachment {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  padding: 7px 9px;
+  background: #fff;
+  border: 1px solid #dce5e7;
+  border-radius: 7px;
+  color: var(--ink);
+  font-size: .75rem;
+  font-weight: 600;
+}
+
+#ia-outils .ia-outils-attachment svg {
+  flex: 0 0 17px;
+  width: 17px;
+  height: 17px;
+  color: var(--muted);
+}
+
+#ia-outils .ia-outils-attachment-excel svg {
+  color: #217346;
+}
+
+/* Réponse de l'assistant */
+
+#ia-outils .ia-outils-message-assistant {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  min-width: 0;
+}
+
+#ia-outils .ia-outils-assistant-avatar {
+  display: grid;
+  place-items: center;
+  flex: 0 0 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: linear-gradient(145deg, var(--navy), var(--teal));
+  color: var(--gold);
+}
+
+#ia-outils .ia-outils-assistant-avatar svg {
+  width: 19px;
+  height: 19px;
+}
+
+#ia-outils .ia-outils-assistant-content {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+#ia-outils .ia-outils-assistant-content p {
+  margin: 0 0 8px;
+  color: var(--ink);
+  text-align: left;
+}
+
+/* Fichier généré */
+
+#ia-outils .ia-outils-generated-file {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  padding: 10px;
+  background: #f7faf8;
+  border: 1px solid #dce5e1;
+  border-radius: 9px;
+}
+
+#ia-outils .ia-outils-generated-file > div {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+#ia-outils .ia-outils-generated-file strong {
+  display: block;
+  color: var(--ink);
+  font-size: .81rem;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+#ia-outils .ia-outils-generated-file small {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: .74rem;
+}
+
+#ia-outils .ia-outils-file-icon {
+  flex: 0 0 27px;
+  width: 27px;
+  height: 27px;
+  color: #217346;
+}
+
+#ia-outils .ia-outils-download-icon {
+  flex: 0 0 19px;
+  width: 19px;
+  height: 19px;
+  color: #217346;
+}
+
+/* Vérification manuelle */
+
+#ia-outils .ia-outils-manual-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: auto;
+  padding: 10px 11px;
+  background: #fff5e3;
+  border: 1px solid #efdfbb;
+  border-radius: 8px;
+  color: #78500e;
+}
+
+#ia-outils .ia-outils-manual-check svg {
+  flex: 0 0 19px;
+  width: 19px;
+  height: 19px;
+  margin-top: 2px;
+}
+
+#ia-outils .ia-outils-manual-check strong {
+  display: block;
+  margin-bottom: 3px;
+  font-size: .85rem;
+}
+
+#ia-outils .ia-outils-manual-check p {
+  margin: 0;
+  font-size: .82rem;
+  line-height: 1.45;
+  text-align: left;
+}
+
+/* Conclusion de la carte conversation */
+
+#ia-outils .ia-outils-chat-note {
+  margin-top: 0;
+  border-top: 1px solid #cfdcde;
+  padding-top: 13px;
+  color: #3a525c;
+  font-size: .93rem;
+}
+
+#ia-outils .ia-outils-chat-note strong {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--ink);
+}
+
+/* ==========================================================
+   APPLICATION MÉTIER
+   ========================================================== */
+
+#ia-outils .ia-outils-table {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #aacbc6;
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink);
+}
+
+#ia-outils .ia-outils-table table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: .91rem;
+  font-variant-numeric: tabular-nums;
+}
+
+#ia-outils .ia-outils-table caption {
+  padding: 10px 12px;
+  background: #e7f2ef;
+  color: #285d57;
+  border-bottom: 1px solid #d0e3de;
+  font-size: .86rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+#ia-outils .ia-outils-table caption svg {
+  width: 17px;
+  height: 17px;
+  margin-right: 7px;
+  vertical-align: middle;
+}
+
+#ia-outils .ia-outils-table th,
+#ia-outils .ia-outils-table td {
+  padding: 10px 11px;
+  border-bottom: 1px solid #e4ebea;
+  text-align: left;
+  vertical-align: middle;
+  overflow-wrap: anywhere;
+}
+
+#ia-outils .ia-outils-table thead th {
+  background: #f8faf9;
+  color: #52656c;
+  font-size: .82rem;
+}
+
+#ia-outils .ia-outils-table thead th:first-child { width: 21%; }
+#ia-outils .ia-outils-table thead th:nth-child(2) { width: 27%; }
+#ia-outils .ia-outils-table thead th:last-child { width: 52%; }
+#ia-outils .ia-outils-table tbody th { font-weight: 400; }
+
+#ia-outils .ia-outils-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+/* États des données */
+
+#ia-outils .ia-outils-valid {
+  background: #e2f4e9;
+  color: #155d43;
+  font-weight: 700;
+}
+
+#ia-outils .ia-outils-uncertain {
+  background: #fff1d7;
+  color: #78500e;
+  font-weight: 700;
+}
+
+#ia-outils .ia-outils-table small {
+  display: block;
+  margin-top: 2px;
+  font-size: .82rem;
+  font-weight: 400;
+}
+
+/* Conclusion de la carte application */
+
+#ia-outils .ia-outils-app-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 13px;
+  border-top: 1px solid #5b807d;
+  color: #e3f0ef;
+  font-size: .93rem;
+}
+
+#ia-outils .ia-outils-app-note > svg {
+  flex: 0 0 21px;
+  width: 21px;
+  height: 21px;
+  color: var(--gold);
+  margin-top: 2px;
+}
+
+#ia-outils .ia-outils-app-note > div {
+  min-width: 0;
+}
+
+#ia-outils .ia-outils-app-note strong {
+  display: block;
+  color: #fff;
+  margin-bottom: 3px;
+  font-size: 1rem;
+}
+
+/* ==========================================================
+   CONCLUSION DU BANDEAU
+   ========================================================== */
+
+#ia-outils .ia-outils-benefit {
+  margin-top: 24px;
+  padding: 4px 0 4px 18px;
+  border-left: 3px solid var(--gold);
+}
+
+#ia-outils .ia-outils-benefit h3 {
+  font-size: clamp(1.25rem, 2.2vw, 1.7rem);
+  text-wrap: wrap;
+}
+
+#ia-outils .ia-outils-benefit p {
+  color: var(--muted);
+  margin-top: 7px;
+}
+
+#ia-outils .ia-outils-close {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid var(--border);
+}
+
+#ia-outils .ia-outils-close p {
+  flex: 1 1 280px;
+  min-width: 0;
+  color: var(--muted);
+  font-size: .92rem;
+}
+
+/* ==========================================================
+   ORDINATEURS ET TABLETTES — À PARTIR DE 768 PX
+   Deux cartes côte à côte.
+   ========================================================== */
+
+@media (min-width: 768px) {
+
+  #ia-outils .ia-outils-grid {
+    grid-template-columns: minmax(0, .84fr) minmax(0, 1.3fr);
+    gap: 18px;
+  }
+
+  #ia-outils .ia-outils-panel {
+    padding: 18px 24px 24px;
+    gap: 13px;
+  }
+
+  #ia-outils .ia-outils-panel-head {
+    margin-bottom: 6px;
+  }
+
+  #ia-outils .ia-outils-conversation-body {
+    padding: 11px 9px;
+    gap: 10px;
+  }
+
+  #ia-outils .ia-outils-message-user {
+    width: 96%;
+  }
+
+  #ia-outils .ia-outils-message-label {
+    margin-bottom: 3px;
+  }
+
+  #ia-outils .ia-outils-message-bubble {
+    padding: 9px 10px;
+  }
+
+  #ia-outils .ia-outils-message-bubble p {
+    line-height: 1.45;
+  }
+
+  #ia-outils .ia-outils-attachments {
+    margin-bottom: 7px;
+  }
+
+  #ia-outils .ia-outils-attachment {
+    padding: 4px 8px;
+  }
+
+  #ia-outils .ia-outils-assistant-content p {
+    margin-bottom: 6px;
+  }
+
+  #ia-outils .ia-outils-generated-file {
+    padding: 7px 9px;
+  }
+
+  #ia-outils .ia-outils-generated-file small {
+    margin-top: 0;
+  }
+
+  #ia-outils .ia-outils-manual-check {
+    padding: 8px 9px;
+  }
+
+  #ia-outils .ia-outils-manual-check p {
+    line-height: 1.4;
+  }
+
+  #ia-outils .ia-outils-chat-note,
+  #ia-outils .ia-outils-app-note {
+    margin-top: auto;
+    padding-top: 11px;
+  }
+}
+
+/* ==========================================================
+   ÉCRANS INTERMÉDIAIRES — DE 768 À 1199 PX
+
+   Rééquilibrage des largeurs sans empiler les cartes.
+   ========================================================== */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+
+  #ia-outils .ia-outils-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  }
+
+  #ia-outils .ia-outils-panel {
+    padding-inline: 20px;
+  }
+}
+
+/* ==========================================================
+   TABLETTES — DE 768 À 1000 PX
+
+   Marges intérieures et tableau adaptés.
+   ========================================================== */
+
+@media (min-width: 768px) and (max-width: 1000px) {
+
+  #ia-outils .ia-outils-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+    gap: 12px;
+  }
+
+  #ia-outils .ia-outils-panel {
+    padding: 14px;
+    gap: 11px;
+  }
+
+  #ia-outils .ia-outils-panel-head {
+    gap: 9px;
+    margin-bottom: 4px;
+  }
+
+  #ia-outils .ia-outils-panel-head h3 {
+    font-size: 1.12rem;
+  }
+
+  #ia-outils .ia-outils-panel-head p {
+    font-size: .83rem;
+  }
+
+  #ia-outils .ia-outils-panel-head .ia-outils-icon {
+    flex-basis: 36px;
+    height: 36px;
+  }
+
+  #ia-outils .ia-outils-panel-head .ia-outils-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  #ia-outils .ia-outils-app-copy {
+    line-height: 1.5;
+  }
+
+  #ia-outils .ia-outils-table th,
+  #ia-outils .ia-outils-table td {
+    padding: 8px 7px;
+  }
+
+  #ia-outils .ia-outils-table thead th {
+    font-size: .78rem;
+  }
+}
+
+/* ==========================================================
+   ALIGNEMENT PRÉCIS DES DEUX CARTES
+
+   Ligne 1 : en-têtes
+   Ligne 2 : début du traitement
+   Ligne 3 : contenu et tableau
+   Ligne 4 : conclusions
+
+   Repli automatique sur Flexbox si subgrid est indisponible.
+   ========================================================== */
+
+@supports (grid-template-rows: subgrid) {
+
+  @media (min-width: 768px) {
+
+    #ia-outils .ia-outils-grid {
+      grid-template-rows: auto auto auto auto;
+      row-gap: 13px;
+    }
+
+    #ia-outils .ia-outils-panel {
+      display: grid;
+      grid-row: 1 / span 4;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: subgrid;
+      row-gap: 13px;
+      align-items: stretch;
+    }
+
+    #ia-outils .ia-outils-chat {
+      grid-column: 1;
+    }
+
+    #ia-outils .ia-outils-app {
+      grid-column: 2;
+    }
+
+    #ia-outils .ia-outils-panel-head {
+      grid-row: 1;
+      align-self: start;
+    }
+
+    #ia-outils .ia-outils-conversation {
+      grid-row: 2 / 4;
+    }
+
+    #ia-outils .ia-outils-app-copy {
+      grid-row: 2;
+    }
+
+    #ia-outils .ia-outils-table {
+      grid-row: 3;
+      display: grid;
+      align-items: stretch;
+    }
+
+    #ia-outils .ia-outils-chat-note,
+    #ia-outils .ia-outils-app-note {
+      grid-row: 4;
+      margin-top: 0;
+      align-self: stretch;
+    }
+  }
+}
+
+/* ==========================================================
+   MOBILES — MOINS DE 768 PX
+   Passage en colonne uniquement sur les petits écrans.
+   ========================================================== */
+
+@media (max-width: 767px) {
+
+  #ia-outils {
+    padding-block: 36px;
+  }
+
+  #ia-outils .ia-outils-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  #ia-outils .ia-outils-panel {
+    padding: 16px;
+    gap: 13px;
+  }
+
+  #ia-outils .ia-outils-mail {
+    align-items: flex-start;
+    padding: 12px;
+  }
+
+  #ia-outils .ia-outils-conversation {
+    flex: 0 1 auto;
+  }
+
+  #ia-outils .ia-outils-chat-note,
+  #ia-outils .ia-outils-app-note {
+    margin-top: 0;
+    font-size: 1rem;
+  }
+
+  #ia-outils .ia-outils-close p {
+    font-size: 1rem;
+  }
+
+  #ia-outils .ia-outils-panel-head h3 {
+    font-size: 1.2rem;
+  }
+
+  #ia-outils .ia-outils-benefit {
+    margin-top: 20px;
+  }
+
+  #ia-outils .ia-outils-close .button {
+    width: 100%;
+  }
+
+  #ia-outils .ia-outils-conversation-head {
+    display: flex;
+  }
+
+  #ia-outils .ia-outils-conversation-body {
+    font-size: .95rem;
+  }
+
+  #ia-outils .ia-outils-message-user {
+    width: 95%;
+  }
+}
+
+/* ==========================================================
+   PETITS TÉLÉPHONES — JUSQU'À 400 PX
+   ========================================================== */
+
+@media (max-width: 400px) {
+
+  #ia-outils .ia-outils-panel {
+    padding: 12px;
+  }
+
+  #ia-outils .ia-outils-icon {
+    flex-basis: 36px;
+    height: 36px;
+  }
+
+  #ia-outils .ia-outils-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  #ia-outils .ia-outils-table th,
+  #ia-outils .ia-outils-table td {
+    padding: 8px 6px;
+  }
+
+  #ia-outils .ia-outils-table table {
+    font-size: .85rem;
+  }
+
+  #ia-outils .ia-outils-conversation-body {
+    padding: 10px;
+    gap: 10px;
+  }
+
+  #ia-outils .ia-outils-message-user {
+    width: 100%;
+  }
+
+  #ia-outils .ia-outils-message-bubble {
+    padding: 9px;
+  }
+
+  #ia-outils .ia-outils-generated-file {
+    padding: 8px;
+    gap: 6px;
+  }
+}

@@ -7,9 +7,10 @@
     "canonical": "/",
     "sections": [
       "valeur-ajoutee",
-      "competences",
-      "projets-apercu",
+      "ia-outils",
       "resultats-apercu",
+      "projets-apercu",
+      "competences",
       "explorer"
     ],
     "scripts": [
